@@ -45,6 +45,8 @@
 ### Troubleshooting
 [[Self check|self check]]
 
+[[Common issues|common issues]]
+
 [[Support|Support]]
 
 [[Issue list|Issue list]]
