@@ -27,3 +27,14 @@ The following can be used cleanup unused docker resources.
 `docker system prune -a`
 
 ![cleanup](https://img.imageupload.net/2020/07/13/image2d5273fe8b66b415.png)
+
+### AMB-NET-TouchBar-Dashboard for Mac
+
+A Macbook TouchBar Dashboard created for easily monitoring and controlling your ATLAS or APOLLO Node(s) on AMB-Net through BetterTouchTool
+
+https://github.com/inlak16/AMB-NET-TouchBar-Dashboard/tree/master/Code-Snippets
+
+![Mac1](https://img.imageupload.net/2020/07/13/imagec5d135a8cceede96.png)
+
+![Mac2](https://img.imageupload.net/2020/07/13/image9779c5f7bdb290de.png)
+
