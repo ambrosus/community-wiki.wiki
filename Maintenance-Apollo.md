@@ -21,9 +21,8 @@ You can retire by running from ambrosus-nop directory
 
  `retire (choice from menu) YES<>NO`
 
- `retire is instantly, staked funds are directly available to your wallet`
 
-After retiring the Apollo spot will remain yours during 1 month after retirement. If the node stays retired for longer - it will get removed from the validators list. If it’s a reserved spot and the node gets retired to increase its stake and come back - such node’s minimum stake remains the same as before and can be increased by as much as the node holder desires.
+Apollo retire is instantly, staked funds are directly available to your wallet. After retiring the Apollo spot will remain yours during 1 month after retirement. If the node stays retired for longer - it will get removed from the validators list. If it’s a reserved spot and the node gets retired to increase its stake and come back - such node’s minimum stake remains the same as before and can be increased by as much as the node holder desires.
 
 ### Node stake upgrade  Apollo
 Increasing the stake of an Apollo involves running the setup2 again with a higher stake. There is no need for re-whitelisting as long as the new stake is higher than the whitelisted one. If its lower than the whitelisted one – then you need to re-whitelist your Apollo for the new stake. 
