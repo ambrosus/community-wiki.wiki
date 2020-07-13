@@ -1,3 +1,15 @@
+### Migrate VPS provider / Disaster restore
+When you just want to move from one VPS instance and keep your node stake/tier use this chapter. This different than a node stake/tier upgrade as described below. 
+The key is **not to retire** the old node! I read on Slack that somebody against advice retired during the switch and lost all its bundles. This is how to proceed:
+
+For changing server 
+1) backup state.json with address + private key from old server locally
+2) shutdown old server
+3) re-install node on new server with 'use existing key' you saved away in step 1) from state.json
+4) Change the IP on the new node (Atlas only) using the yarn start command and change it in the setup. If you used an URL you only need to update your new node IP in DNS at the domain registar (namecheap for example) .
+5) Before the node starts working page the blockchain must be in sync, typically takes 4+ hours. For Atlas: Wait until bundles are transferred, see node info page for progress (all XX bundles restored).  Apollo will be working right after the blockchain sync which can be verified the balance is increasing. 
+6). Destroy / remove old server when the bundle transfer process is completed (Atlas) or when the node is increasing balance (Apollo).
+
 ### Node URL/IP change Atlas
 The following can be used to update your node URL or IP in case of changed domain or IP.
 
