@@ -94,4 +94,20 @@ Step 7. Use existing address that you have saved in your state.json in step 1.
 Step 8. Wait until you have confirmation about your onboarding/whitelisting -> run `setup2.sh`
 
 
+### Node check stored bundles Atlas
+This command will tell you the stored number of bundles on your node.
+
+`docker exec -it mongod mongo ambrosus --eval "db.bundle_metadata.find({'repository.status': 'SHELTERED'}).count()"`
+
+MongoDB shell version v4.0.10
+connecting to: mongodb://127.0.0.1:27017/ambrosus?gssapiServiceName=mongodb
+
+Implicit session: session { "id" : UUID("e9cd6bc2-e516-4fe8-991f-2d3d0873adc7") }
+
+MongoDB server version: 4.0.10
+
+ **9** -> This is the number of bundles you are currently sheltering.
+
+To see a list of bundles use:
+docker exec -it mongod mongo ambrosus --eval "db.bundle_metadata.find({'repository.status': 'SHELTERED'}).sort( {holdUntil: 1 } ) "
 
