@@ -35,4 +35,5 @@ The software installer package is not installed via apt software manager. In ord
 `sudo npm install -g npm`
 
 `sudo npm install -g yarn`
+
 Only required when the dependency raises your yarn version being out of date.
