@@ -7,10 +7,15 @@ Run the [[Self check script|self check]]
 This will automatically detect this parity sync issue and correct if needed.
 
 * Manual fix (use only if instructed)
+
 `cd ambrosus-nop/output`
+
 `docker stop parity`
+
 `rm -rf chains`
+
 `curl -s https://backup.ambrosus.com/blockchain.tgz | tar zxpf -`
+
 `docker start parity`
 
 * Bootstrap from another node
