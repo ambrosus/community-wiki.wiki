@@ -26,6 +26,8 @@
 
 [[Domains|Domains]]
 
+[[Security|Security]]
+
 ### Maintenance
 
 [Installing] 
