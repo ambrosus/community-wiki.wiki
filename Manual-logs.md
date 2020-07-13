@@ -16,6 +16,7 @@ With the –tail argument you specify how many log entries should be displayed. 
 A normal working Atlas node should display:
 
 `cd ambrosus-nop/output/`
+
 `docker logs atlas_worker --tail 100`
 
 It should show you every second lines like these. 
@@ -33,6 +34,7 @@ It should show you every second lines like these.
 A normal working Apollo node should display every few seconds the new block should appear, which matches the latest block from the explorer
 
 `cd ambrosus-nop/output/`
+
 `docker logs parity --tail 100`
 
 ![Working apollo](https://img.imageupload.net/2020/07/13/imagee83f956dd4d09639.png)
