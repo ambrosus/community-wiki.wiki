@@ -1,3 +1,47 @@
+### Parity not in sync
+A very common issue is the parity getting stuck while syncing the chain, it’s stuck syncing on particular blocks.  You can check if your node is out of sync by checking the stats page if your node block turns red it means its outdated and not working correctly. 
+![State](https://img.imageupload.net/2020/07/13/imagef7b12c22ce8f8ce6.png)
+
+* Automated fix (recommended)
+Run the [[Self check script|self check]]
+This will automatically detect this parity sync issue and correct if needed.
+
+* Manual fix (use only if instructed)
+`cd ambrosus-nop/output`
+`docker stop parity`
+`rm -rf chains`
+`curl -s https://backup.ambrosus.com/blockchain.tgz | tar zxpf -`
+`docker start parity`
+
+* Bootstrap from another node
+Alternatively, if you are already have another running node in sync you can also using this commands to bootstrap the chain (instead of curl from the web). It basically replicates the chain across nodes.
+
+On the **target** node:
+
+`cd ambrosus-nop/output`
+
+`docker stop parity`
+
+`sudo apt-get install rsync -y`
+
+`rm -rf chains`
+
+On the **source node**
+
+`cd ambrosus-nop/output`
+
+`docker stop parity`
+
+`sudo apt-get install rsync -y`
+
+`rsync -rv /root/ambrosus-nop/output/chains -e ssh root@FQDN:~/ambrosus-nop/output/`
+
+Replace FQDN with your target node domain name or IP. It also asks you to confirm with password from target node. Wait for it to finish.
+
+Run on source and target node after transfer of files finished:
+`docker start parity`
+
+
 ### Check listing on explorer
 Your node should be listed here, indicating ‘onboarded’. If not reach out to the support team that gave you the whitelisting confirmation.
 https://explorer.ambrosus.com/atlas/replacewithyournodeaddress  (for Atlas)
