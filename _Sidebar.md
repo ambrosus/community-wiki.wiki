@@ -45,8 +45,6 @@
 ### Troubleshooting
 [[Self check|self check]]
 
-[[Create ticket|Create ticket]]
+[[Support|Support]]
 
 [[Issue list|Issue list]]
-
-[[Support|Support]]
