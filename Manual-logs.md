@@ -1,5 +1,12 @@
 ### Manual log 
-If you want to manually check the logs you can use these commands. 
+There are several components where logs are tracked:
+* atlas_worker - downloads and stores bundles (Atlas only)
+* atlas_server - provides public API, shows /nodeinfo (Atlas only)
+* mongod - Mongo database stores bundles and other data for Atlas (Atlas only)
+* parity - blockchain node, atlas_worker use it to interact with AMB-NET
+* ethstats - client to transfer status information to the network statistics page (stats.ambrosus.com)
+
+The following commands can be used to get the logs per component:
 
 `docker logs atlas_worker --tail 10`
 
