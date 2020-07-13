@@ -1,5 +1,17 @@
 First off you can use the [[Network Statistics|Network statistics]] to see if your node is healthy.
+### Nodeinfo (Atlas only)
 
+Check nodeinfo (Atlas only)
+Check the nodeinfo page on http://mynodeURL.com/nodeinfo   this should return a json like:
+
+`“commit": " c2ddd4c",`
+
+`"version": "1.1.4",`
+
+`"nodeAddress": "yournodeadress"`
+
+
+### Generic monitoring
 Providers like DO provide agents that allow you to monitor node performance KPI.
 
 ![Monitoring](https://img.imageupload.net/2020/07/13/image0896dc9a230a1089.png)
