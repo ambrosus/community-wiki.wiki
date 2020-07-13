@@ -1,10 +1,14 @@
 ### The basics
 
-[Cryptonomics](http://nu.nl)
+<a href="https://blog.ambrosus.com/ambernomics-a-cryptoeconomy-for-supply-chains-db6ee2467741" target="_blank">Cryptonomics</a>
 
-[Swap](http://test.nl)
+[Cryptonomics](https://blog.ambrosus.com/ambernomics-a-cryptoeconomy-for-supply-chains-db6ee2467741)
 
-[Source](https://blog.ambrosus.com/ambernomics-a-cryptoeconomy-for-supply-chains-db6ee2467741 "Permalink to ")
+[Cryptonomics II](https://blog.ambrosus.com/ambernomics-update-dec-2018-eb155858e78)
+
+[Cryptonomics III](https://blog.ambrosus.com/ambernomics-update-f3e6535d1c0d )
+
+[Swap](https://blog.ambrosus.com/full-transition-to-native-amber-7eb236590d5b)
 
 ### Installation
 [Installing] 
