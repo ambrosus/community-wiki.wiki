@@ -9,6 +9,12 @@ See here for more info
 
 There are plenty of cloud providers who offer basic uptime checking, like https://www.site24x7.com/free-server-monitoring.html which allow up to 5 servers to monitor for free.
 
+### CPU, MEM, Processes
 Another free to use tool is HTOP which also gives you some good indication of your nodes health
 
 ![htop](https://img.imageupload.net/2020/07/13/image1ad84cd8ac9fe97a.png)
+
+### Disk space
+Use ‘df -h’ to check available diskspace
+
+![Diskspace](https://img.imageupload.net/2020/07/13/image86b0ffd918801a35.png)
