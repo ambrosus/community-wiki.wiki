@@ -50,4 +50,6 @@
 
 [[Create ticket|Create ticket]]
 
-[Issue list] 
+[[Issue list|Issue list]]
+
+[[Support|Support]]
