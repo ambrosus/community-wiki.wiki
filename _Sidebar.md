@@ -15,7 +15,7 @@
 ### Nodes types and tiers
 [[Tier overview|Tier overview]]
 
-[Apollo](Apollo rewards)
+[[Apollo|Apollo rewards]]
 
 [Atlas]
 
