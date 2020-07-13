@@ -1,4 +1,6 @@
+### Network statistics
 First off you can use the [[Network Statistics|Network statistics]] to see if your node is healthy.
+
 ### Nodeinfo (Atlas only)
 
 Check nodeinfo (Atlas only)
