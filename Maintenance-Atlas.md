@@ -14,11 +14,11 @@ The following can be used to update your node URL or IP in case of changed domai
 This change will be reflected on the amb-explorer AND your node should appear when entering the URL/IP in your browser under http://node1.domain.com/nodeinfo (or IP http://123.123.123.123/nodeinfo).
 
 ### Node retiring Atlas
-This chapter explains the node retirement process. Use only if you want to stop running your node, permanently. This process is irreversible and you will loose all your sheltered bundes!
+This chapter explains the node retirement process. Use only if you want to stop running your node, permanently. This process is irreversible and you will loose all your sheltered bundles!
 
-1.	Verify your node is running on at least version 1.1.1 commit #995579b.  You can verify by going to http://yournodeip/nodeinfo If this page returns a lower number or different commit #, you need to update your node to the latest version first. See chapter node software update. 
+1.	Verify your node is running on at least version using the check script.
 
-2.	After the nodes is updated to version 1.1.1, you can retire and start transfer procedure by running from ambrosus-nop directory
+2.	After the nodes is updated to the latest version, you can retire and start transfer procedure by running from ambrosus-nop directory
 
 ` cd ambrosus-nop`
 
