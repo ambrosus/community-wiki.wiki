@@ -22,7 +22,9 @@
 [[Hermes|Hermes]]
 
 ### Installation
-[[Installing|Installing]]
+[[Installation|Installation guides]]
+
+[[Domains|Domains]]
 
 ### Maintenance
 
