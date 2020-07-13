@@ -1,0 +1,3 @@
+Hermes Masternodes upload data onto the network. They are the original producers and owners of data that determine its expiration date prior to upload. They can also pay other AMB-NET users a Storage Fee to host the data.
+
+Hermes Masternodes participate in the system because it satisfies their need to store data with specific guaranties, conditions and rules. Because they are data producers, they must provide an amount of AMB proportional to the amount of data they are uploading on to the system, in addition to their basis stake.
