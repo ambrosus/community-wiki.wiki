@@ -123,3 +123,31 @@ Navigating to a domain name http://yournodeip/ a working node will return the fo
  {
   "reason": "Not found: Unknown path, see API documentation at: https://dev.ambrosus.com/"
 }
+
+### Docker commands
+
+Show container status:
+
+`docker-compose ps`
+
+Show container logs:
+
+`docker-compose logs parity`
+
+Watch logs:
+
+`docker-compose logs -f`
+
+Restart all containers:
+
+`docker-compose restart`
+
+Restart specific container:
+
+`docker-compose restart parity`
+
+Recreate containers (safe, but do it if you're sure that you need it):
+
+`docker-compose down`
+
+`docker-compose up -d`
