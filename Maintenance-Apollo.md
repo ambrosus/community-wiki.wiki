@@ -1,0 +1,39 @@
+### Migrate VPS provider / Disaster recovery
+When you just want to move from one VPS instance and keep your node stake/tier use this chapter. This different than a node stake upgrade as described below. The key is not to retire the old node!
+
+For changing server 
+1) backup state.json with address + private key from old server locally
+
+2) shutdown old server
+
+3) re-install node on new server with 'use existing key' you saved away in step 1) from state.json
+
+4) Before the node starts working page the blockchain must be in sync, typically takes 4+ hours. Your Apollo will be working right after the blockchain sync which can be verified the balance is increasing. 
+
+5). Destroy / remove old server when the node is increasing balance and getting block rewards on the explorer.
+
+### Node retire Apollo
+You can retire by running from ambrosus-nop directory
+
+` cd ambrosus-nop`
+
+ `yarn start`
+
+ `retire (choice from menu) YES<>NO`
+
+ `retire is instantly, staked funds are directly available to your wallet`
+
+After retiring the Apollo spot will remain yours during 1 month after retirement. If the node stays retired for longer - it will get removed from the validators list. If it’s a reserved spot and the node gets retired to increase its stake and come back - such node’s minimum stake remains the same as before and can be increased by as much as the node holder desires.
+
+### Node stake upgrade 
+Increasing the stake of an Apollo involves running the setup2 again with a higher stake. There is no need for re-whitelisting as long as the new stake is higher than the whitelisted one. If its lower than the whitelisted one – then you need to re-whitelist your Apollo for the new stake. 
+
+`cd ~/ambrosus-nop/ `
+
+`./setup2.sh`
+
+type in your higher stake next to the displayed minimum stake required
+
+confirm
+
+
