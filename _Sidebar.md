@@ -32,21 +32,23 @@
 
 ### Maintenance
 
-[Installing] 
+[[Updates|Updates]]
 
-[Developers] 
+[[Maintenance Atlas|Maintenance Atlas]]
+
+[[Maintenance Apollo|Maintenance Apollo]]
+
+[[Monitoring|Monitoring]]
 
 ### Payouts
 [[Rewards|Rewards]]
 
 [[Payout|Payout]]
 
-[Developers] 
-
 ### Troubleshooting
-[Installing] 
+[[Self check|self check]]
 
-[Developers] 
+[[Create ticket|Create ticket]]
 
 ### Issues and feature requests
 [Issue list] 
