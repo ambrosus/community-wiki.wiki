@@ -50,5 +50,4 @@
 
 [[Create ticket|Create ticket]]
 
-### Issues and feature requests
 [Issue list] 
