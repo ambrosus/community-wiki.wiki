@@ -13,7 +13,7 @@
 [Network Statistics](https://stats.ambrosus.com/)
 
 ### Nodes types and tiers
-[Tier overview](Tier overview)
+[[Tier overview|Tier overview]]
 
 [Apollo](Apollo rewards)
 
