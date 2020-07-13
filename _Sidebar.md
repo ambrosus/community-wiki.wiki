@@ -1,8 +1,8 @@
-### The basics: Cryptonomics
+### The basics
 
-[Installing](http://nu.nl)
+[Cryptonomics](http://nu.nl)
 
-[Developers](http://test.nl)
+[Swap](http://test.nl)
 
 ### Installation
 [Installing] 
