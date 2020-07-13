@@ -1,3 +1,29 @@
 Hermes Masternodes upload data onto the network. They are the original producers and owners of data that determine its expiration date prior to upload. They can also pay other AMB-NET users a Storage Fee to host the data.
 
 Hermes Masternodes participate in the system because it satisfies their need to store data with specific guaranties, conditions and rules. Because they are data producers, they must provide an amount of AMB proportional to the amount of data they are uploading on to the system, in addition to their basis stake.
+
+### API Hermes
+https://ambrosus.docs.apiary.io/
+
+### Public test Hermes
+https://test.ambrosus.com/
+
+*  Go to Dashboard https://test.ambrosus.com/dashboard/
+*   Click ‘Register and account’
+*  Choose either ‘Register my own key’ or ‘Generate keys for me’
+*   Fill in the form.
+*   Click ‘Register’
+*   Note: you can register new organization once a day
+* Step 2: Log in as organization manager
+*   Go to dashboard URL
+*   Log in with your private key
+* Step 3: Create an asset
+* Step 4: Invite users to your organization
+*   Click ‘Organization’
+*   Click ‘Accounts’
+*   Fill in user email and click ‘Invite’
+*    Note: you can invite new user to your organization once an hour.
+
+### Hermes dashboard
+
+![Dashboard](https://img.imageupload.net/2020/07/13/imaged4f96f2bdd297a0b.png)
