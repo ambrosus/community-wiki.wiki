@@ -1,1 +1,1 @@
-Welcome to the community-wiki wiki!
+Welcome to the Ambrosus community wiki!
