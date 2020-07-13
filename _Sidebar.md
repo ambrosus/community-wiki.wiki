@@ -8,9 +8,9 @@
 
 [Swap](https://blog.ambrosus.com/full-transition-to-native-amber-7eb236590d5b)
 
-[Network Explorer](https://explorer.ambrosus.com/)
+[[Network & API|Network explorer]]
 
-[Network Statistics](https://stats.ambrosus.com/)
+[[Network Statistics|Network statistics]]
 
 ### Nodes types and tiers
 [[Tier overview|Tier overview]]
@@ -22,9 +22,7 @@
 [[Hermes|Hermes]]
 
 ### Installation
-[Installing] 
-
-[Developers] 
+[[Installing|Installing]]
 
 ### Maintenance
 
@@ -33,8 +31,10 @@
 [Developers] 
 
 ### Payouts
-[Rewards] 
-[Installing] 
+[[Rewards|Rewards]]
+
+[[Payout|Payout]]
+
 [Developers] 
 
 ### Troubleshooting
