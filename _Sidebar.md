@@ -1,8 +1,6 @@
 ### The basics
 
-<a href="https://blog.ambrosus.com/ambernomics-a-cryptoeconomy-for-supply-chains-db6ee2467741" target="_blank">Cryptonomics</a>
-
-[Cryptonomics](https://blog.ambrosus.com/ambernomics-a-cryptoeconomy-for-supply-chains-db6ee2467741)
+[Cryptonomics](https://blog.ambrosus.com/ambernomics-a-cryptoeconomy-for-supply-chains-db6ee2467741){:target="_blank"}
 
 [Cryptonomics II](https://blog.ambrosus.com/ambernomics-update-dec-2018-eb155858e78)
 
