@@ -38,7 +38,7 @@ On the **source node**
 
 Replace FQDN with your target node domain name or IP. It also asks you to confirm with password from target node. Wait for it to finish.
 
-Run on source and target node after transfer of files finished:
+Run on **source** and **target** node after transfer of files finished:
 `docker start parity`
 
 
