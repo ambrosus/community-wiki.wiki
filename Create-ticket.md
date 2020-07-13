@@ -2,6 +2,6 @@ There is an automated option to collect and send logs to tech support. It raises
 
 To run the script use and confirm with ‘y’ to send the logs. 
  
-cd ~
+`cd ~`
 
-source <(sudo curl -s https://nop.ambrosus.com/logs.sh)
+`source <(sudo curl -s https://nop.ambrosus.com/logs.sh)`
