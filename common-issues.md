@@ -51,4 +51,31 @@ For Apollo you should see only 2 containers up and running!
 If you don’t see the containers running (up status in image status) run 
 `‘docker-compose up -d’ from output directory (cd ambrosus-nop/output/)`
 
-[![imagea6129b9ccf5a7ff5.png](https://img.imageupload.net/2020/07/13/imagea6129b9ccf5a7ff5.png)](https://www.imageupload.net/image/1zwRM)
+![Docker](https://img.imageupload.net/2020/07/13/image630daa325dc99d18.png)
+
+Followed by `‘docker-compose start’` and see if that helps.
+
+![](https://img.imageupload.net/2020/07/13/imagefb0da024199fa142.png)
+
+### MongoDB error “The topology was destroyed”
+Please run these commands one by one:
+
+`docker stop atlas_server`
+
+`docker stop atlas_worker`
+
+`docker stop mongod`
+
+`docker start mongod`
+
+`docker start atlas_worker`
+
+`docker start atlas_server`
+
+Double check your configured RAM memory in your node as most occurrences were a result of underpowered node configurations (1GB instead of 2GB). You can use `cat /proc/meminfo `to check total vs. available memory.
+
+### Working Atlas node, false positives
+Navigating to a domain name http://yournodeip/ a working node will return the following, this is normal.
+ {
+  "reason": "Not found: Unknown path, see API documentation at: https://dev.ambrosus.com/"
+}
