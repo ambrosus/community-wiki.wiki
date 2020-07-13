@@ -49,5 +49,12 @@ Step 4. Start the setup again:
 
 `confirm`
 
+### Node cache cleanup
+The following can be used cleanup unused docker resources.
 
+`cd ambrosus-nop/output/`
+
+`docker system prune -a`
+
+![cleanup](https://img.imageupload.net/2020/07/13/image2d5273fe8b66b415.png)
 
