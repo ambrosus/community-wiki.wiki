@@ -42,11 +42,6 @@
 
 [[Monitoring|Monitoring]]
 
-### Payouts
-[[Rewards|Rewards]]
-
-[[Payout|Payout]]
-
 ### Troubleshooting
 [[Self check|self check]]
 
