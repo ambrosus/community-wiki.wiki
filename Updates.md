@@ -31,5 +31,6 @@ https://www.cyberciti.biz/faq/ubuntu-enable-setup-automatic-unattended-security-
 The software installer package is not installed via apt software manager. In order to manually update this software run: 
  
 `sudo npm install -g npm`
+
 `sudo npm install -g yarn`
 Only required when the dependency raises your yarn version being out of date.
