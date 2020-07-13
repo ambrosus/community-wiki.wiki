@@ -47,6 +47,8 @@
 
 [[Common issues|common issues]]
 
+[[Logs|Manual logs]]
+
 [[Support|Support]]
 
 [[Issue list|Issue list]]
