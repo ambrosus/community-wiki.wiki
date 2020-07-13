@@ -8,10 +8,10 @@ The results should look like this:
 
 ![Check](https://img.imageupload.net/2020/07/13/image9f2b36f73766df24.png)
 
-Common issues:
+Common issues in :
 
 * If URL in state.json is not the same as contract is thrown then the check will throw “URLs in state.json and contract mismatch” Follow the instructions from [https://github.com/ambrosus/community-wiki/wiki/Maintenance-Atlas#node-urlip-change-atlas](Node url change) to correct the URL.  Also if you have used https:// in your URL for the node the check script will detect your version, as it currently only runs on http:// 
 
-* If rpcall error is thrown that means usually that docker is not running. Have you completed the setup with `setup2.sh`?
+* If an rpcall error is thrown that means usually that docker is not running. Have you completed the setup with `setup2.sh`?
 
-If the above checks doesn't help you can create a ticket with the logs or reach out to the team Slack Channel.
+* If 'URL: nodeinfo check failed' that means the nodeinfo page for Atlas is not runnning (yet). When you have just installed your node this requires the blockchain to be in sync prior before this page gets displayed. This can take up to 4-5 hours easily. 
