@@ -1,1 +1,0 @@
-https://medium.com/@vladtrifa/how-to-connect-to-amb-net-with-metamask-6964c71e217e
