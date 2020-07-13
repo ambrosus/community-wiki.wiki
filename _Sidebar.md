@@ -1,3 +1,3 @@
-# Install and build
+## # Install and build
 Installing Ethereum
 Developers' Guide
