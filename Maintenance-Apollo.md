@@ -28,6 +28,7 @@ Apollo retire is instantly, staked funds are directly available to your wallet. 
 Increasing the stake of an Apollo involves retiring and staking again with a higher balance. There is no need for re-whitelisting as long as the new stake is higher than the whitelisted one. If its lower – then you need to re-whitelist your Apollo for the new stake.
  
 Step 1. Backup your state.json file from ambrosus-nop folder. For example copy it locally to client. 
+
 Step 2. Retire your node:
 
 `cd ~/ambrosus-nop/output`
