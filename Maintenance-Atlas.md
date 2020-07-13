@@ -12,7 +12,7 @@ The key is **not to retire** the old node! I read on Slack that somebody against
 
 5) Before the node starts working page the blockchain must be in sync, typically takes 4+ hours.  Wait until bundles are transferred, see node info page for progress (all XX bundles restored).  
 
-6). Destroy / remove old server when the bundle transfer process is completed (Atlas).
+6). Destroy / remove old server when the bundle transfer process is completed.
 
 ### Node URL/IP change Atlas
 The following can be used to update your node URL or IP in case of changed domain or IP.
