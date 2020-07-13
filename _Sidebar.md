@@ -8,9 +8,15 @@
 
 [Swap](https://blog.ambrosus.com/full-transition-to-native-amber-7eb236590d5b)
 
+[Network Explorer](https://explorer.ambrosus.com/)
+
+[Network Statistics](https://stats.ambrosus.com/)
+
 ### Nodes types and tiers
 [Apollo]
+
 [Atlas]
+
 [Hermes]
 
 ### Installation
@@ -25,6 +31,7 @@
 [Developers] 
 
 ### Payouts
+[Rewards] 
 [Installing] 
 [Developers] 
 
