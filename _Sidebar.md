@@ -1,21 +1,21 @@
-### Install and build
+### The basics: Cryptonomics
 
 [Installing](http://nu.nl)
 
 [Developers](http://test.nl)
 
-### Install and build
-[Installing](http;//nu.nl)
+### Installation
+[Installing] 
 
-[Developers](http://test.nl)
+[Developers] 
 
-### Install and build
+### Maintenance
 
-[Installing](http;//nu.nl)
+[Installing] 
 
-[Developers](http://test.nl)
+[Developers] 
 
-### Install and build
-[Installing](http;//nu.nl)
+### Troubleshooting
+[Installing] 
 
-[Developers](http://test.nl)
+[Developers] 
