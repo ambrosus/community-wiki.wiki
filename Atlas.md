@@ -5,7 +5,4 @@ There are three tiers of Atlas Masternodes, ranging from largest data storage ca
 * Atlas Sigma (30k stake)
 * Atlas Zeta (10k stake)
 
-![Reward structure](https://img.imageupload.net/2020/07/13/image8389101ee4937c52.png)
 
-Atlas rewards are cumulative over time, this picture explains that well
-![Cumulative rewards explained](https://img.imageupload.net/2020/07/13/imagef9f6b59c4af1687c.png)
