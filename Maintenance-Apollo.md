@@ -34,7 +34,7 @@ Step 2. Retire your node:
 
 `yarn start`
 
-select "retire" then "finish nop" 
+select `retire` then `finish nop`
 
 Step 3. Add additional native AMB balance to wallet address (for example using the bridge, same as the initial onboarding or transfer from Exchange with native AMB). 
 
