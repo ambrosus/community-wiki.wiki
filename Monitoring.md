@@ -18,3 +18,12 @@ Another free to use tool is HTOP which also gives you some good indication of yo
 Use ‘df -h’ to check available diskspace
 
 ![Diskspace](https://img.imageupload.net/2020/07/13/image86b0ffd918801a35.png)
+
+### Node cache cleanup
+The following can be used cleanup unused docker resources.
+
+`cd ambrosus-nop/output/`
+
+`docker system prune -a`
+
+![cleanup](https://img.imageupload.net/2020/07/13/image2d5273fe8b66b415.png)
