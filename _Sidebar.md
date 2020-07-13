@@ -8,6 +8,8 @@
 
 [Swap](https://blog.ambrosus.com/full-transition-to-native-amber-7eb236590d5b)
 
+[[Wallet|Wallet]]
+
 [[Network & API|Network explorer]]
 
 [[Network Statistics|Network statistics]]
