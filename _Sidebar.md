@@ -21,3 +21,6 @@
 [Installing] 
 
 [Developers] 
+
+### Issues and feature requests
+[Issue list] 
