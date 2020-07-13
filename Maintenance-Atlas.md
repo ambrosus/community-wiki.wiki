@@ -40,7 +40,7 @@ This chapter explains the node retirement process. Use only if you want to stop 
 
 6.	At this point your masternode is retired, as will be displayed on the Ambrosus explorer. Also your masternode stake will be released to your AMB native wallet. You can destroy your VPS instance if you no longer require it.
 
-### Node tier/stake upgrade (Atlas)
+### Node stake upgrade/downgrade (Atlas)
 You can use the same VPS instance and even the same URL if you want to upgrade your Atlas node. Example upgrade paths:
 Sigma -> Omega
 Zeta -> Sigma
@@ -54,11 +54,13 @@ Step 2. Retire your node, see chapter Node Retiring for more info.
 
 Step 3. Inform techsupport (tech@ambrosus.com) in order to remove your node from whitelist. Do not continue with the next step until node is fully retired and you have received confirmation your node has been delisted.
 
-Step 5. Top up additional balance required for your node tier to your wallet address (using the bridge, or native AMB same as the initial onboarding). 
+Step 5. Top up or lower additional balance required for your node tier to your wallet address (using the bridge, or native AMB same as the initial onboarding). 
 
 Step 6. Rerun `setup.sh`
 
 Step 7. Use existing address that you have saved in your state.json in step 1.
 
 Step 8. Wait until you have confirmation about your onboarding/whitelisting -> run `setup2.sh`
+
+
 
