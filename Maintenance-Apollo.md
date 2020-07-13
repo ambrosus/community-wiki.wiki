@@ -25,14 +25,28 @@ You can retire by running from ambrosus-nop directory
 Apollo retire is instantly, staked funds are directly available to your wallet. After retiring the Apollo spot will remain yours during 1 month after retirement. If the node stays retired for longer - it will get removed from the validators list. If it’s a reserved spot and the node gets retired to increase its stake and come back - such node’s minimum stake remains the same as before and can be increased by as much as the node holder desires.
 
 ### Node stake upgrade  Apollo
-Increasing the stake of an Apollo involves running the setup2 again with a higher stake. There is no need for re-whitelisting as long as the new stake is higher than the whitelisted one. If its lower than the whitelisted one – then you need to re-whitelist your Apollo for the new stake. 
+Increasing the stake of an Apollo involves retiring and staking again with a higher balance. There is no need for re-whitelisting as long as the new stake is higher than the whitelisted one. If its lower – then you need to re-whitelist your Apollo for the new stake.
+ 
+Step 1. Backup your state.json file from ambrosus-nop folder. For example copy it locally to client. 
+Step 2. Retire your node:
 
-`cd ~/ambrosus-nop/ `
+`cd ~/ambrosus-nop/output`
 
-`./setup2.sh`
+`yarn start`
 
-type in your higher stake next to the displayed minimum stake required
+select "retire" then "finish nop" 
 
-confirm
+Step 3. Add additional native AMB balance to wallet address (for example using the bridge, same as the initial onboarding or transfer from Exchange with native AMB). 
+
+Step 4. Start the setup again:
+
+`cd ~/ambrosus-nop/output`
+
+`yarn start`
+
+`type in your higher stake next to the displayed minimum stake required`
+
+`confirm`
+
 
 
