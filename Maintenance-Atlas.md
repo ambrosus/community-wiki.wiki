@@ -8,11 +8,11 @@ The key is **not to retire** the old node! I read on Slack that somebody against
 
 3) re-install node on new server with 'use existing key' you saved away in step 1) from state.json
 
-4) Change the IP on the new node (Atlas only) using the yarn start command and change it in the setup. If you used an URL you only need to update your new node IP in DNS at the domain registar (namecheap for example).
+4) Change the IP on the new node using the yarn start command and change it in the setup. If you used an URL you only need to update your new node IP in DNS at the domain registar (namecheap for example).
 
-5) Before the node starts working page the blockchain must be in sync, typically takes 4+ hours. For Atlas: Wait until bundles are transferred, see node info page for progress (all XX bundles restored).  Apollo will be working right after the blockchain sync which can be verified the balance is increasing. 
+5) Before the node starts working page the blockchain must be in sync, typically takes 4+ hours.  Wait until bundles are transferred, see node info page for progress (all XX bundles restored).  
 
-6). Destroy / remove old server when the bundle transfer process is completed (Atlas) or when the node is increasing balance (Apollo).
+6). Destroy / remove old server when the bundle transfer process is completed (Atlas).
 
 ### Node URL/IP change Atlas
 The following can be used to update your node URL or IP in case of changed domain or IP.
