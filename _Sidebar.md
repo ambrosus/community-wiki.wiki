@@ -6,9 +6,9 @@
 
 [Cryptonomics III](https://blog.ambrosus.com/ambernomics-update-f3e6535d1c0d )
 
-[Swap](https://blog.ambrosus.com/full-transition-to-native-amber-7eb236590d5b)
+[[Swap|Swap]]
 
-[[Wallet|Wallet]]
+[Wallet](https://medium.com/@vladtrifa/how-to-connect-to-amb-net-with-metamask-6964c71e217e)
 
 [[Network & API|Network explorer]]
 
