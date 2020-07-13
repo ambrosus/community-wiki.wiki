@@ -49,18 +49,16 @@ Zeta -> Omega (you can go straight for Omega, you can skip Sigma).
 Please keep in mind that if you want to set up a new node, your old bundles will be transferred to other active nodes and you will have to start collecting new bundles all over again!
 
 Step 1. Backup your state.json file from ambrosus-nop folder. For example copy it locally to your laptop. 
-You need state.json in case you want to run the same node with the same wallet address. 
- 
+
 Step 2. Retire your node, see chapter Node Retiring for more info. 
 
-Step 3. Inform techsupport in order to remove your node from whitelist. Do not continue with the next step until node is fully retired and you have received confirmation your node has been delisted.
+Step 3. Inform techsupport (tech@ambrosus.com) in order to remove your node from whitelist. Do not continue with the next step until node is fully retired and you have received confirmation your node has been delisted.
 
-Step 5. Top up additional balance required for your node tier to your wallet address (using the bridge, same as the initial onboarding). 
+Step 5. Top up additional balance required for your node tier to your wallet address (using the bridge, or native AMB same as the initial onboarding). 
 
-Step 6. Rerun setup.sh
-Step 7. Use existing address that you have saved in your state.json in step1.
+Step 6. Rerun `setup.sh`
 
-Step 8. Wait until you have confirmation about your onboarding/whitelisting -> run setup2.sh
-https://www.reddit.com/r/ambrosus/comments/deh8ow/how_to_retire_upgrade_your_atlas_node  
-Credits to RabiedRooster for some steps in this Guide!
+Step 7. Use existing address that you have saved in your state.json in step 1.
+
+Step 8. Wait until you have confirmation about your onboarding/whitelisting -> run `setup2.sh`
 
