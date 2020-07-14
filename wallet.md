@@ -1,2 +1,24 @@
+### Metamask 
 Currently there is only Metamask supported as wallet. There is no support for a hardware wallet yet.
 More details on how to use the Metamask wallet can be found [here](https://medium.com/@vladtrifa/how-to-connect-to-amb-net-with-metamask-6964c71e217e)
+
+### ERC-20 Custom Address in MetaMask
+To see your Erc-20 Amber in MetaMask follow the steps. Open MetaMask, click on tokens tab and then click on “Add token”.
+Enter following data:
+* Token contract address: 0x4dc3643dbc642b72c158e7f3d2ff232df61cb6ce
+* Token symbol: AMB
+* Decimals of precision: 18
+Click “Add” and you will be able to see your Amber.
+![Token](https://img.imageupload.net/2020/07/14/image.png)
+
+### Native AMB in MetaMask
+To connect to the Ambrosus Network, you will need to enter the Ambrosus RPC URL for the different networks that can be accessed:
+Main-Net: https://network.ambrosus.com (← the one you’ll likely use)
+Test-Net: https://network.ambrosus-test.com
+
+More concretely, you do this by selecting the ‘Networks’ tab in the top right corner and then clicking on “Custom RPC” the last option available.
+![Add](https://img.imageupload.net/2020/07/14/imagebe6fdd5c3110c468.png)
+
+Once you have done this, you simply copy paste the network URL into the area entitled “New RPC URL”, pick a name, set the token name to AMB, and set the chainID to “0x414e” — then press save. This connects your MetaMask wallet with the Ambrosus Network.
+
+![Amb](https://img.imageupload.net/2020/07/14/imagec042badb8e8b8910.png)
