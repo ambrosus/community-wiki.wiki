@@ -1,3 +1,6 @@
+For the advanced users below a quick reference guide to find the most common node operations commands.
+If you are unsure what command to run, go to the regular maintenance section for your node type with more details about what to run when.
+
 ### Update packages / OS
 `sudo npm install -g npm`
 
@@ -14,12 +17,12 @@
 `sudo ./update.sh`
 
 
-### DIAGNOSTICS
+### Diagnostics
 `source <(sudo curl -s https://nop.ambrosus.com/check.sh)`
 
 `source <(sudo curl -s https://nop.ambrosus.com/logs.sh)`
 
-### PAYOUT
+### Payout (Atlas only)
 `cd ambrosus-nop`
 
 `yarn start`
@@ -34,7 +37,7 @@
 `retire (choose from menu)`
 
 
-### CHANGE URL
+### CHANGE URL (Atlas only)
 `cd ambrosus-nop`
 
 `yarn start`
