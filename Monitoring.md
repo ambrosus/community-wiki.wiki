@@ -2,16 +2,7 @@
 First off you can use the [[Network Statistics|Network statistics]] to see if your node is healthy.
 
 ### Nodeinfo (Atlas only)
-
-Check nodeinfo (Atlas only)
-Check the nodeinfo page on http://mynodeURL.com/nodeinfo   this should return a json like:
-
-`“commit": " c2ddd4c",`
-
-`"version": "1.1.4",`
-
-`"nodeAddress": "yournodeadress"`
-
+Current status of the Node can be viewed at /nodeinfo URL (if you hold an Atlas or Hermes), for example https://my-cool-amb-node.com/nodeinfo
 
 ### Generic monitoring
 Providers like DO provide agents that allow you to monitor node performance KPI.
