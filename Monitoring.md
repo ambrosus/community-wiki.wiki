@@ -1,20 +1,15 @@
 ### Network statistics
 First off you can use the [[Network Statistics|Network statistics]] to see if your node is healthy.
 
-### Nodeinfo (Atlas only)
-Current status of the Node can be viewed at /nodeinfo URL (if you hold an Atlas or Hermes), for example https://my-cool-amb-node.com/nodeinfo
-Nodeinfo
-/nodeinfo URL (for Atlas and Hermes nodes) is the primary source of information. If it fails to open or returns some error - the Node is not operating properly. Example /nodeinfo output:
+### Nodeinfo  
+Current status of the Node can be viewed at /nodeinfo URL (if you hold an Atlas or Hermes), for example https://my-cool-amb-node.com/nodeinfo.
+This is the primary source of information. If the page fails to open or returns some error - the node is not operating properly. Example /nodeinfo output:
 
-`{
-  "commit": "995579b",
-  "version": "1.1.1",
+ `"commit": "995579b",
+  "version": "1.1.4",
   "nodeAddress": "0x4b8987bAb7d87bAb7d4b898aa0e7587bAb7d8aa0",
-  "mode": {
-    "mode": "normal"
-  },
-  "workerLogs": [
-    {
+  "mode": "normal",
+
       "timestamp": "2019-09-10T11:52:22.734Z",
       "message": "Bundle fetched",
       "blockNumber": 2399834,
@@ -23,14 +18,13 @@ Nodeinfo
       "donorId": "0x87bAb7d4b89887bAb7d87bA98aa0e7587bAb7d81",
       "bundleId": "0x85f430add511074c7a1cb341eadbc5dfdb123f9956237cf9feaa610f894cbd42",
       "count": 1
-    },
+    ,
     "more messages.."
-  ]
-}`
+ 
 
 * commit - git commit hash of Ambrosus Node software
 * version - Ambrosus Node version
-* workerLogs - latest log messages. Please note, errors in this log don't necessarily mean that something is wrong with your node.
+* workerLogs - latest log messages. Please note, errors in this log don't necessarily mean that something is wrong with your node. See [[Common issues|common issues]].
 
 ### Generic monitoring
 Providers like DO provide agents that allow you to monitor node performance KPI.
