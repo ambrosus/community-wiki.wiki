@@ -1,3 +1,5 @@
+### Installation guides
+
 There are several providers around that can host your masternode. Here a selection of community guides that help you to go through the process.
 
 * [DigitalOcean](https://medium.com/@delumigreen/the-nontechnical-guide-to-onboarding-an-ambrosus-masternode-a83d98493d3c)
@@ -7,4 +9,11 @@ There are several providers around that can host your masternode. Here a selecti
 * [Vultr](https://www.reddit.com/r/ambrosus/comments/cmeake/setup_ambrosus_masternode_in_vultrs_vps/ )
 
 
+### Minimum specs
+The minimum specs for all node types are: 
+* 2 GB 
+* 2 CPUs 
+* 40 GB SSD disk
 
+For Atlas nodes it makes sense to choose a VPS provider that allows future expanding of the diskspace (volume) when the 40GB SSD runs out on demand.
+ 
