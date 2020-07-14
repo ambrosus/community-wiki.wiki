@@ -1,4 +1,6 @@
-A script has been provided by the tech team to automatically check for common issues and advise about the state of your node. You must [[Update|Updates]] your node manually to latest version in order to be able to use this feature.  
+### Self check script
+
+A script has been provided by the tech team to automatically check for common issues and advise about the state of your node. 
 
 `cd ~`
 
@@ -8,7 +10,7 @@ The results should look like this:
 
 ![Check](https://img.imageupload.net/2020/07/13/image9f2b36f73766df24.png)
 
-Common issues in check sh:
+### Common issues and course of action 
 
 * If URL in state.json is not the same as contract is thrown then the check will throw “URLs in state.json and contract mismatch” Follow the instructions from [https://github.com/ambrosus/community-wiki/wiki/Maintenance-Atlas#node-urlip-change-atlas](Node url change) to correct the URL.  Also if you have used https:// in your URL for the node the check script will detect your version, as it currently only runs on http:// 
 
