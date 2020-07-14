@@ -15,7 +15,7 @@
 [[Network Statistics|Network statistics]]
 
 ### Nodes types and tiers
-[[Tier overview|Tier overview]]
+[[Node overview|Tier overview]]
 
 [[Apollo|Apollo]]
 
