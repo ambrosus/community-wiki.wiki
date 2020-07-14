@@ -1,6 +1,6 @@
 ### Metamask 
 Currently there is only Metamask supported as wallet. There is no support for a hardware wallet yet.
-More details on how to use the Metamask wallet can be found [here].(https://medium.com/@vladtrifa/how-to-connect-to-amb-net-with-metamask-6964c71e217e)
+More details on how to use the Metamask wallet can be found [here.](https://medium.com/@vladtrifa/how-to-connect-to-amb-net-with-metamask-6964c71e217e)
 
 ### ERC-20 in MetaMask
 To see your Erc-20 Amber in MetaMask follow the steps. Open MetaMask, click on tokens tab and then click on “Add token”.
