@@ -14,6 +14,8 @@
 
 [[Network Statistics|Network statistics]]
 
+[[Roadmap|Roadmap]]
+
 ### Nodes types and tiers
 [[Node types|node types]]
 
