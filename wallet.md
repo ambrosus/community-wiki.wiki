@@ -2,7 +2,7 @@
 Currently there is only Metamask supported as wallet. There is no support for a hardware wallet yet.
 More details on how to use the Metamask wallet can be found [here](https://medium.com/@vladtrifa/how-to-connect-to-amb-net-with-metamask-6964c71e217e)
 
-### ERC-20 Custom Address in MetaMask
+### ERC-20 in MetaMask
 To see your Erc-20 Amber in MetaMask follow the steps. Open MetaMask, click on tokens tab and then click on “Add token”.
 Enter following data:
 * Token contract address: 0x4dc3643dbc642b72c158e7f3d2ff232df61cb6ce
