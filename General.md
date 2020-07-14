@@ -15,3 +15,12 @@ Step 3.Create a server group and press the 'satellite' to connect to them simult
 
 Step 4. You can store send scripts for easier use from this guide.
 
+### AMB-NET-TouchBar-Dashboard for Mac
+
+A Macbook TouchBar Dashboard created for easily monitoring and controlling your ATLAS or APOLLO Node(s) on AMB-Net through BetterTouchTool
+
+https://github.com/inlak16/AMB-NET-TouchBar-Dashboard/tree/master/Code-Snippets
+
+![Mac1](https://img.imageupload.net/2020/07/13/imagec5d135a8cceede96.png)
+
+![Mac2](https://img.imageupload.net/2020/07/13/image9779c5f7bdb290de.png)
