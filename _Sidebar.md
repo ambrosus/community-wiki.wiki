@@ -42,6 +42,8 @@
 
 [[Monitoring|Monitoring]]
 
+[[Quick reference|Quick reference]]
+
 ### Troubleshooting
 [[Self check|self check]]
 
