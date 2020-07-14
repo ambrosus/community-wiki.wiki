@@ -29,7 +29,7 @@ If you are unsure what command to run, go to the regular maintenance section for
 
 `payouts (choose from menu)`
 
-### RETIRE
+### Retire
 `cd ambrosus-nop`
 
 `yarn start`
@@ -37,7 +37,7 @@ If you are unsure what command to run, go to the regular maintenance section for
 `retire (choose from menu)`
 
 
-### CHANGE URL (Atlas only)
+### Change URL (Atlas only)
 `cd ambrosus-nop`
 
 `yarn start`
