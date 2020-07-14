@@ -63,16 +63,12 @@ For Apollo your node should appear online and give the uptime. In case offline i
 ### Underpowered node
 Running a node requires a VPS that has 2GB RAM, 2VCPU and initially minimum 40GB disk space. Running with less memory can result in out of memory issues and your node will not run correctly.
 
-### Atlas nodeinfo 
-Check the nodeinfo page on http://mynodeURL.com/nodeinfo   this should return a json like:
+### Nodeinfo  “Failed to resolve: No donors available for downloading bundle“
+ “Failed to resolve: No donors available for downloading bundle”.
+Such message means that Atlas was trying to download the bundle from all available sources, but failed to do so. This is usually caused by some network operation interruption at the time of challenge resolution.  There is nothing you as node holder can do about it.
 
-`“commit": " c2ddd4c",`
-
-`"version": "1.1.4",`
-
-`"nodeAddress": "yournodeadress"`
-
-If this site ‘cannot be reached’ appears it could be either firewall related issues or the service is not running. If the site only appears using your IP but not using your domain name (http://replacewithyournodedomainname/nodeinfo , a [DNS issue](https://www.digitalocean.com/community/tutorials/how-to-point-to-digitalocean-nameservers-from-common-domain-registrars)is likely the cause.
+### Nodeinfo Failed to resolve: Transaction ran out of gas.
+This error applies to nodes on the network that are transferring (retiring) their bundles to others, but ran out of gas. Then the node that wants to shelter such a bundle gets logs that you see on your nodeinfo. There is nothing you as node holder can do about it.
 
 ### Firewall issues
 The following ports should be configured in your firewall (For all ports add the source 0.0.0.0/0.)
