@@ -3,7 +3,9 @@ First off you can use the [[Network Statistics|Network statistics]] to see if yo
 
 ### Nodeinfo  
 Current status of the Node can be viewed at /nodeinfo URL (if you hold an Atlas or Hermes), for example https://my-cool-amb-node.com/nodeinfo.
-This is the primary source of information. If the page fails to open or returns some error - the node is not operating properly. Example /nodeinfo output:
+This is the primary source of information. If the page fails to open or returns some error - the node is not operating properly, it could be either firewall related issues or the service is not running. If the site only appears using your IP but not using your domain name (http://replacewithyournodedomainname/nodeinfo , a [DNS issue](https://www.digitalocean.com/community/tutorials/how-to-point-to-digitalocean-nameservers-from-common-domain-registrars)is likely the cause.
+
+ Example /nodeinfo output:
 
  `"commit": "995579b",
   "version": "1.1.4",
