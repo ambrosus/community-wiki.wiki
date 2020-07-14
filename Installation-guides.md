@@ -18,11 +18,11 @@ The minimum specs for all node types are:
 For Atlas nodes it makes sense to choose a VPS provider that allows future expanding of the diskspace (volume) when the 40GB SSD runs out on demand.
 
 ### Directories and important files
-state.json - this file contains all your node configuration, including private key, do not share this file with anyone.
-output (directory) - contains files that were created during the installation process.
-output/parity_config.toml - Parity config. NB! Please change this file only if you know what you're doing.
-output/docker-compose.yml - Docker Compose config. Each part of Ambrosus Node runs in its own docker container. This file defines what and how will be run.
-output/chain.json - AMB-NET blockchain specification. NB! Please do not change this file.
-output/chains (directory) - Blockchain data.
-output/data (directory) - Mongo DB data.
+* state.json - this file contains all your node configuration, including private key, do not share this file with anyone.
+* output (directory) - contains files that were created during the installation process.
+* output/parity_config.toml - Parity config. NB! Please change this file only if you know what you're doing.
+* output/docker-compose.yml - Docker Compose config. Each part of Ambrosus Node runs in its own docker container. This file defines what and how will be run.
+* output/chain.json - AMB-NET blockchain specification. NB! Please do not change this file.
+* output/chains (directory) - Blockchain data.
+* output/data (directory) - Mongo DB data.
  
