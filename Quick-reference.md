@@ -43,3 +43,9 @@ If you are unsure what command to run, go to the regular maintenance section for
 `yarn start`
 
 `change URL (choose from menu)`
+
+### View logs
+docker logs atlas_worker --tail 10
+docker logs atlas_server  --tail 10
+docker logs parity --tail 10
+docker logs mongod --tail 10
