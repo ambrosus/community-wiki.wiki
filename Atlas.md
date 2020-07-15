@@ -14,3 +14,4 @@ Atlas rewards are cumulative over time, this picture explains that well
 Be mindful of the fact that the figures below for Atlas nodes represent the earnings after 1 year of storing bundles, meaning rewards will be significant lower the first months and will ramp up monthly. For more info: https://amb.money/
 
 ![rewards](https://img.imageupload.net/2020/07/13/imagec3aaa5eecba4b4a3.png)
+Graphic Credits to Captain Crypto.
