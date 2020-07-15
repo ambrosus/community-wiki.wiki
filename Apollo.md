@@ -5,4 +5,4 @@ In April, the Ambrosus Network reached a significant milestone: The official onb
 The candidate to take over the spot shall run the Node Onboarding Package for an Apollo node and place a stake minimum of 1,000,000 (one million) AMB tokens or more in order to secure priority onboarding.
 
 ![apollo](https://img.imageupload.net/2020/07/13/image69ef0e11f063fe07.png)
-Grahphic Credits to Captain Crypto.
+Graphic Credits to Captain Crypto.
