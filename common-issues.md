@@ -10,13 +10,13 @@ This will automatically detect this parity sync issue and correct if needed.
 
 `cd ambrosus-nop/output`
 
-`docker stop parity`
+`sudo docker stop parity`
 
-`rm -rf chains`
+`sudo rm -rf chains`
 
-`curl -s https://backup.ambrosus.com/blockchain.tgz | tar zxpf -`
+`sudo curl -s https://backup.ambrosus.com/blockchain.tgz | tar zxpf -`
 
-`docker start parity`
+`sudo docker start parity`
 
 * Bootstrap from another node
 Alternatively, if you are already have another running node in sync you can also using this commands to bootstrap the chain (instead of curl from the web). It basically replicates the chain across nodes.
@@ -25,7 +25,7 @@ On the **target** node:
 
 `cd ambrosus-nop/output`
 
-`docker stop parity`
+`sudo docker stop parity`
 
 `sudo apt-get install rsync -y`
 
@@ -35,7 +35,7 @@ On the **source node**
 
 `cd ambrosus-nop/output`
 
-`docker stop parity`
+`sudo docker stop parity`
 
 `sudo apt-get install rsync -y`
 
@@ -44,7 +44,7 @@ On the **source node**
 Replace FQDN with your target node domain name or IP. It also asks you to confirm with password from target node. Wait for it to finish.
 
 Run on **source** and **target** node after transfer of files finished:
-`docker start parity`
+`sudo docker start parity`
 
 
 ### Check listing on explorer
