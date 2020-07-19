@@ -14,7 +14,7 @@ This will automatically detect this parity sync issue and correct if needed.
 
 `sudo rm -rf chains`
 
-`sudo curl -s https://backup.ambrosus.com/blockchain.tgz | tar zxpf -`
+`sudo curl -s https://backup.ambrosus.com/blockchain.tgz | sudo tar zxpf -`
 
 `sudo docker start parity`
 
