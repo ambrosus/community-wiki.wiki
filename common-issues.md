@@ -19,6 +19,7 @@ This will automatically detect this parity sync issue and correct if needed.
 `sudo docker start parity`
 
 * Bootstrap from another node
+
 Alternatively, if you are already have another running node in sync you can also using this commands to bootstrap the chain (instead of curl from the web). It basically replicates the chain across nodes.
 
 On the **target** node:
