@@ -30,7 +30,7 @@ On the **target** node:
 
 `sudo apt-get install rsync -y`
 
-`rm -rf chains`
+`sudo rm -rf chains`
 
 On the **source node**
 
