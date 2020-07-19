@@ -21,9 +21,10 @@ The key is **not to retire** the old node! I read on Slack that somebody against
 
 2) shutdown old server
 
-3) re-install node on new server with 'use existing key' you saved away in step 1) from state.json
+3) re-install node on new server with 'use existing key' you saved away in step 1) from state.json.
+In more detail: Run setup.sh and follow the instructions to give your node details. When the installer asks you to choose your node address, you need to hit “use existing address” instead of “create a new address”. Add your private key from state.json and complete the setup.
 
-4) Change the IP on the new node using the yarn start command and change it in the setup. If you used an URL you only need to update your new node IP in DNS at the domain registar (namecheap for example).
+4) If you used an IP to install your Atlas: Change the IP on the new node using the instructions from Node IP change below. If you used an URL you only need to update your new node IP in DNS at the domain registar (namecheap for example).
 
 5) Before the node starts working page the blockchain must be in sync, typically takes 4+ hours.  Wait until bundles are transferred, see node info page for progress (all XX bundles restored).  
 
