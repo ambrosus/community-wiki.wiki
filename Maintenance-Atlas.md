@@ -17,7 +17,10 @@ Please note, Apollo rewards are added instantly to your balance so there is no p
 When you just want to move from one VPS instance and keep your node stake/tier use this chapter. This different than a node stake/tier upgrade as described below. 
 The key is **not to retire** the old node! I read on Slack that somebody against advice retired during the switch and lost all its bundles. This is how to proceed:
 
-1) backup state.json with address + private key from old server locally
+1) backup state.json with address + private key from old server locally, for example to your laptop or computer.
+The path to this file is 
+`cd ambrosus-nop/`
+`nano state.json`
 
 2) shutdown old server
 
