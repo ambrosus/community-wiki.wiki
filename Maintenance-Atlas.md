@@ -19,7 +19,9 @@ The key is **not to retire** the old node! I read on Slack that somebody against
 
 1) backup state.json with address + private key from old server locally, for example to your laptop or computer.
 The path to this file is 
+
 `cd ambrosus-nop/`
+
 `nano state.json`
 
 2) shutdown old server
