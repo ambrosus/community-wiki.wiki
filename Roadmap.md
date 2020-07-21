@@ -1,3 +1,2 @@
-This is an extract with previously announced features versus their completion.
-
-![roadmap](https://img.imageupload.net/2020/07/14/image6db5846270390f01.png)
+The roadmap for the Ambrosus verticals can be found here:
+https://tech.ambrosus.com/wp-content/uploads/2020/07/Roadmap-July-2020-UPDATED-VERSION.pdf
