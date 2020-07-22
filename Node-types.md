@@ -6,7 +6,11 @@ They perform the following functions:
 * [[Atlas|Atlas]]— stores public data and promotes information resilience throughout the network
 * Perseus — operated by everyday users and both centralised and decentralised applications (dApps)
 
+Note there is currently no way passively stake AMB.
+
 ![Tier overview](https://miro.medium.com/max/875/1*8IrVYQ_QQ2c63ob7TG8vrw.jpeg)
+
+
 
 
 
