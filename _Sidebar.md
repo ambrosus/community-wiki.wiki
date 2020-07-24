@@ -51,3 +51,9 @@
 [[Support|Support]]
 
 [[Issue list|Issue list]]
+
+### Development
+
+[[Code repository|https://github.com/ambrosus]] 
+
+[[SDK|https://sdk.ambrosus.com/]]
