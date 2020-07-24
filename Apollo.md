@@ -6,3 +6,8 @@ The candidate to take over the spot shall run the Node Onboarding Package for an
 
 ![apollo](https://img.imageupload.net/2020/07/13/image69ef0e11f063fe07.png)
 _Graphic Credits to Captain Crypto. An updated version to the latest Cryptonomics 2.0 will follow._
+
+### Rewards calculator
+For more info: [https://amb.money/](https://amb.money/)
+
+![rewards](https://img.imageupload.net/2020/07/13/imagec3aaa5eecba4b4a3.png)
