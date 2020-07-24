@@ -72,7 +72,7 @@ This chapter explains the node retirement process. Use only if you want to stop 
 
 `cd ./output`
 
-`docker-compose down -d`
+`docker-compose down 
 
 6.	At this point your masternode is retired, as will be displayed on the Ambrosus explorer. Also your masternode stake will be released to your AMB native wallet. You can destroy your VPS instance if you no longer require it.
 
