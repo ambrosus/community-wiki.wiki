@@ -57,3 +57,7 @@
 [[Code repository|https://github.com/ambrosus]] 
 
 [[SDK|https://sdk.ambrosus.com/]]
+
+[[SDK Documentation|https://sdk.ambrosus.com/documentation]]
+
+[[API docs|https://dev.ambrosus.com/]]
