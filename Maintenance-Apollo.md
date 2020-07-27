@@ -15,7 +15,7 @@ The path to this file is
 
 4) Before the node starts working page the blockchain must be in sync, typically takes 4+ hours. Your Apollo will be working right after the blockchain sync which can be verified the balance is increasing. 
 
-5). Destroy / remove old server when the node is increasing balance and getting block rewards on the explorer.
+5) Destroy / remove old server when the node is increasing balance and getting block rewards on the explorer.
 
 ### Node retire Apollo
 You can retire by running from ambrosus-nop directory
