@@ -7,7 +7,7 @@ Example for Hetzner, replace 77 with your new ssh port.
 
 ### SSH keys (strongly recommended)
 If you haven't used SSH keys to login to your node yet, its strongly recommended to add this to your (existing) node.
-[Here] (https://www.digitalocean.com/docs/droplets/how-to/add-ssh-keys/)you can find a tutorial how to do so.
+[Here ](https://www.digitalocean.com/docs/droplets/how-to/add-ssh-keys/)you can find a tutorial how to do so.
 
 ### Node strengthen security (2FA) optional
 [Install 2FA](https://www.linuxbabe.com/ubuntu/two-factor-authentication-ssh-key-ubuntu-18-04) for your node to access SSH more securely.
