@@ -47,6 +47,8 @@ Replace FQDN with your target node domain name or IP. It also asks you to confir
 Run on **source** and **target** node after transfer of files finished:
 `sudo docker start parity`
 
+### Zero node balance
+When you run the payouts some users have emptied their node balance completely. Remember the must be a minumum of 50 AMB/month on your node to cover for transaction (gas) fees. Failing to do so may result in your node not working (Apollo not getting block rewards, Atlas not receiving bundles). 
 
 ### Check listing on explorer
 Your node should be listed here, indicating ‘onboarded’. If not reach out to the support team that gave you the whitelisting confirmation.
