@@ -80,11 +80,9 @@ This chapter explains the node retirement process. Use only if you want to stop 
 
 ### Node stake upgrade/downgrade (Atlas)
 You can use the same VPS instance and even the same URL if you want to upgrade your Atlas node. Example upgrade paths:
-Sigma -> Omega
-
-Zeta -> Sigma
-
-Zeta -> Omega (you can go straight for Omega, you can skip Sigma).
+* Sigma -> Omega
+* Zeta -> Sigma
+* Zeta -> Omega (you can go straight for Omega, you can skip Sigma).
 
 Please keep in mind that if you want to upgrade that involves retiring meaning your old bundles will be transferred to other active nodes and you will have to start collecting new bundles from scratch all over again!
 
