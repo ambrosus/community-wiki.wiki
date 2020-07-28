@@ -84,7 +84,7 @@ You can use the same VPS instance and even the same URL if you want to upgrade y
 * Zeta -> Sigma
 * Zeta -> Omega (you can go straight for Omega, you can skip Sigma).
 
-Please keep in mind that if you want to upgrade that involves retiring meaning your old bundles will be transferred to other active nodes and you will have to start collecting new bundles from scratch all over again!
+Please keep in mind that if you want to upgrade it involves retiring your existing node first. Meaning your collected bundles on your current node tier will be transferred to other active nodes and you will have to start collecting new bundles from scratch all over again on the higher tier!
 
 Step 1. Backup your state.json file from ambrosus-nop folder. For example copy it locally to your laptop. 
 
