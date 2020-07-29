@@ -1,4 +1,4 @@
-### Rewards Structure Atlas
+# Rewards Structure Atlas
 ![Reward structure](https://img.imageupload.net/2020/07/13/image8389101ee4937c52.png)
 _Graphic Credits to Captain Crypto. An updated version to the latest Cryptonomics 2.0 will follow._
 
@@ -7,8 +7,8 @@ Atlas rewards are cumulative over time, this picture explains that well
 _Graphic Credits to Captain Crypto. An updated version to the latest Cryptonomics 2.0 will follow._
 
 ### Node rewards ROI calculator
-The following website allows you to calculate your rewards. Be mindful that for Atlas the rewards are cumulative over time and the calculator shows rewards for Atlas _**after**_ a full year of running.
-![ROI](https://www.imageupload.net/image/o5kxW.png)
+The following website allows you to calculate your rewards. Be mindful of the fact that the figures below for Atlas nodes represent the earnings after 1 year of storing bundles, meaning rewards will be significant lower the first months and will ramp up over time.
+ ![ROI](https://img.imageupload.net/2020/07/29/image.png)
 
 ### Node payouts Atlas
 Your node will gather rewards for sheltering, once a month these figures are updated, the next payout date indicates when exactly. On the explorer you can also view the available payout balance, the forecast and your current balance. 
