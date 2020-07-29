@@ -1,14 +1,10 @@
 ### Network statistics
 First off you can use the [[Network Statistics|Network statistics]] to see if your node is healthy.
 
-### Node statistics / Reward tracking
+### Node statistics 
 You can enter your node address onto [https://amb.money/](https://amb.money/) under 'my nodes' to monitor the number of block mined (Apollo) or the number of bundles sheltered last 24 hours (Atlas).
 
 ![Statistics](https://img.imageupload.net/2020/07/24/image1d49e88a9f770ff8.png)
-
-### Apollo Reward tracking
-There is a community tool for daily reward tracking on Apollo's with a Python script. Check it out here:
-https://github.com/inlak16/AMB-NET-TouchBar-Dashboard/wiki/Track-daily-Apollo-rewards
 
 ### Nodeinfo  
 Current status of the Node can be viewed at /nodeinfo URL (if you hold an Atlas or Hermes), for example https://my-cool-amb-node.com/nodeinfo.
