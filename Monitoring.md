@@ -57,7 +57,7 @@ Use ‘df -h’ to check available diskspace
 
 A Macbook TouchBar Dashboard created for easily monitoring and controlling your ATLAS or APOLLO Node(s) on AMB-Net through BetterTouchTool
 
-https://github.com/inlak16/AMB-NET-TouchBar-Dashboard/tree/master/Code-Snippets
+https://github.com/inlak16/AMB-NET-TouchBar-Dashboard/
 
 ![Mac1](https://img.imageupload.net/2020/07/13/imagec5d135a8cceede96.png)
 
