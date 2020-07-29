@@ -1,4 +1,5 @@
 ### Rewards Structure Atlas
+The following image shows how the reward  structure for an Atlas node works including an example.
 ![Reward structure](https://img.imageupload.net/2020/07/13/image8389101ee4937c52.png)
 _Graphic Credits to Captain Crypto. An updated version to the latest Cryptonomics 2.0 will follow._
 
@@ -7,6 +8,7 @@ Atlas rewards are cumulative over time, this picture explains that well
 _Graphic Credits to Captain Crypto. An updated version to the latest Cryptonomics 2.0 will follow._
 
 ### Rewards Structure Apollo
+The following image shows how the reward structure for an Apollo node works including an example.
 ![apollo](https://img.imageupload.net/2020/07/13/image69ef0e11f063fe07.png)
 _Graphic Credits to Captain Crypto. An updated version to the latest Cryptonomics 2.0 will follow._
 
