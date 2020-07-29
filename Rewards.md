@@ -16,6 +16,6 @@ _Graphic Credits to Captain Crypto. An updated version to the latest Cryptonomic
 [The following website](https://amb.money/) allows you to calculate your rewards. Be mindful of the fact that the figures below for Atlas nodes represent the earnings after 1 year of storing bundles, meaning rewards will be significant lower the first months and will ramp up over time.
  ![ROI](https://img.imageupload.net/2020/07/29/image.png)
 
-### Apollo Reward tracking
+### Apollo Reward tracking into a csv file
 There is a community tool for daily reward tracking on Apollo's with a Python script. Check it out here:
 https://github.com/inlak16/AMB-NET-TouchBar-Dashboard/wiki/Track-daily-Apollo-rewards
