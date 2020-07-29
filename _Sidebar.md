@@ -33,7 +33,7 @@
 
 [[Updates|Updates]]
 
-[[Rewards|Rewards]]
+[[Rewards & Payouts|Rewards &Payouts]]
 
 [[Maintenance Atlas|Maintenance Atlas]]
 
