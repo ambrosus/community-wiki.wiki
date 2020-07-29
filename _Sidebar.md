@@ -20,6 +20,8 @@
 
 [[Hermes|Hermes]]
 
+[[Rewards|Rewards]]
+
 ### Installation
 [[Installation|Installation guides]]
 
