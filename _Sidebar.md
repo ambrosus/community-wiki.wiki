@@ -33,6 +33,8 @@
 
 [[Updates|Updates]]
 
+[[Rewards|Rewards]]
+
 [[Maintenance Atlas|Maintenance Atlas]]
 
 [[Maintenance Apollo|Maintenance Apollo]]
