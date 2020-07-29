@@ -13,4 +13,5 @@ To add the available payout to your node balance you need to launch the payout p
 
 After the payout function has been run the node balance increases with the available payout amount. You can now transfer or sell this amount (native AMB). Remember though that a minimum of 50 AMB a month is required to cover for gas fees, so don't empty the balance completely or your node will stop working.
 
+### Node payouts Apollo
 Please note, Apollo rewards are added instantly to your balance so there is no payout function for Apollo!
