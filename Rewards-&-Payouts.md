@@ -15,8 +15,8 @@ After the payout function has been run the node balance increases with the avail
 
 Please note, Apollo rewards are added instantly to your balance so there is no payout function for Apollo!
 
-### Node statistics 
-You can enter your node address onto [https://amb.money/](https://amb.money/) under 'my nodes' to monitor the number of block mined (Apollo) or the number of bundles sheltered last 24 hours (Atlas).
+### Node rewards
+You can enter your node address onto [https://amb.money/](https://amb.money/) under 'my nodes' to monitor the number of block mined (Apollo) or the number of bundles sheltered last 24 hours (Atlas) and also the payouts available.
 
 ![Statistics](https://img.imageupload.net/2020/07/24/image1d49e88a9f770ff8.png)
 
