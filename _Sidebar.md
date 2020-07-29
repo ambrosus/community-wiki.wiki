@@ -33,7 +33,7 @@
 
 [[Updates|Updates]]
 
-[[Rewards & Payouts|https://github.com/ambrosus/community-wiki/wiki/Rewards-&-Payouts]]
+[[Payouts|Payouts]]
 
 [[Maintenance Atlas|Maintenance Atlas]]
 
