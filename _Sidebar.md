@@ -20,7 +20,7 @@
 
 [[Hermes|Hermes]]
 
-[[Rewards|Rewards]]
+[[Rewards & ROI|Rewards]]
 
 ### Installation
 [[Installation|Installation guides]]
