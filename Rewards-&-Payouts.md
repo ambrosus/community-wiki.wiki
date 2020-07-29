@@ -1,4 +1,12 @@
 ### Node payouts Atlas
+![Reward structure](https://img.imageupload.net/2020/07/13/image8389101ee4937c52.png)
+_Graphic Credits to Captain Crypto. An updated version to the latest Cryptonomics 2.0 will follow._
+
+Atlas rewards are cumulative over time, this picture explains that well
+![Cumulative rewards explained](https://img.imageupload.net/2020/07/13/imagef9f6b59c4af1687c.png)
+_Graphic Credits to Captain Crypto. An updated version to the latest Cryptonomics 2.0 will follow._
+
+### Node payouts Atlas
 Your node will gather rewards for sheltering, once a month these figures are updated, the next payout date indicates when exactly. On the explorer you can also view the available payout balance, the forecast and your current balance. 
 
 ![Available payout](https://img.imageupload.net/2020/07/13/image776c6abe1b186a50.png)
