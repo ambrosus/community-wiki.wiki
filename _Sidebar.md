@@ -11,6 +11,8 @@
 
 [[Roadmap|Roadmap]]
 
+[[Whitepaper|https://ambrosus.com/assets/en/-White-Paper-V8-1.pdf]]
+
 ### Nodes types and tiers
 [[Node types|node types]]
 
