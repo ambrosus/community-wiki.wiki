@@ -27,7 +27,7 @@ To mitigate the risk of your node being breached by automated bots it's recommen
 
 In this file paste the following (you can edit 'maxretry' to decrease or increase the maximum failed login attempts):
 
-[sshd]
+> [sshd]
 
 enabled = true
 
