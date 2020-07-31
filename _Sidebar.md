@@ -67,3 +67,9 @@
 [[SDK Documentation|https://sdk.ambrosus.com/documentation]]
 
 [[API docs|https://dev.ambrosus.com/]]
+
+### Entrepeneurial
+
+[[Entrepeneur program|Entrepeneur]]
+
+[[Ambassador program|Ambassador]]
