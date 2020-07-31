@@ -32,7 +32,7 @@ The following can be used to update your node URL or IP in case of changed domai
 
 `Finish NOP`
 
-This change will be reflected on the amb-explorer AND your node should appear when entering the URL/IP in your browser under http://node1.domain.com/nodeinfo (or IP http://123.123.123.123/nodeinfo).
+This change will be reflected on the AMB-Explorer AND your node should appear when entering the URL/IP in your browser under http://node1.domain.com/nodeinfo (or IP http://123.123.123.123/nodeinfo).
 
 ### Node retiring Atlas
 This chapter explains the node retirement process. Use only if you want to stop running your node, permanently. This process is irreversible and you will loose all your sheltered bundles!
