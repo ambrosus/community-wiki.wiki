@@ -32,7 +32,7 @@ The following can be used to update your node URL or IP in case of changed domai
 
 `Finish NOP`
 
-This change will be reflected on the AMB-Explorer AND your node should appear when entering the URL/IP in your browser under http://node1.domain.com/nodeinfo (or IP http://123.123.123.123/nodeinfo).
+This change will be reflected on the Ambrosus Explorer AND your node should appear when entering the URL/IP in your browser under http://node1.domain.com/nodeinfo (or IP http://123.123.123.123/nodeinfo).
 
 ### Node retiring Atlas
 This chapter explains the node retirement process. Use only if you want to stop running your node, permanently. This process is irreversible and you will loose all your sheltered bundles!
@@ -59,7 +59,7 @@ This chapter explains the node retirement process. Use only if you want to stop 
 
 `docker-compose down` 
 
-6.	At this point your masternode is retired, as will be displayed on the Ambrosus explorer. Also your masternode stake will be released to your AMB native wallet. You can destroy your VPS instance if you no longer require it.
+6.	At this point your masternode is retired, as will be displayed on the Ambrosus Explorer. Also your masternode stake will be released to your AMB native wallet. You can destroy your VPS instance if you no longer require it.
 
 ### Node stake upgrade/downgrade (Atlas)
 You can use the same VPS instance and even the same URL if you want to upgrade your Atlas node. Example upgrade paths:
