@@ -1,5 +1,5 @@
 ## Explorer
-The ambrosus explorer shows information about the network transactions.  Your node once configured will also appear on Apollo resp. Atlas pages and showing transactions/bundles etc.
+The Ambrosus explorer shows information about the network transactions.  Your node once configured will also appear on Apollo resp. Atlas pages and showing transactions/bundles etc.
 
 ![Explorer](https://img.imageupload.net/2020/07/13/image30573ab97d01c945.png)
 
