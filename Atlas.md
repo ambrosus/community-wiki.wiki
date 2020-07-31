@@ -5,7 +5,7 @@ There are three tiers of Atlas Masternodes, ranging from largest data storage ca
 * Atlas Sigma (30k stake)
 * Atlas Zeta (10k stake)
 
-The rewards of a higher tier node are relatively higher than a lower tier (e.g. a Sigma node would give more than 3 times the reward of a Zeta node).
+The rewards of a higher tier node are relatively higher than a lower tier node(e.g. a Sigma node would give more than 3 times the reward of a Zeta node).
 
 ![Reward structure](https://img.imageupload.net/2020/07/13/image8389101ee4937c52.png)
 _Graphic Credits to Captain Crypto. An updated version to the latest Cryptonomics 2.0 will follow._
