@@ -2,16 +2,16 @@
 When you just want to move from one VPS instance and keep your node stake/tier use this chapter. This is different than a node stake/tier upgrade as described below. 
 The key is **not to retire** the old node! I read on Slack that somebody against advice retired during the switch and lost all its bundles. This is how to proceed:
 
-1) backup state.json with address + private key from old server locally, for example to your laptop or computer.
+1) Backup state.json with address + private key from old server locally, for example to your laptop or computer.
 The path to this file is 
 
 `cd ambrosus-nop/`
 
 `nano state.json`
 
-2) shutdown old server
+2) Shutdown old server
 
-3) re-install node on new server. Run setup.sh and follow the instructions to give your node details. When the installer asks you to choose your node address, you need to hit “use existing address” instead of “create a new address”. Add your private key from state.json and complete the setup.
+3) Re-install node on new server. Run setup.sh and follow the instructions to give your node details. When the installer asks you to choose your node address, you need to hit “use existing address” instead of “create a new address”. Add your private key from state.json and complete the setup.
 
 4) If you used an IP to install your Atlas: Change the IP on the new node using the instructions from Node IP change below. If you used an URL you only need to update your new node IP in DNS at the domain registar (namecheap for example).
 
