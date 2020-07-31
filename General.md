@@ -17,7 +17,7 @@ Step 4: You can store send scripts for easier use from this guide.
 
 ### AMB-NET-TouchBar-Dashboard for Mac
 
-A Macbook TouchBar Dashboard created for easily monitoring and controlling your Atlas or Apollo Node(s) on AMB-Net through BetterTouchTool
+A Macbook TouchBar Dashboard created for easily monitoring and controlling your Atlas or Apollo Node(s) on AMB-NET through BetterTouchTool
 
 https://github.com/inlak16/AMB-NET-TouchBar-Dashboard/ 
 
