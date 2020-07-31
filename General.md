@@ -9,11 +9,11 @@ Step 2: During the installation, you're asked about the directory where your Put
 
 ![Install dir](https://img.imageupload.net/2020/07/13/image09bacaa3010b642b.png)
 
-Step 3.Create a server group and press the 'satellite' to connect to them simultaniously
+Step 3: Create a server group and press the 'satellite' to connect to them simultaniously
 
 ![Group](https://img.imageupload.net/2020/07/13/image9eef5fb93b294d78.png)
 
-Step 4. You can store send scripts for easier use from this guide.
+Step 4: You can store send scripts for easier use from this guide.
 
 ### AMB-NET-TouchBar-Dashboard for Mac
 
