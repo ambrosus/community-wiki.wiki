@@ -70,6 +70,4 @@
 
 ### Entrepeneurial
 
-[[Entrepeneur program|Entrepeneur]]
-
-[[Ambassador program|Ambassador]]
+[[Entrepeneur & Ambassador program|Entrepeneur]]
