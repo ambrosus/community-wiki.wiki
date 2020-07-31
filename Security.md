@@ -29,15 +29,15 @@ In this file paste the following (you can edit 'maxretry' to decrease or increas
 
 > [sshd]
 
-enabled = true
+> enabled = true
 
-port = 22
+> port = 22
 
-filter = sshd
+> filter = sshd
 
-logpath = /var/log/auth.log
+> logpath = /var/log/auth.log
 
-maxretry = 3
+> maxretry = 3
 
 Save with CTRL + O and Enter and exit with Ctrl + X. Restart fail2ban with:
 
