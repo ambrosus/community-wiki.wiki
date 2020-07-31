@@ -7,7 +7,7 @@ This will result in a **loss of your tokens.**
 
 ### Manual swap via the bridge
 If you have tokens on Binance and want to swap now, you can use the [the bridge](https://bridge.ambrosus.com/).
-You need to have your ERC-20 AMB swapped to native AMB until September 1st, as that is the date the bridge is going to be closed.
+You need to have your ERC-20 AMB swapped to native AMB before September 1st, as that is the date the bridge is going to be closed.
 Ps. The bridge has been closed for exchanging native AMB into ERC-20 tokens, the bridge is now one way only.
 
 ### Sell ERC-20 and rebuy native AMB
