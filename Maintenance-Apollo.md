@@ -1,17 +1,17 @@
 ### Migrate VPS provider / Disaster recovery Apollo
 When you just want to move from one VPS instance and keep your node stake/tier use this chapter. This is different than a node stake upgrade as described below. The key is not to retire the old node!
 
-For changing server 
-1) backup state.json with address + private key from old server locally, for example to your laptop or computer.
+For changing server:
+1) Backup state.json with address + private key from old server locally, for example to your laptop or computer.
 The path to this file is 
 
 `cd ambrosus-nop/`
 
 `nano state.json`
 
-2) shutdown old server
+2) Shutdown old server
 
-3) re-install node on new server with 'use existing key' you saved away in step 1) from state.json
+3) Re-install node on new server with 'use existing key' you saved away in step 1) from state.json
 
 4) Before the node starts working page the blockchain must be in sync, typically takes 4+ hours. Your Apollo will be working right after the blockchain sync which can be verified the balance is increasing. 
 
@@ -32,9 +32,9 @@ Apollo retire is instantly, staked funds are directly available to your wallet. 
 ### Node stake change Apollo
 Increasing the stake of an Apollo involves retiring and staking again with a higher balance. There is no need for re-whitelisting as long as the new stake is higher than the whitelisted one. If its lower – then you need to re-whitelist your Apollo for the new stake.
  
-Step 1. Backup your state.json file from ambrosus-nop folder. For example copy it locally to client. 
+Step 1: Backup your state.json file from ambrosus-nop folder. For example copy it locally to client. 
 
-Step 2. Retire your node:
+Step 2: Retire your node:
 
 `cd ~/ambrosus-nop/output`
 
@@ -42,9 +42,9 @@ Step 2. Retire your node:
 
 select `retire` then `finish nop`
 
-Step 3. Add additional native AMB balance to wallet address (for example using the bridge, same as the initial onboarding or transfer from Exchange with native AMB). 
+Step 3: Add additional native AMB balance to wallet address (for example using the bridge, same as the initial onboarding or transfer from Exchange with native AMB). 
 
-Step 4. Start the setup again:
+Step 4: Start the setup again:
 
 `cd ~/ambrosus-nop/output`
 
