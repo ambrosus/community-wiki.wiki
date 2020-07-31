@@ -1,5 +1,5 @@
 ### Migrate VPS provider / Disaster restore
-When you just want to move from one VPS instance and keep your node stake/tier use this chapter. This different than a node stake/tier upgrade as described below. 
+When you just want to move from one VPS instance and keep your node stake/tier use this chapter. This is different than a node stake/tier upgrade as described below. 
 The key is **not to retire** the old node! I read on Slack that somebody against advice retired during the switch and lost all its bundles. This is how to proceed:
 
 1) backup state.json with address + private key from old server locally, for example to your laptop or computer.
