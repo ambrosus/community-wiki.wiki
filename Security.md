@@ -10,5 +10,34 @@ More information on how to disable root logon [here](https://support.us.ovhcloud
 Example for Hetzner, replace 77 with your new ssh port.
 `sudo ufw allow 77/tcp`
 
+### Fail2ban - Block IP addresses after failed login attempts (recommended)
+To mitigate the risk of your node being breached by automated bots it's recommended to install fail2ban. Fail2ban ensures that after 'x' amount of failed login attempts that IP address becomes blocked. To install fail2ban, run:
+
+'sudo apt-get update'
+
+'sudo apt-get upgrade -y'
+
+'sudo apt-get install -y fail2ban'
+
+'sudo systemctl start fail2ban'
+
+'sudo systemctl enable fail2ban'
+
+'sudo nano /etc/fail2ban/jail.local'
+
+In this file paste the following (you can edit "maxretry" to decrease or increase the maximum failed login attempts):
+
+'[sshd]
+enabled = true
+port = 22
+filter = sshd
+logpath = /var/log/auth.log
+maxretry = 3'
+
+Save with CTRL + O and Enter and exit with Ctrl + X. Restart fail2ban with:
+
+'sudo systemctl restart fail2ban'
+
+
 ### Node strengthen security (2FA) optional
 [Install 2FA](https://www.linuxbabe.com/ubuntu/two-factor-authentication-ssh-key-ubuntu-18-04) for your node to access SSH more securely.
