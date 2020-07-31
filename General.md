@@ -1,4 +1,4 @@
-In case you have multiple nodes a tool like MTPutty comes in handy that can connect to multiple nodes at once and where you can send multiple scripts/commands for example node update, OS updates etc. Unfortunately the node payout (Atlas) doesn’t work 100 as I can’t seem to get the arrow keys working. However you can still enter the payout commands and use the individual session (tab) to start the payout.
+In case you have multiple nodes a tool like MTPutty comes in handy that can connect to multiple nodes at once and where you can send multiple scripts/commands for example node update, OS updates etc. Unfortunately the node payout (Atlas) doesn’t work 100% as I can’t seem to get the arrow keys working. However you can still enter the payout commands and use the individual session (tab) to start the payout.
 
 ![Mputty](https://img.imageupload.net/2020/07/13/image20a35d7aa96511e5.png)
 
