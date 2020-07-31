@@ -75,7 +75,7 @@
 
 [[Entrepeneur & Ambassador program|Entrepeneur]]
 
-### Hardware & IoT
+### IEO
 
 [[Emerald Circuit IEO|Emerald Circuit]]
 
