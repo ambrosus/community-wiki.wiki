@@ -3,7 +3,7 @@ When you just want to move from one VPS instance and keep your node stake/tier u
 The key is **not to retire** the old node! I read on Slack that somebody against advice retired during the switch and lost all its bundles. This is how to proceed:
 
 1) Backup state.json with address + private key from old server locally, for example to your laptop or computer.
-The path to this file is 
+The path to this file is:
 
 `cd ambrosus-nop/`
 
