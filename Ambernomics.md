@@ -7,5 +7,4 @@
 
 [Cryptonomics IV (p. 7-10)](https://tech.ambrosus.com/wp-content/uploads/2020/07/Roadmap-July-2020-UPDATED-VERSION.pdf)
 
-### Whitepaper
-[Whitepaper](https://ambrosus.com/assets/en/-White-Paper-V8-1.pdf)
+ 
