@@ -9,7 +9,7 @@ The path to this file is:
 
 `nano state.json`
 
-2) Shutdown old server.
+2) Shutdown old server (do not destroy or remove the server yet!)
 
 3) Re-install node on new server. Run setup.sh and follow the instructions to give your node details. When the installer asks you to choose your node address, you need to hit “use existing address” instead of “create a new address”. Add your private key from state.json and complete the setup.
 
