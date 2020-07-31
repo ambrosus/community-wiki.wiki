@@ -14,7 +14,7 @@ If you still want to upgrade manually use:
 At the moment there is no way to verify if you have the latest version other then running the check script. 
  
 ### Node system update (OS) manually
-This is the equivalent of Windows Update but then for Linux (Ubuntu example). You should keep your node up-to-date, on a regular basis. Don’t forget to have a good backup strategy in place. This command updates your system.
+This is the equivalent of Windows Update but then for Linux (Ubuntu example). You should update your node on a regular basis. Don’t forget to have a good backup strategy in place. This command updates your system.
 
 `sudo apt-get update && sudo apt-get upgrade -y `
 
