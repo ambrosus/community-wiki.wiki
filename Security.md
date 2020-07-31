@@ -28,15 +28,15 @@ To mitigate the risk of your node being breached by automated bots it's recommen
 In this file paste the following (you can edit 'maxretry' to decrease or increase the maximum failed login attempts):
 
 > [sshd]
-
+>
 > enabled = true
-
+>
 > port = 22
-
+>
 > filter = sshd
-
+>
 > logpath = /var/log/auth.log
-
+>
 > maxretry = 3
 
 Save with CTRL + O and Enter and exit with Ctrl + X. Restart fail2ban with:
