@@ -13,6 +13,9 @@
 
 [[Whitepaper|https://ambrosus.com/assets/en/-White-Paper-V8-1.pdf]]
 
+[[Blog|https://blog.ambrosus.com/]]
+
+
 ### Nodes types and tiers
 [[Node types|node types]]
 
@@ -71,3 +74,8 @@
 ### Entrepeneurial
 
 [[Entrepeneur & Ambassador program|Entrepeneur]]
+
+## IEO
+
+[[Emerald Circuit|Emerald Circuit]]
+
