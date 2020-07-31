@@ -39,7 +39,7 @@ This chapter explains the node retirement process. Use only if you want to stop 
 
 1.	Verify your node is running on at least version using the check script.
 
-2.	After the nodes is updated to the latest version, you can retire and start transfer procedure by running from ambrosus-nop directory
+2.	After the nodes is updated to the latest version, you can retire and start transfer procedure by running from ambrosus-nop directory:
 
 ` cd ambrosus-nop`
 
@@ -53,7 +53,7 @@ This chapter explains the node retirement process. Use only if you want to stop 
 
 4.	Once the bundles are transferred - the menu will offer to retire your Atlas node. Hit YES and your node gets deactivated.
 
-5.	Shutdown your node
+5.	Shutdown your node.
 
 `cd ./output`
 
