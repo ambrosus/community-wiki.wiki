@@ -10,7 +10,7 @@ If you have tokens on Binance and want to swap now, you can use the [the bridge]
 You need to have your ERC-20 AMB swapped to native AMB before September 1st, as that is the date the bridge is going to be closed.
 Ps. The bridge has been closed for exchanging native AMB into ERC-20 tokens, the bridge is now one way only. 
 
-A complete guide to the bridge can be found [here](https://bridge.ambrosus.com/Instructions). Additionally on the second bridge transaction Metamask may miscalculate for an extremely high transaction fee. In this case click the edit button in the Metamask fee UI and enter around 50 Gwei and 100000 gas (~ 0,7$) [refer to EthGasStation](https://www.ethgasstation.info/) to get it to work for reasonable cost.
+A complete guide to the bridge can be found [here](https://bridge.ambrosus.com/Instructions). Additionally on the second bridge transaction Metamask may miscalculate for an extremely high transaction fee. In this case click the edit button in the Metamask fee UI and enter around 50 Gwei and 100000 gas (~ 0,7$) and refer to [EthGasStation](https://www.ethgasstation.info/) to get it to work for reasonable cost.
 
 ### Sell ERC-20 and rebuy native AMB
 Alternatively, you can sell on Binance to BTC and re-buy AMB on an exchange that supports native AMB. Note that price fluctuations can occur using this method. 
