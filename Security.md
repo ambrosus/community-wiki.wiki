@@ -39,7 +39,9 @@ In this file paste the following (you can edit 'maxretry' to decrease or increas
 >
 > maxretry = 3
 
-Save with CTRL + O and Enter and exit with Ctrl + X. Restart fail2ban with:
+Save with CTRL + O and Enter and exit with Ctrl + X. 
+
+Restart fail2ban with:
 
 `sudo systemctl restart fail2ban`
 
