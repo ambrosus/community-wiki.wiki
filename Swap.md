@@ -2,13 +2,13 @@
 Currently the network is undergoing a swap from ERC-20 based token to native AMB.  Exchange Kucoin has completed the swap already succesfully. Exchanges Probit and P2PB2B also support native AMB. No information on a Binance token swap has been announced yet. More information on the swap can be found [here](https://blog.ambrosus.com/full-transition-to-native-amber-7eb236590d5b).
 
 ### Transfer from Kucoin to Binance
-Please **do not** transfer native AMB exchanges to ERC-20 AMB only addresses, for example from Kucoin to Binance or vice versa.
+Please **do not** transfer native AMB from exchanges to ERC-20 AMB only addresses, for example from Kucoin to Binance or vice versa.
 This will result in a **loss of your tokens.**
 
 ### Manual swap via the bridge
 If you have tokens on Binance and want to swap now, you can use the [the bridge](https://bridge.ambrosus.com/).
 You need to have your ERC-20 AMB swapped to native AMB before September 1st, as that is the date the bridge is going to be closed.
-Ps. The bridge has been closed for exchanging native AMB into ERC-20 tokens, the bridge is now one way only.
+Ps. The bridge has been closed for exchanging native AMB into ERC-20 tokens, the bridge is now one way only. 
 
 ### Sell ERC-20 and rebuy native AMB
 Alternatively, you can sell on Binance to BTC and re-buy AMB on an exchange that supports native AMB. Note that price fluctuations can occur using this method. 
