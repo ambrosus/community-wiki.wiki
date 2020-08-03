@@ -11,7 +11,7 @@ The path to this file is:
 
 2) Shutdown old server (do not destroy / remove the server yet!)
 
-3) Re-install node on new server with 'use existing key' you saved away in step 1) from state.json
+3) Re-install node on new server. Run setup.sh and follow the instructions to give your node details. When the installer asks you to choose your node address, you need to hit “use existing address” instead of “create a new address”. Add your private key from state.json and complete the setup.
 
 4) If you used an IP to install your Atlas: Change the IP on the new node using the instructions from Node IP change below. If you used an URL you only need to update your new node IP in DNS at the domain registar (namecheap for example).
 
