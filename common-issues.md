@@ -48,7 +48,10 @@ Run on **source** and **target** node after transfer of files finished:
 `sudo docker start parity`
 
 ### Zero node balance
-When you run the payouts some users have emptied their node balance completely. Remember the must be a minumum of 50 AMB/month on your node to cover for transaction (gas) fees. Failing to do so may result in your node not working (Apollo not getting block rewards, Atlas not receiving bundles). 
+When you run the payouts some users have emptied their node balance completely. Remember the must be a minimum of approx 50 AMB/month on your node to cover for transaction (gas) fees. Failing to do so may result in your node not working (Apollo not getting block rewards, Atlas not receiving bundles). 
+For Atlas the logs will be displayed like this:
+"timestamp": "2020-08-05T03:11:29.706Z",
+      "message": "Not enough funds to pay for gas"
 
 ### Check listing on explorer
 Your node should be listed here, indicating ‘onboarded’. If not reach out to the support team that gave you the whitelisting confirmation.
