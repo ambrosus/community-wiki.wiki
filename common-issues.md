@@ -75,7 +75,7 @@ Running a node requires a VPS that has 2GB RAM, 2VCPU and initially minimum 40GB
  “Failed to resolve: No donors available for downloading bundle”.
 Such message means that Atlas was trying to download the bundle from all available sources, but failed to do so. This is usually caused by some network operation interruption at the time of challenge resolution.  There is nothing you as node holder can do about it.
 
-### Nodeinfo Failed to resolve: Transaction ran out of gas.
+### Nodeinfo “Failed to resolve: Transaction ran out of gas.“
 This error applies to nodes on the network that are transferring (retiring) their bundles to others, but ran out of gas. Then the node that wants to shelter such a bundle gets logs that you see on your nodeinfo. There is nothing you as receiving node holder can do about it. The node owner who is retiring should increase its balance.
 
 ### Firewall issues
