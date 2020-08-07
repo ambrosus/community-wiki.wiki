@@ -65,7 +65,7 @@ The following can be used cleanup unused docker resources.
 
 ### Inactive Apollo elimination
 Take care of your node and make sure its running consistently. If yours goes offline for 30 consecutive days the node will be automatically eliminated.
-You have 30 days after retirement to onboard again with your 250k stake, else you will loose that spot. So to summarize you have 30 days to retirement then 30 days until whitelisting is removed.
+You have 30 days after retirement to onboard again with your stake, else you will loose that spot. So to summarize you have 30 days to retirement then 30 days until whitelisting is removed. This is especially important for those who have 250k Apollo spots which you will not get back as the stake is nowadays 1 million AMB!
 
 Q: What is the timeframe for elemination (days/weeks/months?) 
 
