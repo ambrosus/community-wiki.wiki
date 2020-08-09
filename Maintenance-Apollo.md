@@ -1,5 +1,5 @@
 ### Migrate VPS provider / Disaster recovery Apollo
-When you just want to move from one VPS instance and keep your node stake/tier use this chapter. This is different than a node stake upgrade as described below. The key is not to retire the old node!
+When you just want to move from one VPS instance or VPS provider and keep your node stake/tier use this chapter. This is different than a node stake upgrade as described below. The key is not to retire the old node!
 
 For changing server:
 1) Backup state.json with address + private key from old server locally, for example to your laptop or computer.
