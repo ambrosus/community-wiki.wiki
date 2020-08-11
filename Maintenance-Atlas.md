@@ -86,7 +86,9 @@ Step 8. Wait until you have confirmation about your onboarding/whitelisting -> r
 
 
 ### Node check stored bundles Atlas
-This command will tell you the stored number of bundles on your node.
+The easiest way to see your bundle count is to check the [explorer](https://explorer.ambrosus.com/atlas).
+
+Alternatively, this command will tell you the stored number of bundles on your node.
 
 `docker exec -it mongod mongo ambrosus --eval "db.bundle_metadata.find({'repository.status': 'SHELTERED'}).count()"`
 
