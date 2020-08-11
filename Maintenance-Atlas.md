@@ -38,7 +38,7 @@ This change will be reflected on the Ambrosus Explorer AND your node should appe
 ### Node retiring Atlas
 This chapter explains the node retirement process. Use only if you want to stop running your node, permanently. This process is irreversible and you will loose all your sheltered bundles!
 
-1.	Verify your node is running on at least version using [the check script](https://github.com/ambrosus/community-wiki/wiki/Maintenance-Atlas#node-retiring-atlas).
+1.	Verify your node is running on at least version using [the check script](https://github.com/ambrosus/community-wiki/wiki/Self-check).
 
 2.	After the node is updated to the latest version, you can retire and start transfer procedure by running from ambrosus-nop directory:
 
