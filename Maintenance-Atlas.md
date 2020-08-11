@@ -50,7 +50,7 @@ This chapter explains the node retirement process. Use only if you want to stop 
 
  `you will get process started message and can quit NOP`
 
-3.	Now bundles start transferring to available Atlas nodes one by one. You can start NOP from time via ‘yarn start ‘ from to time to check on your retirement process (just repeat step 2 and confirm or cancel the procedure, if necessary).
+3.	Now bundles start transferring to available Atlas nodes one by one. You can start NOP from time via ‘yarn start ‘ from to time to check on your retirement process (just repeat step 2 and confirm or cancel the procedure, if necessary). You can monitor the bundle transfer process on your nodeinfo page.
 
 4.	Once the bundles are transferred - the menu will offer to retire your Atlas node. Hit YES and your node gets deactivated.
 
