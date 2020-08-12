@@ -31,8 +31,14 @@ Let's say you get 1 bundle per day. The first month rewards will be $ 0.075 per 
  
 Each added month will add $ 0.075 to the daily bundle rewards, so it will look like this:
 
-* The first payout (28 days) you will receive 28x0.075=$2.10 if you are getting 1 bundle a day.  
-* At the final payout, you will also receive the final 22% for successfully storing the bundle for a year. Those will continue on every month from now on, which will add up to the 78%, getting you the full bundle reward of $ 1.25 per bundle each day from now on.
+* The first payout (after 28 days) you will receive rewards from that 28 bundles which equals 28x0.075= $2.10 
+if you are getting 1 bundle a day.
+ 
+* The second payout you will receive at least an additional bundle daily which should double your total number of bundles, bringing it to at least 56.
+2x28= 56  
+ 
+* The Third payout will net you with 84 bundles, going after the principle again that you receive 1 Bundle daily.
+3x28=84 And so on..
  
 Let's say you successfully sheltered 365 bundles in a year, the last payout would give you a total extra of:
 365*0.275=$100.375
