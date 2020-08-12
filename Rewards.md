@@ -33,7 +33,7 @@ if you are getting 1 bundle a day.
   
 At the final payout, you will also receive the final 22% for successfully storing the bundle for a year. Those will continue on every month from now on, which will add up to the 78%, getting you the full bundle reward of $ 1.25 per bundle each day from now on.
  
-Let's say you successfully sheltered 365 bundles in a year, the last payout would nail you a total extra of:
+Let's say you successfully sheltered 365 bundles in a year, the last payout would give you a total extra of:
 365*0.275=$100.37
 
 
