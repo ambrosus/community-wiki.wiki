@@ -3,17 +3,47 @@ Bundle costs are scaled to $25 every month, so if the AMB price increases, bundl
 
 ### Rewards Structure Atlas
 The following image shows how the reward structure for an Atlas node works including an example.
-![Reward structure](https://img.imageupload.net/2020/07/13/image8389101ee4937c52.png)
-_Graphic Credits to Captain Crypto. An updated version to the latest Cryptonomics 2.0 will follow._
-
 Every uploaded bundle is worth $25.
 
 * 50% of that is reserved for Developer Fee Fund, and the other 50% is divided by Apollo and Atlas Nodes.
 * 30% ($3.75) of that $12.50 goes to the Apollo Nodes, leaving $8.75 for Atlas Nodes.
 
-Atlas rewards are cumulative over time, this picture explains that well
+A bundle is stored in 7 Atlas Nodes, and each of those Nodes will get 1/7th ($1.25) of the $8.75.
+ 
+For every bundle of data stored for one year, the Atlas operator is compensated 78% of that bundle, paid out in regular intervals of 28 days over 12 months. The remaining 22% (known as the bonus unlock) is compensated in the final 28 day period as a completion bonus for successfully sheltering the bundle for the 1 year storage period.
+
+![Reward structure](https://img.imageupload.net/2020/07/13/image8389101ee4937c52.png)
+_Graphic Credits to Captain Crypto. An updated version to the latest Cryptonomics 2.0 will follow._
+
+Atlas rewards are cumulative over time. Bundle rewards distribution is every 28 days, which translates to 13 months.
+You get $1.25 for each bundle in a year. 78% of that $ 1.25 will be divided by 12 , and the 13th payout is for the remaining 22% after successfully sheltering the bundle in storage for a year.
+ 
+Payouts will include all bundles sheltered 
+* 78% of $ 1.25 = $ 0.975 
+* 22% of $ 1.25 = $ 0.275 (Bonus for successfully storing a bundle for a whole year.)
+
+0.975/13 = 0.075 (Reward per bundle every 28 days.)
+Let's say you get 1 bundle per day. The first month rewards will be $ 0.075 per bundle each day. If you continue to store 1 bundle everyday for the entire year, then every month you will generate more and more.
+ 
+Each added month will add $ 0.075 to the daily bundle rewards, so it will look like this:
+
+![Image](https://img.imageupload.net/2020/08/12/imagecabf999e26c0961d.png)
+
+The first payout (28 days) you will receive 
+28x0.075=$2.10 
+if you are getting 1 bundle a day.
+  
+At the final payout, you will also receive the final 22% for successfully storing the bundle for a year. Those will continue on every month from now on, which will add up to the 78%, getting you the full bundle reward of $ 1.25 per bundle each day from now on.
+ 
+Let's say you successfully sheltered 365 bundles in a year, the last payout would nail you a total extra of:
+365*0.275=$100.37
+
 ![Cumulative rewards explained](https://img.imageupload.net/2020/07/13/imagef9f6b59c4af1687c.png)
 _Graphic Credits to Captain Crypto. An updated version to the latest Cryptonomics 2.0 will follow._
+
+Running VPS for a node will cost approximately:
+* $7 a month when using [Hetzner](https://github.com/ambrosus/community-wiki/wiki/Installation-guides), including 21% VAT. 7/0.075=94, which is the total amount of bundles you need to cover your monthly costs for the entire year if you are running a server Hetzner
+* $18 a month when using [Digital Ocean](https://github.com/ambrosus/community-wiki/wiki/Installation-guides), including 21% VAT. 18/0.07= 245,which is the total amount of bundles you need to cover your monthly costs for the entire year if you are running a server on Digital Ocean
 
 ### Rewards Structure Apollo
 The following image shows how the reward structure for an Apollo node works including an example.
