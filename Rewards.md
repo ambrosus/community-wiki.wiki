@@ -15,10 +15,10 @@ For every bundle of data stored for one year, the Atlas operator is compensated 
 ![Reward structure](https://img.imageupload.net/2020/07/13/image8389101ee4937c52.png)
 _Graphic Credits to Captain Crypto. An updated version to the latest Cryptonomics 2.0 will follow._
 
+<img align="left" src="https://img.imageupload.net/2020/08/12/imagecabf999e26c0961d.png">
 Atlas rewards are cumulative over time. Bundle rewards distribution is every 28 days, which translates to 13 months.
-You get $1.25 for each bundle in a year. 78% of that $ 1.25 will be divided by 12 , and the 13th payout is for the remaining 22% after successfully sheltering the bundle in storage for a year.
- 
-Payouts will include all bundles sheltered 
+You get $1.25 for each bundle in a year. 78% of that $ 1.25 will be divided by 12 , and the 13th payout is for the remaining 22% after successfully sheltering the bundle in storage for a year. Payouts will include all bundles sheltered.
+
 * 78% of $ 1.25 = $ 0.975 
 * 22% of $ 1.25 = $ 0.275 (Bonus for successfully storing a bundle for a whole year.)
 
@@ -26,8 +26,6 @@ Payouts will include all bundles sheltered
 Let's say you get 1 bundle per day. The first month rewards will be $ 0.075 per bundle each day. If you continue to store 1 bundle everyday for the entire year, then every month you will generate more and more.
  
 Each added month will add $ 0.075 to the daily bundle rewards, so it will look like this:
-
-![Image](https://img.imageupload.net/2020/08/12/imagecabf999e26c0961d.png)
 
 The first payout (28 days) you will receive 
 28x0.075=$2.10 
@@ -38,8 +36,12 @@ At the final payout, you will also receive the final 22% for successfully storin
 Let's say you successfully sheltered 365 bundles in a year, the last payout would nail you a total extra of:
 365*0.275=$100.37
 
+
+
+
 ![Cumulative rewards explained](https://img.imageupload.net/2020/07/13/imagef9f6b59c4af1687c.png)
 _Graphic Credits to Captain Crypto. An updated version to the latest Cryptonomics 2.0 will follow._
+
 
 Running VPS for a node will cost approximately:
 * $7 a month when using [Hetzner](https://github.com/ambrosus/community-wiki/wiki/Installation-guides), including 21% VAT. 7/0.075=94, which is the total amount of bundles you need to cover your monthly costs for the entire year if you are running a server Hetzner
