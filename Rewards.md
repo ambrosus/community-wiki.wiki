@@ -39,9 +39,10 @@ if you are getting 1 bundle a day.
  
 * The Third payout will net you with 84 bundles, going after the principle again that you receive 1 Bundle daily.
 3x28=84 And so on..
+
+* At the final payout, you will also receive the final 22% for successfully storing the bundle for a year. Those will continue to appear on every payout from now on, because every payout from now on should have bundles that have successfully been sheltered for the contract duration (1 year).
  
-Let's say you successfully sheltered 365 bundles in a year, the last payout would give you a total extra of:
-365*0.275=$100.375
+* Let's say you successful sheltered 365 bundles in a year, the last payout of every successfully completion of a sheltered bundle will nail you a total extra of: 365*0.275=$100.375
 
 
 ![Cumulative rewards explained](https://img.imageupload.net/2020/07/13/imagef9f6b59c4af1687c.png)
@@ -51,6 +52,9 @@ _Graphic Credits to Captain Crypto. An updated version to the latest Cryptonomic
 Running VPS for a node will cost approximately:
 * $7 a month when using [Hetzner](https://github.com/ambrosus/community-wiki/wiki/Installation-guides), including 21% VAT. 7/0.075=94, which is the total amount of bundles you need to cover your monthly costs for the entire year if you are running a server Hetzner.
 * $18 a month when using [Digital Ocean](https://github.com/ambrosus/community-wiki/wiki/Installation-guides), including 21% VAT. 18/0.07= 245, which is the total amount of bundles you need to cover your monthly costs for the entire year if you are running a server on Digital Ocean.
+
+Every bundle after that will generate you profit. An Omega generates 1~3 Bundles each day. 1x0.075=0.075 and 3x0.075=0.225 .
+Which means an Omega will generate +/- $ 0.15 a day in the FIRST MONTH.
 
 By the third month your Omega's VPS costs should be covered by the bundle rewards payout, and the last 9 months should grab you a nice profit -IF- of course you decide to payout your AMB. You can lower your initial months of VPS costs by using the referral codes in the installation guides (that is if you are a new customer to either DO or Hetzner).
 
