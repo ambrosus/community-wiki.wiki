@@ -16,7 +16,7 @@ For every bundle of data stored for one year, the Atlas operator is compensated 
 _Graphic Credits to Captain Crypto. An updated version to the latest Cryptonomics 2.0 will follow._
 
 <img align="left" src="https://img.imageupload.net/2020/08/12/imagecabf999e26c0961d.png">
-Atlas rewards are cumulative over time. Bundle rewards distribution is every 28 days, which translates to 13 months.
+Bundle rewards distribution is every 28 days, which translates to 13 months.
 You get $1.25 for each bundle in a year. 78% of that $ 1.25 will be divided by 12 , and the 13th payout is for the remaining 22% after successfully sheltering the bundle in storage for a year. 
 
 Payouts will include all bundles sheltered.
