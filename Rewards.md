@@ -1,3 +1,6 @@
+### Bundle costs
+Bundle costs are scaled to $25 every month, so if the AMB price increases, bundle will cost less AMB. Its implemented this way for the Hermes owners to be able to forecast their costs for at least one month, provided that they buy enough AMBs for the month up front once the bundle fee is set in the start of the month. This was specifically added to the cryptoeconomics to ensure bundle production stability and Hermes owners’ ability to produce with no interruptions, to avoid them running out of monthly budget before the actual end of the period
+
 ### Rewards Structure Atlas
 The following image shows how the reward  structure for an Atlas node works including an example.
 ![Reward structure](https://img.imageupload.net/2020/07/13/image8389101ee4937c52.png)
