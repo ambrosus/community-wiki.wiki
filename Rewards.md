@@ -46,6 +46,8 @@ Running VPS for a node will cost approximately:
 * $7 a month when using [Hetzner](https://github.com/ambrosus/community-wiki/wiki/Installation-guides), including 21% VAT. 7/0.075=94, which is the total amount of bundles you need to cover your monthly costs for the entire year if you are running a server Hetzner.
 * $18 a month when using [Digital Ocean](https://github.com/ambrosus/community-wiki/wiki/Installation-guides), including 21% VAT. 18/0.07= 245, which is the total amount of bundles you need to cover your monthly costs for the entire year if you are running a server on Digital Ocean.
 
+By the third month your Omega's VPS costs should be covered by the bundle rewards payout, and the last 9 months should grab you a nice profit -IF- of course you decide to payout your AMB. You can lower your initial months of VPS costs by using the referral codes in the installation guides (that is if you are a new customer to either DO or Hetzner).
+
 ### Rewards Structure Apollo
 The following image shows how the reward structure for an Apollo node works including an example.
 ![apollo](https://img.imageupload.net/2020/07/13/image69ef0e11f063fe07.png)
