@@ -13,7 +13,5 @@ Ps. The bridge has been closed for exchanging native AMB into ERC-20 tokens, the
 
 A complete guide to the bridge can be found [here](https://bridge.ambrosus.com/Instructions). Additionally on the second bridge transaction Metamask may miscalculate for an extremely high transaction fee. In this case click the edit button in the Metamask fee UI and enter around 50 Gwei and 100000 gas (~ 0,7$) and refer to [EthGasStation](https://www.ethgasstation.info/) to get it to work for a reasonable cost.
 
-### Sell ERC-20 and rebuy native AMB
-Alternatively, you can sell on Binance to BTC and re-buy AMB on an exchange that supports native AMB. Note that price fluctuations can occur using this method. 
 
 
