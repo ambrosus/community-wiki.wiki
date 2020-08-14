@@ -102,7 +102,7 @@ MongoDB server version: 4.0.10
  **9** -> This is the number of bundles you are currently sheltering.
 
 To see a list of bundles use:
-docker exec -it mongod mongo ambrosus --eval "db.bundle_metadata.find({'repository.status': 'SHELTERED'}).sort( {holdUntil: 1 } ) "
+`docker exec -it mongod mongo ambrosus --eval "db.bundle_metadata.find({'repository.status': 'SHELTERED'}).sort( {holdUntil: 1 } ) "`
 
 ### Node cache cleanup
 The following can be used cleanup unused docker resources.
