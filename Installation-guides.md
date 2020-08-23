@@ -27,3 +27,41 @@ Please also note only Ubuntu 18.04 LTS is currently supported. Users trying Ubun
 * output/chains (directory) - Blockchain data.
 * output/data (directory) - Mongo DB data.
  
+### Firewall
+**Hermes & Atlas:**
+
+Port range: 80 Protocol: TCP
+
+Port range: 30303 Protocol: TCP
+
+Port range: 30303 Protocol: UDP
+
+Port range: 22 (SSH)
+
+`sudo ufw default allow outgoing
+sudo ufw default deny incoming
+sudo ufw allow http/tcp
+sudo ufw allow 30303/tcp
+sudo ufw allow 30303/udp
+sudo ufw allow ssh/tcp
+sudo ufw logging on
+sudo ufw -f enable
+sudo ufw status`
+
+**Apollo:**
+
+Port range: 30303 Protocol: TCP
+
+Port range: 30303 Protocol: UDP
+
+Port range: 22 (SSH)
+
+
+`sudo ufw default allow outgoing
+sudo ufw default deny incoming
+sudo ufw allow 30303/tcp
+sudo ufw allow 30303/udp
+sudo ufw allow ssh/tcp
+sudo ufw logging on
+sudo ufw -f enable
+sudo ufw status`
