@@ -69,4 +69,4 @@ _Graphic Credits to Captain Crypto. An updated version to the latest Cryptonomic
 
 ### Apollo Reward tracking on a node into a csv file 
 There is a community tool for automatic daily reward tracking on Apollo's with a Python script. Check out the installation guide and script here:
-https://github.com/inlak16/AMB-NET-TouchBar-Dashboard/wiki/Track-daily-Apollo-rewards
+[Apollo automatic Reward tracking](https://github.com/inlak16/AMB-NET-TouchBar-Dashboard/wiki/Track-daily-Apollo-rewards)
