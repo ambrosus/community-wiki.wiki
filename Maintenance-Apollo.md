@@ -9,7 +9,9 @@ The path to this file is
 
 `nano state.json`
 
-2) Shutdown old server
+2) Shutdown old server (do not destroy the old server yet!)
+
+`sudo shutdown -h now`
 
 3) Re-install node on new server. Run setup.sh and follow the instructions to give your node details. When the installer asks you to choose your node address, you need to hit “use existing address” instead of “create a new address”. Add your private key from state.json and complete the setup. Please note: you can skip the token swap (bridge) part, the transfer of money onto your wallet, and the whitelist approval as that should already be done on the first install. But please don't forget to run the last step from the install guide ->  setup2.sh.
 
