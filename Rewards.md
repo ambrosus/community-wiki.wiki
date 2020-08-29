@@ -40,9 +40,9 @@ if you are getting 1 bundle a day.
 * The Third payout will net you with 84 bundles, going after the principle again that you receive 1 Bundle daily.
 3x28=84 And so on..
 
-* At the final payout, you will also receive the final 22% for successfully storing the bundle for a year. Those will continue to appear on every payout from now on, because every payout from now on should have bundles that have successfully been sheltered for the contract duration (1 year).
+* At the final payout, you will also receive the final 22% for successfully storing the bundle for a year. Those bonus unlocks will continue to appear on every payout from now on, because every payout from now on should have bundles that have successfully been sheltered for the contract duration (1 year).
  
-* Let's say you successful sheltered 365 bundles in a year, the last payout of every successfully completion of a sheltered bundle will nail you a total extra of: 365*0.275=$100.375
+* Let's say you successful sheltered 20 bundles for a year, that have reached the full storage cycle that month. The payout of every successfully completion of a sheltered bundle will nail you a total extra of: 20*0.275=$5,75
 
 
 ![Cumulative rewards explained](https://img.imageupload.net/2020/07/13/imagef9f6b59c4af1687c.png)
