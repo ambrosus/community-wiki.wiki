@@ -13,5 +13,7 @@ Ps. The bridge has been closed for exchanging native AMB into ERC-20 tokens, the
 
 A complete guide to the bridge can be found [here](https://bridge.ambrosus.com/Instructions). Additionally on the second bridge transaction Metamask may miscalculate for an extremely high transaction fee. In this case click the edit/advanced button in the Metamask fee UI and enter the Gwei according to the current rate from [EthGasStation](https://www.ethgasstation.info/) and 100000 gas to get it to work for a reasonable cost.
 
+You can check your bridge swap status by using the bridge [Status check](https://bridge.ambrosus.com/StatusChecker) function.
+
 
 
