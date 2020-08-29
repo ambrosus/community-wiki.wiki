@@ -48,6 +48,7 @@ if you are getting 1 bundle a day.
 ![Cumulative rewards explained](https://img.imageupload.net/2020/07/13/imagef9f6b59c4af1687c.png)
 _Graphic Credits to Captain Crypto. An updated version to the latest Cryptonomics 2.0 will follow._
 
+<img align="right" src="https://img.imageupload.net/2020/08/29/image0b118f2d4dcd5d01.png">
 
 Running VPS for a node will cost approximately:
 * $7 a month when using [Hetzner](https://github.com/ambrosus/community-wiki/wiki/Installation-guides), including 21% VAT. 7/0.075=94, which is the total amount of bundles you need to cover your monthly costs for the entire year if you are running a server Hetzner.
@@ -58,8 +59,7 @@ Which means an Omega will generate +/- $ 0.15 a day in the FIRST MONTH.
 
 Around the fourth month your Omega's VPS costs should be covered by the bundle rewards payout, and the last 8 months should grab you a nice profit -IF- of course you decide to payout your AMB. You can lower your initial months of VPS costs by using the referral codes in the [installation guides](https://github.com/ambrosus/community-wiki/wiki/Installation-guides) (that is if you are a new customer to either DO or Hetzner).
 
-![Rewards illustration](https://img.imageupload.net/2020/08/29/image0b118f2d4dcd5d01.png)
-Please not this is for illustration purposes and the rewards can vary by the variables 1) bundles received per month and 2) the price of AMB at the moment of payout 3) Your VPS costs.
+Please not the shown reward image is for illustration purposes only. Your result may vary by the variables 1) bundles received per month and 2) the price of AMB at the moment of payout 3) Your VPS costs 4) your node tier.
 
 ### Rewards Structure Apollo
 The following image shows how the reward structure for an Apollo node works including an example.
