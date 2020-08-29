@@ -161,4 +161,22 @@ Navigating to a domain name http://yournodeip/ a working node will return the fo
   "reason": "Not found: Unknown path, see API documentation at: https://dev.ambrosus.com/"
 }
 
+### Atlas stuck on migration tasks
+There have been cases where a node is stuck in the startup process for days. The nodeinfo page keeps blank and the atlas worker logs shows the following error.
+> Another migration is running. Waiting for it to end.
+> yarn run v1.22.4
+> $ ts-node ./src/tasks/migrate
 
+You can attempt to erase the local database and it will attempt to restore the bundles from the blockchain. However, use this script only as instructed its not something to be tried at random. Also note its common that upon startup migration jobs are run, so don't confuse that with this issue.
+
+`cd ambrosus-nop/output`
+
+`sudo docker-compose stop`
+
+`cd data`
+
+`sudo rm -rf db`
+
+`../`
+
+`sudo docker-compose start`
