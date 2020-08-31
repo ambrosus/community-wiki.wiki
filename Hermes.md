@@ -2,6 +2,10 @@ Hermes Masternodes upload data onto the network. They are the original producers
 
 Hermes Masternodes participate in the system because it satisfies their need to store data with specific guaranties, conditions and rules. Because they are data producers, they must provide an amount of AMB proportional to the amount of data they are uploading on to the system.
 
+## Factsheet AMB-Dashboard
+
+https://tech.ambrosus.com/wp-content/uploads/2019/05/Factsheet_AMB-DASH_Client_V1.0.pdf
+
 ### Public test Hermes
 [Hermes Technical Documenation (PDF)](https://www.docdroid.net/file/download/HoLtwFj/hermes-documentation-ambrosus-masternode-pdf.pdf )
 
