@@ -4,6 +4,10 @@ The first Initial Exchange Offering (IEO) that will feature on the Ambrosus Ecos
 | ---- | ----- |
 | July 31 2020 | [Introducing Emerald Circuit: The First IEO of the Ambrosus Ecosystem](https://blog.ambrosus.com/introducing-emerald-circuit-the-first-ieo-of-the-ambrosus-ecosystem-df9369de67ab) |
 
+## Factsheet smart pallet
+
+https://blog.ambrosus.com/ambrosus-internet-of-things-product-reveal-smart-pallet-163b964c0213
+
 ## Factsheet smart container
 
 https://tech.ambrosus.com/wp-content/uploads/2019/04/Factsheet_SmartContainer_V2.0.pdf
