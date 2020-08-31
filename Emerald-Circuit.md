@@ -8,3 +8,6 @@ The first Initial Exchange Offering (IEO) that will feature on the Ambrosus Ecos
 
 https://tech.ambrosus.com/wp-content/uploads/2019/04/Factsheet_SmartContainer_V2.0.pdf
  
+## Factsheet smart devices sensor
+
+https://tech.ambrosus.com/wp-content/uploads/2019/04/Factsheet_SmartDeviceSensor_V1.2.pdf
