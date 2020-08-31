@@ -1,3 +1,7 @@
+## Factsheet AMB-NET
+
+https://tech.ambrosus.com/wp-content/uploads/2019/04/Factsheet_AMB-NET_V1.1.pdf
+
 ## Explorer
 The Ambrosus explorer shows information about the network transactions.  Your node once configured will also appear on Apollo resp. Atlas pages and showing transactions/bundles etc.
 
