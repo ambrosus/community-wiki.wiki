@@ -16,6 +16,8 @@ A complete guide to the bridge can be found [here](https://bridge.ambrosus.com/I
 
 ### Too high gas fees on second transactions 
 Additionally on the second bridge transaction Metamask may miscalculate for an extremely high transaction fee. In this case click the edit/advanced button in the Metamask fee UI and enter the Gwei according to the current rate from [EthGasStation](https://www.ethgasstation.info/)  and 100000 gas to get it to work for a reasonable cost. 
+
+
 ![](https://cdn-images-1.medium.com/max/1000/1*bwzq-Sz1YGGgtXmgwTPgww.png)
 
 ![](https://cdn-images-1.medium.com/max/1000/1*Iy_slTViJ-i35RXBwJB84A.png)
