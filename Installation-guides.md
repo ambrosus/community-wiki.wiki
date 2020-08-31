@@ -10,7 +10,7 @@ There are several providers around that can host your masternode. Here a selecti
 
 * [Vultr Chinese Guide 服务器（VPS）上搭建 Ambrosus 主节点教程]
 
-(https://www.reddit.com/r/ambrosus/comments/cmf1nr/vultr_%E6%9C%8D%E5%8A%A1%E5%99%A8vps%E4%B8%8A%E6%90%AD%E5%BB%BA_ambrosus_%E4%B8%BB%E8%8A%82%E7%82%B9%E6%95%99%E7%A8%8B/)
+(https://www.reddit.com/r/ambrosus/comments/cmf1nr/vultr_%E6%9C%8D%E5%8A%A1%E5%99%A8vps%E4%B8%8A%E6%90%AD%E5%BB%BA_ambrosus_%E4%B8%BB%E8%8A%82%E7%82%B9%E6%95%99%E7%A8%8B/ )
 
 
 ### Minimum specs
