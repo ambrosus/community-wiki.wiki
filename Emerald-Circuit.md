@@ -15,3 +15,5 @@ https://tech.ambrosus.com/wp-content/uploads/2019/04/Factsheet_SmartDeviceSensor
 ## Factsheet Edge Gateway
 
 https://tech.ambrosus.com/wp-content/uploads/2019/04/Factsheet_EdgeGateway_V1.3.pdf
+
+https://tech.ambrosus.com/wp-content/uploads/2019/04/Factsheet_CommProtocols_V1.0.pdf
