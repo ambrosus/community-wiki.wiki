@@ -8,9 +8,7 @@ There are several providers around that can host your masternode. Here a selecti
 
 * [Vultr](https://www.reddit.com/r/ambrosus/comments/cmeake/setup_ambrosus_masternode_in_vultrs_vps/ )
 
-* [Vultr Chinese]
-
-(https://www.reddit.com/r/ambrosus/comments/cmf1nr/vultr)
+* [Vultr 服务器（VPS）上搭建 Ambrosus 主节点教程](https://www.reddit.com/r/ambrosus/comments/cmf1nr/vultr)
 
 
 ### Minimum specs
