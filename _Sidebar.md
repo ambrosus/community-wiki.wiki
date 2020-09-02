@@ -1,5 +1,5 @@
 ### The basics
-[[General Presentation |Ambrosus presentation]]
+[[Company Presentation |Company presentation]]
 
 [[Ambernomics|Ambernomics]]
 
