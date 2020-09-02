@@ -10,6 +10,9 @@ In addition to the Ambassador Program, Ambrosus has published a list of bounty o
 * [Announcement blogpost](https://blog.ambrosus.com/welcome-to-the-ambrosus-for-entrepreneurs-program-a84f5d00b561) 
 * [PDF](https://tech.ambrosus.com/wp-content/uploads/2020/07/AMBforEntrepreneursFINAL.pdf)
 
+### Entrepreneur One pager
+* [PDF](https://www.docdroid.net/PqZJfpe/one-page-ecosystem-pdf)
+
 ### Hermes Public Test
 The recent escalation of supply chain performance shortages and data fragmentation incidents due to ineffective crisis management has led to the increased entrepreneurial interest towards launching Hermes nodes. As transpires from the Development Roadmap, the major extent of performance upgrades pursues creation of the environment of trust for the Hermes Masternode operators — in particular, vesting the AMB-NET entrepreneurs with the extra layer of data safety guarantee: full restoration of private corporate data stored off-chain in case of loss.
 
