@@ -2,6 +2,10 @@
 A very common issue is the parity getting stuck while syncing the chain, it’s stuck syncing on particular blocks.  You can check if your node is out of sync by checking the [[stats page|Network statistics]] if your node block turns red it means its outdated and not working correctly. 
 ![State](https://img.imageupload.net/2020/07/13/imagef7b12c22ce8f8ce6.png)
 
+* Reboot
+If you encounter this sometimes a simple reboot of the VPS resolves the issue, try that first.
+`sudo shutdown -r now`
+
 * Automated fix (recommended)
 Run the [[Self check script|self check]]
 This will automatically detect this parity sync issue and correct if needed.
