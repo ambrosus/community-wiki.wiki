@@ -17,7 +17,7 @@ The minimum specs for all node types are:
 * 2 CPUs 
 * 40 GB SSD disk
 
-For Atlas nodes it makes sense to choose a VPS provider that allows future expanding of the diskspace (volume) when the 40GB SSD runs out on demand.
+For Atlas nodes it makes sense to choose a VPS provider that allows future expanding of the diskspace (volume) when the 40GB SSD runs out on storage space for example when the daily bundle rate increases.
 Please also note only Ubuntu 18.04 LTS is currently supported. Users trying Ubuntu 20.04 will notice that the install script point to the wrong repository and run unstable.
 
 ### Directories and important files
