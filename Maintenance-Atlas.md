@@ -18,7 +18,7 @@ The path to this file is:
 4) If you used an IP to install your Atlas: Change the IP on the new node using the instructions from Node IP change below. Please note this must be done in addition to entering it in the initial setup script!! 
 If you used an URL you only need to update your new node IP in DNS at the domain registar (namecheap for example).
 
-5) Before the node starts working page the blockchain must be in sync, typically takes 4+ hours.  Wait until bundles are transferred, see node info page for progress (all XX bundles restored).  
+5) Before the node starts working page the blockchain must be in sync, typically takes 4+ hours. See stats page for progress on the sync. Wait until bundles are transferred, see node info page for bundle restore progress (all XX bundles restored).  
 
 6) Destroy / remove old server when the bundle transfer process is completed.
 
