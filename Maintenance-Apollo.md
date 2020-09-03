@@ -16,7 +16,7 @@ The path to this file is
 3) Re-install node on new server. Run setup.sh and follow the instructions to give your node details. When the installer asks you to choose your node address, you need to hit “use existing address” instead of “create a new address”. Add your private key from state.json and complete the setup. Please note: you can skip the token swap (bridge) part, the transfer of money onto your wallet, and the whitelist approval as that should already be done on the first install. But please don't forget to run the last step from the install guide ->  setup2.sh.
 
 
-4) Before the node starts working page the blockchain must be in sync, typically takes 4+ hours. Your Apollo will be working right after the blockchain sync which can be verified the balance is increasing. 
+4) Before the node starts working page the blockchain must be in sync, typically takes 4+ hours. See stats page for sync progress. Your Apollo will be working right after the blockchain sync which can be verified if the balance is increasing and you see blockrewards on the explorer.
 
 5) Destroy / remove old server when the node is increasing balance and getting block rewards on the explorer.
 
