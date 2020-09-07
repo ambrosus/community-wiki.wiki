@@ -13,11 +13,11 @@ _Note there is currently no way to passively stake AMB._
 ### Terminology
 Ambrosus Node - Ambrosus Atlas, Hermes or Apollo.
 
-Atlas - node that stores bundles and earns ambers.
+Atlas - node that stores bundles and earns Amber for storing the data. Stake required 10k (Zeta) 30k (Sigma) and 75k (Omega).
 
-Hermes - node that generates bundles and spends ambers.
+Hermes - node that generates bundles and spends Ambers. Hermes doesn't earn anything. There is no stake required to run an Hermes.
 
-Apollo - validator node, it creates blocks.
+Apollo - validator node, it creates blocks. Mininum stake required 1 million AMB.
 
 Bundle - pack of Assets and Events, produced by Hermes
 
