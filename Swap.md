@@ -12,7 +12,7 @@ You need to have your ERC-20 AMB swapped to native AMB before September 1st, as 
 Ps. The bridge has been closed for exchanging native AMB into ERC-20 tokens, the bridge is now one way only. 
 
 ### Guide
-A complete guide to the bridge can be found [here](https://medium.com/@jerome5/swap-erc-20-amb-to-native-amb-for-dummies-f3b0b3a530c7).
+A complete guide to the manual swap using the bridge can be found [here](https://medium.com/@jerome5/swap-erc-20-amb-to-native-amb-for-dummies-f3b0b3a530c7).
 
 ### Too high gas fees on second transactions 
 Additionally on the second bridge transaction Metamask may miscalculate for an extremely high transaction fee. In this case click the edit/advanced button in the Metamask fee UI and enter the Gwei according to the current rate from [EthGasStation](https://www.ethgasstation.info/)  and 150000 gas limit to get it to work for a reasonable cost. 
