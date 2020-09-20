@@ -4,13 +4,7 @@ You receive an error when running update.sh as in the screenshot below.
 ![](https://user-images.githubusercontent.com/52384527/92321412-0025ee80-f02a-11ea-8663-7f7998f478b7.png)
 
 Error: Your local changes to the following files would be overwritten by merge: yarn.lock
-You can mitigate this by entering:
-
-`cd ambrosus-nop`
-
-`sudo rm yarn.lock`
-
-`sudo ./update.sh`
+You can mitigate this by running the [self-check](https://github.com/ambrosus/community-wiki/wiki/Self-check#self-check-script) script and update again.
 
 ### Docker is required but not found, please verify your installation
 ![](https://img.imageupload.net/2020/09/03/image.png)
