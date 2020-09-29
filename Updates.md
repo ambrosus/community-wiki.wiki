@@ -1,9 +1,6 @@
 ### Node software update automatically
 The node software from March 2020 onwards includes an auto-update feature that runs overnight. There is no need to run this update command on a regular base as this is already scheduled as cron-task (recurring background task), provided you have updated once manually since March 2020 and you have run the check.sh script once after 18th of September. See [this topic](https://github.com/ambrosus/community-wiki/wiki/common-issues#node-update-error) for more info about common update issues.
 
-### Node software update semi-automatic
-To check for an outdated node software semi-automatically, Use automated [[Self check|self check]] script. This script checks among other things for outdated node software and will update automatically to the latest version if required.
-
 ### Node software update manually
 If you still want to upgrade manually use: 
 
