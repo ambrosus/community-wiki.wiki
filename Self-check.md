@@ -4,7 +4,7 @@ A script has been provided by the tech team to automatically check for common is
 
 `cd ~`
 
-`source <(sudo curl -s https://nop.ambrosus.com/check.sh)`
+`source <(sudo curl -s https://nop.ambrosus.io/check.sh)`
 
 The results should look like this:
 
@@ -16,4 +16,4 @@ The results should look like this:
 
 * If an rpcall error is thrown that means usually that docker is not running. Have you completed the setup with `setup2.sh`? Alternatively [re(start) docker.](https://github.com/ambrosus/community-wiki/wiki/common-issues#docker-not-running)
 
-* If 'URL: nodeinfo check failed' that means the nodeinfo page for Atlas is not runnning (yet). When you have just installed your node this requires the blockchain to be in sync prior before this page gets displayed. This can take up to 4-5 hours easily. 
+* If 'URL: nodeinfo check failed' that means the nodeinfo page for Atlas is not running (yet). When you have just installed your node this requires the blockchain to be in sync prior before this page gets displayed. This can take up to 4-5 hours easily. 
