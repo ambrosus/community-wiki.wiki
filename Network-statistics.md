@@ -1,3 +1,4 @@
+# Statistics Page 
 Shows network performance. Requires nodes to be updated to appear (version from march 2020 or later).
 ![Statistics](https://img.imageupload.net/2020/07/13/imagec569a9c018ef27df.png)
 
@@ -14,3 +15,7 @@ _21-07-2020 There is an issue with nodes not appearing on the stats page. You ca
 
 ### Video tutorial on the field meanings
 https://t.co/kurT1RDFkk?amp=1
+
+# Network Status Page
+Shows the network components status dashboard:
+https://status.ambrosus.com
