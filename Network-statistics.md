@@ -2,7 +2,7 @@
 Shows network performance. Requires nodes to be updated to appear (version from march 2020 or later).
 ![Statistics](https://img.imageupload.net/2020/07/13/imagec569a9c018ef27df.png)
 
-https://stats.ambrosus.com
+https://stats.ambrosus.io
 
 _21-07-2020 There is an issue with nodes not appearing on the stats page. You can either try to reboot your node or enter the following commands to get it listed again:_
 
@@ -18,4 +18,4 @@ https://t.co/kurT1RDFkk?amp=1
 
 ## Network Status Page
 Shows the network components status dashboard:
-https://status.ambrosus.com
+https://status.ambrosus.io
