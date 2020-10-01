@@ -41,7 +41,7 @@ This will automatically detect this parity sync issue and correct if needed.
 
 `sudo rm -rf chains`
 
-`sudo curl -s https://backup.ambrosus.com/blockchain.tgz | sudo tar zxpf -`
+`sudo curl -s https://backup.ambrosus.io/blockchain.tgz | sudo tar zxpf -`
 
 `sudo docker start parity`
 
@@ -84,8 +84,8 @@ For Atlas the logs will be displayed like this:
 
 ### Check listing on explorer
 Your node should be listed here, indicating ‘onboarded’. If not reach out to the support team that gave you the whitelisting confirmation.
-https://explorer.ambrosus.com/atlas/replacewithyournodeaddress  (for Atlas)
-https://explorer.ambrosus.com/apollo/replacewithyournodeaddress  (for Apollo)
+https://explorer.ambrosus.io/atlas/replacewithyournodeaddress  (for Atlas)
+https://explorer.ambrosus.io/apollo/replacewithyournodeaddress  (for Apollo)
 
 For Atlas your node should return onboarded.
 
