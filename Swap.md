@@ -6,7 +6,7 @@ Please **do not** transfer native AMB from exchanges to ERC-20 AMB only addresse
 This will result in a **loss of your tokens.** Ambrosus cannot support you if you have made this transfer, please contact Binance to restore your tokens.
 
 ### Manual swap via the bridge
-If you have tokens on Binance and want to swap now, you can use the [the bridge](https://bridge.ambrosus.com/).
+If you have tokens on Binance and want to swap now, you can use the [the bridge](https://bridge.ambrosus.io/).
 Ps. The bridge has been closed for exchanging native AMB into ERC-20 tokens, the bridge is now one way only. 
 
 ### Guide
@@ -21,7 +21,7 @@ Additionally on the second bridge transaction Metamask may miscalculate for an e
 ![](https://cdn-images-1.medium.com/max/1000/1*Iy_slTViJ-i35RXBwJB84A.png)
 
 ### Transfer status
-You can check your bridge swap status by using the bridge [Status check](https://bridge.ambrosus.com/StatusChecker) function.
+You can check your bridge swap status by using the bridge [Status check](https://bridge.ambrosus.io/StatusChecker) function.
 
 
 
