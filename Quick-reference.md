@@ -18,9 +18,9 @@ If you are unsure what command to run, go to the regular maintenance section for
 
 
 ### Diagnostics
-`source <(sudo curl -s https://nop.ambrosus.com/check.sh)`
+`source <(sudo curl -s https://nop.ambrosus.io/check.sh)`
 
-`source <(sudo curl -s https://nop.ambrosus.com/logs.sh)`
+`source <(sudo curl -s https://nop.ambrosus.io/logs.sh)`
 
 ### Payout (Atlas only)
 `cd ambrosus-nop`
