@@ -23,12 +23,12 @@ In view of that, one of the Ambrosus Hermes nodes in the production environment 
 As a result, the prospective partners are now enabled not only to quickly and easily build an Ambrosus-blockchain based solution for their business but also assess the benefits of shifting towards storage of the sensitive corporate data on AMB-Net during the introductory phase of collaboration.
 
 To start utilizing the public test-Hermes please follow the steps below:
-* API URL: https://test.ambrosus.com/
+* API URL: https://test.ambrosus.io/
 * API Documentation: https://ambrosus.docs.apiary.io/
 
 **Step 1: Creating organization**
 
-⦁ Go to Dashboard https://test.ambrosus.com/dashboard/
+⦁ Go to Dashboard https://test.ambrosus.io/dashboard/
 
 ⦁ Click ‘Register and account’
 
