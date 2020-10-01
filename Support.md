@@ -3,7 +3,7 @@ There is an automated option to collect and send logs to tech support. It raises
  
 `cd ~`
 
-`source <(sudo curl -s https://nop.ambrosus.com/logs.sh)`
+`source <(sudo curl -s https://nop.ambrosus.io/logs.sh)`
 
 ### Slack
 The tech team is reachable for support on [Slack](http://ambrosustech.slack.com) or tech@ambrosus.com.
