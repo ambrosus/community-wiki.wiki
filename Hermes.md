@@ -16,9 +16,9 @@ https://tech.ambrosus.com/wp-content/uploads/2019/05/Factsheet_AMB-DASH_Client_V
 https://ambrosus.docs.apiary.io/
 
 ### Public test Hermes
-https://test.ambrosus.com/
+https://test.ambrosus.io/
 
-*  Go to Dashboard https://test.ambrosus.com/dashboard/
+*  Go to Dashboard https://test.ambrosus.io/dashboard/
 *   Click ‘Register and account’
 *  Choose either ‘Register my own key’ or ‘Generate keys for me’
 *   Fill in the form.
