@@ -46,7 +46,7 @@ if you are getting 1 bundle a day.
 
 
 ![Cumulative rewards explained](https://img.imageupload.net/2020/07/13/imagef9f6b59c4af1687c.png)
-_Graphic Credits to Captain Crypto. An updated version to the latest Cryptonomics 2.0 will follow._
+_Graphic Credits to Captain Crypto._
 
 <img align="right" src="https://img.imageupload.net/2020/08/29/image0b118f2d4dcd5d01.png">
 
