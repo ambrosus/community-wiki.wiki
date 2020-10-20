@@ -82,3 +82,7 @@
 [[Emerald Circuit IEO|Emerald Circuit]]
 
 [[IoT|IoT Hardware ]]
+
+[[EC Whitepaper|https://emeraldcircuit.io/static/EmeraldCircuitWP-7fd178a18827596a0076ef0300284156.pdf]]
+
+[[EC Tokenomics|https://emeraldcircuit.io/static/EC%20Tokenomics2-010979a4f6acea391183c79d946bb983.pdf]]
