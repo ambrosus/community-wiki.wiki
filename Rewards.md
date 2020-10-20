@@ -4,7 +4,7 @@ Bundle costs are scaled to $25 every month, so if the AMB price increases, bundl
 ### Rewards Structure Atlas
 Every uploaded bundle by a Hermes server is worth $25.
 
-* 50% of that is reserved for Developer Fee Fund, and the other 50% is divided by Apollo and Atlas Nodes. 
+* 50% of that is reserved for Developer Fee Fund, and the other 50% is divided by Apollo and Atlas Nodes. This percentage is degressive over time.
 * 30% ($3.75) of that $12.50 goes to the Apollo Nodes, leaving $8.75 for Atlas Nodes.
 See the [tokenomics](https://github.com/ambrosus/community-wiki/wiki/Ambernomics) for more info about these figures.
 
