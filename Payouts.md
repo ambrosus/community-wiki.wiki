@@ -15,7 +15,7 @@ After the payout function has been run the node balance increases with the avail
 
 **Automate Atlas payouts**
 
-There is a community tool for automatic payouts, reward tracking into a csv-file and optional sending of payout funds to another account on Atlas nodes with a Python script. Check out the installation guide and script here: [Automate Atlas Payout, track rewards and optionally send to another account](https://github.com/inlak16/AMB-NET-TouchBar-Dashboard/wiki/Automate-Atlas-Payout,-track-rewards-and-optionally-send-to-another-account)
+There is a community tool for automating payouts, reward tracking into a csv-file and optional sending of payout funds to another account on Atlas nodes with a Python script. Check out the installation guide and script here: [Automate Atlas Payout, track rewards and optionally send to another account](https://github.com/inlak16/AMB-NET-TouchBar-Dashboard/wiki/Automate-Atlas-Payout,-track-rewards-and-optionally-send-to-another-account)
 
 ### Node payouts Apollo
 Please note, Apollo rewards are added instantly to your balance so there is no payout function for Apollo!
