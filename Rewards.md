@@ -63,8 +63,8 @@ Please not the shown reward image is for illustration purposes only. Your result
 
 ### Rewards Structure Apollo
 The following image shows how the reward structure for an Apollo node works including an example.
-![apollo](https://img.imageupload.net/2020/07/13/image69ef0e11f063fe07.png)
-_Graphic Credits to Captain Crypto. An updated version to the latest Cryptonomics 2.0 will follow._
+![apollo](https://img.imageupload.net/2020/11/23/APOLLO---Distribution-of-rewards.jpg)
+_Graphic Credits to Captain Crypto._
 
 ### Node rewards ROI calculator
 [The following website](https://amb.money/) allows you to calculate your rewards. Be mindful of the fact that the figures below for Atlas nodes represent the earnings after 1 year of storing bundles, meaning rewards will be significant lower the first months and will ramp up over time.
