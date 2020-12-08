@@ -32,6 +32,16 @@ Current status of the Node can be viewed at /nodeinfo URL (if you hold an Atlas 
 * version - Ambrosus Node version
 * workerLogs - latest log messages. Please note, errors in this log don't necessarily mean that something is wrong with your node. See [[Common issues|common issues]].
 
+### Get automatic telegram notifications for things happening on your node(s)
+
+There is a community created script to be running on one node that is executed periodically and notifies you, wherever you are on the following changes:
+Node(s) going offline, coming back online, Atlas node(s) having less than 10 AMB of balance left for challenge transactions, Daily-Bundles raise to any "barrier" that you set as notifications, a daily overview of all your nodes in combination with network stats. Optionally you can run a seperate little script on each node to get warnings, when disk-space is getting low.
+
+<img src="https://github.com/inlak16/AMB-NET-TouchBar-Dashboard/blob/master/tutorial-images/telegram_notification_daily_overview2.jpg" width="500">
+<img src="https://github.com/inlak16/AMB-NET-TouchBar-Dashboard/blob/master/tutorial-images/telegram_notification_bundle_rise.jpg" width="500">
+<img src="https://github.com/inlak16/AMB-NET-TouchBar-Dashboard/blob/master/tutorial-images/telegram_notification_daily_overview2.jpg" width="500">
+
+
 ### Generic monitoring
 Providers like DO provide agents that allow you to monitor node performance KPI.
 
