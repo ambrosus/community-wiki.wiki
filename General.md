@@ -15,9 +15,9 @@ Step 3: Create a server group and press the 'satellite' to connect to them simul
 
 Step 4: You can store send scripts for easier use from this guide.
 
-### Get telegram notifications on things happening on your node(s)
+### Get automatic telegram notifications for things happening on your node(s)
 
-A python script running on one node that is executed periodically and notifies you, wherever you are on the following changes:
+There is a community created script to be running on one node that is executed periodically and notifies you, wherever you are on the following changes:
 Node(s) going offline, coming back online, Atlas node(s) having less than 10 AMB of balance left for challenge transactions, Daily-Bundles raise to any "barrier" that you set as notifications, a daily overview of all your nodes in combination with network stats. Optionally you can run a seperate little script on each node to get warnings, when disk-space is getting low.
 
 <img src="https://github.com/inlak16/AMB-NET-TouchBar-Dashboard/blob/master/tutorial-images/telegram_notification_daily_overview2.jpg" width="500">
