@@ -26,7 +26,7 @@ https://github.com/inlak16/AMB-NET-TouchBar-Dashboard/
 <img src="https://github.com/inlak16/AMB-NET-Touchbar-Dashboard/blob/master/tutorial-images/Node_Control_Touchbar_sm_.jpg" width="500">
 
 
-### Get automatic telegram notifications for things happening on your node(s)
+### Get automatic telegram notifications for things happening on your node(s) and on AMB-net
 
 There is a community created script for periodic execution on one node that notifies you on the following changes:
 Node(s) going offline, coming back online, Atlas node(s) having less than 10 AMB of balance left for challenge transactions, Daily-Bundles raise to any "barrier" that you set as notification, a daily overview of all your nodes in combination with network stats. Optionally you can run a seperate little script on each node to get warnings, when disk-space is getting low.
