@@ -21,9 +21,10 @@ A Macbook TouchBar Dashboard created for easily monitoring and controlling your 
 
 https://github.com/inlak16/AMB-NET-TouchBar-Dashboard/ 
 
-![Mac1](https://img.imageupload.net/2020/07/13/imagec5d135a8cceede96.png)
 
-![Mac2](https://img.imageupload.net/2020/07/13/image9779c5f7bdb290de.png)
+<img src="https://github.com/inlak16/AMB-NET-Touchbar-Dashboard/blob/master/tutorial-images/Node_Info_Touchbar_2.jpg" width="500">
+<img src="https://github.com/inlak16/AMB-NET-Touchbar-Dashboard/blob/master/tutorial-images/Node_Control_Touchbar_sm_.jpg" width="500">
+
 
 ### Get automatic telegram notifications for things happening on your node(s)
 
