@@ -33,4 +33,4 @@ Here's the installation guide: https://github.com/inlak16/AMB-NET-TouchBar-Dashb
 
 <img src="https://github.com/inlak16/AMB-NET-TouchBar-Dashboard/blob/master/tutorial-images/telegram_notification_daily_overview2.jpg" width="500">
 <img src="https://github.com/inlak16/AMB-NET-TouchBar-Dashboard/blob/master/tutorial-images/telegram_notification_bundle_rise.jpg" width="500">
-<img src="https://github.com/inlak16/AMB-NET-TouchBar-Dashboard/blob/master/tutorial-images/telegram_notification_daily_overview2.jpg" width="500">
+<img src="https://github.com/inlak16/AMB-NET-TouchBar-Dashboard/blob/master/tutorial-images/telegram_notification_low_disk_space_.jpg" width="500">
