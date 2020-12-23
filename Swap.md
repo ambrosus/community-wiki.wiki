@@ -1,5 +1,5 @@
 ### Swap
-Ghe network is undergoing a swap from ERC-20 based token to native AMB. Exchanges Binance, Kucoin, Probit, HitBTC and P2PB2B have completed the Swap and support native AMB already.  
+The network has finshed a token swap from ERC-20 based token to native AMB. See for more information [here](https://blog.ambrosus.com/a-successful-ambrosus-swap-1a4861aaf54d). Exchanges Binance, Kucoin, Probit, HitBTC and P2PB2B have already completed the Swap and support native AMB for now on.  
 
 ### Manual swap via the bridge closed 
 If you have ERC20 tokens and want to swap now, you can deposit ERC-20 tokens to Binance which will then get swapped automatically to native AMB.
