@@ -1,18 +1,14 @@
 ### Swap
-Currently the network is undergoing a swap from ERC-20 based token to native AMB.  Exchange Kucoin has completed the swap already succesfully. Exchanges Probit, HitBTC and P2PB2B also support native AMB already. Binance still has ERC-20 tokens. Binance has announced they support the token swap, however no exact date given yet. More information on the swap can be found [here](https://blog.ambrosus.com/ambrosus-swap-announcement-66e94fecd02b).
+Ghe network is undergoing a swap from ERC-20 based token to native AMB. Exchanges Binance, Kucoin, Probit, HitBTC and P2PB2B have completed the Swap and support native AMB already.  
 
-### Transfer from Kucoin to Binance
-Please **do not** transfer native AMB from exchanges to ERC-20 AMB only addresses, for example from Kucoin to Binance or vice versa.
-This will result in a **loss of your tokens.** Ambrosus cannot support you if you have made this transfer, please contact Binance to restore your tokens.
+### Manual swap via the bridge closed 
+If you have ERC20 tokens and want to swap now, you can deposit ERC-20 tokens to Binance which will then get swapped automatically to native AMB.
+The bridge (https://bridge.ambrosus.com/) is not active anymore and no longer an option to use for a swap. 
 
-### Manual swap via the bridge
-If you have tokens on Binance and want to swap now, you can use the [the bridge](https://bridge.ambrosus.io/).
-Ps. The bridge has been closed for exchanging native AMB into ERC-20 tokens, the bridge is now one way only. 
+### Guide (outdated)
+A complete guide to the manual swap using the bridge can be found [here](https://medium.com/@jerome5/swap-erc-20-amb-to-native-amb-for-dummies-f3b0b3a530c7). This guide has become obsolete as the bridge is closed. 
 
-### Guide
-A complete guide to the manual swap using the bridge can be found [here](https://medium.com/@jerome5/swap-erc-20-amb-to-native-amb-for-dummies-f3b0b3a530c7).
-
-### Too high gas fees on second transactions 
+### Too high gas fees on second transactions (outdated)
 Additionally on the second bridge transaction Metamask may miscalculate for an extremely high transaction fee. In this case click the edit/advanced button in the Metamask fee UI and enter the Gwei according to the current rate from [EthGasStation](https://www.ethgasstation.info/)  and 150000 gas limit to get it to work for a reasonable cost. 
 
 
