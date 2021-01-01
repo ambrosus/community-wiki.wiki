@@ -20,7 +20,7 @@ If you used an URL pointing to your domain you only need to update your new node
 
 5) Before the node starts working page the blockchain must be in sync, typically takes 4+ hours. See stats page for progress on the sync. Wait until bundles are transferred, see node info page for bundle restore progress (all XX bundles restored).  
 
-6) Destroy / remove old server when the bundle transfer process is completed.
+6) Destroy / remove old server when the bundle restore process is complete.
 
 ### Node URL/IP change Atlas
 The following can be used to update your node URL or IP in case of changed domain or IP.
