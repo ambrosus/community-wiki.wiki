@@ -27,7 +27,7 @@ https://github.com/inlak16/AMB-NET-TouchBar-Dashboard/
 
 ### Shutdown and reboot
 When you want to power-off your VPS you can sometimes do that via the control panel of your hoster but that is the equivalent of pulling the power plug.
-Better is to run the command 'shutdown' or 'reboot' from the terminal in case you want to shutdown resp. reboot.
+Better is to run the command 'shutdown' or 'reboot' from the terminal in case you want to shutdown resp. reboot. When you have shutdown your VPS you can start it again via the control panel of your hoster.
 
 
 ### Get automatic telegram notifications for things happening on your node(s) and on AMB-net
