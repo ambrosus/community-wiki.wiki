@@ -25,6 +25,10 @@ https://github.com/inlak16/AMB-NET-TouchBar-Dashboard/
 <img src="https://github.com/inlak16/AMB-NET-Touchbar-Dashboard/blob/master/tutorial-images/Node_Info_Touchbar_2.jpg" width="500">
 <img src="https://github.com/inlak16/AMB-NET-Touchbar-Dashboard/blob/master/tutorial-images/Node_Control_Touchbar_sm_.jpg" width="500">
 
+### Shutdown and reboot
+When you want to power-off your VPS you can sometimes do that via the control panel of your hoster but that is the equivalent of pulling the power plug.
+Better is to run the command 'shutdown' or 'reboot' from the terminal in case you want to shutdown resp. reboot.
+
 
 ### Get automatic telegram notifications for things happening on your node(s) and on AMB-net
 
