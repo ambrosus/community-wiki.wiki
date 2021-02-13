@@ -45,7 +45,7 @@ Step 2: Retire your node:
 
 select `retire` then `finish nop`
 
-Step 3: Add additional native AMB balance to wallet address (for example using the bridge, same as the initial onboarding or transfer from Exchange with native AMB). 
+Step 3: Add additional native AMB balance to wallet address (for example using MetaMask or transfer from Exchange with native AMB). 
 
 Step 4: Start the setup again:
 
