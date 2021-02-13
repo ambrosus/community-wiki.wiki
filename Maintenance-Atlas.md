@@ -13,7 +13,7 @@ The path to this file is:
 
 `sudo shutdown -h now`
 
-3) Re-install node on new server. Run setup.sh and follow the instructions to give your node details. When the installer asks you to choose your node address, you need to hit “use existing address” instead of “create a new address”. Add your private key from state.json and complete the setup. Please note: you can skip the token swap (bridge) part, the transfer of money onto your wallet, and the whitelist approval as that should already be done on the first install. But please don't forget to run the last step from the install guide ->  setup2.sh.
+3) Re-install node on new server. Run setup.sh and follow the instructions to give your node details. When the installer asks you to choose your node address, you need to hit “use existing address” instead of “create a new address”. Add your private key from state.json and complete the setup. Please note: you can skip the transfer of money onto your wallet, and the whitelist approval as that should already be done on the first install. But please don't forget to run the last step from the install guide ->  setup2.sh.
 
 4) If you used an IP to install your Atlas: Change the IP on the new node using the instructions from Node IP change below. Please note this must be done in addition to entering it in the initial setup script!! 
 If you used an URL pointing to your domain you only need to update your new node IP in DNS at the domain registar (namecheap for example).
@@ -80,7 +80,7 @@ Step 2. Retire your node, see chapter Node Retiring for more info.
 
 Step 3. Inform techsupport (tech@ambrosus.com) in order to remove your node from whitelist. Do not continue with the next step until node is fully retired and you have received confirmation your node has been delisted.
 
-Step 5. Top up or lower additional balance required for your node tier to your wallet address (using the bridge, or native AMB same as the initial onboarding). 
+Step 5. Top up or lower additional balance in native AMB required for your node tier to your wallet address (using MetaMask wallet, or send from an Exchange, but make sure to send native AMB). 
 
 Step 6. Rerun `setup.sh`
 
