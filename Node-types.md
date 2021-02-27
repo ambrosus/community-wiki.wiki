@@ -17,7 +17,7 @@ Atlas - node that stores bundles and earns Amber for storing the data. Stake req
 
 Hermes - node that generates bundles and spends Ambers. Hermes doesn't earn any rewards. There is no stake required to run an Hermes.
 
-Apollo - validator node, it creates and validates blocks. Minimum stake required 1 million AMB. Previously there was an option for 250k stake but that is no longer possible for new Apollo nodes.
+Apollo - validator node, it creates and validates blocks. Minimum stake required 250k AMB. Previously the requirement was 1 million AMB but that has been lowered to 250k. Update your Apollo NOP software for this change to take effect.
 
 Bundle - pack of Assets and Events, produced by Hermes, stored on Atlas.
 
