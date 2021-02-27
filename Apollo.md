@@ -1,5 +1,6 @@
 Apollo Masternodes operate AMB-NET’s PoA blockchain. They are responsible for validating transactions and executing smart-contract code. AMB-NET encourages Apollo activity by rewarding these Masternodes with a Transaction Fee for their services.
 
-In April, the Ambrosus Network reached a significant milestone: The official onboarding of 200 community Apollo masternodes. In light of this accomplishment new changes have been made to the nature of onboarding future Apollo Masternodes. Any new candidate for an Apollo node should place a stake of 1 million AMB tokens or more in order to secure an spot. This does not affect existing community nodes who have a stake of 250k, this 1 million stake is for new nodes only. More information for existing node owners on Apollo stake, see [Apollo maintenance.](https://github.com/ambrosus/community-wiki/wiki/Maintenance-Apollo)
+In a recent update the minimum stake of 1 million AMB for new Apollo nodes has been lowered to 250k. More information about this change can be found [here](https://blog.ambrosus.com/masternode-updates-b82ec8163b2f).
 
+More information for existing node owners on Apollo stake, see [Apollo maintenance.](https://github.com/ambrosus/community-wiki/wiki/Maintenance-Apollo)
 More info on Apollo rewards can be found [here](https://github.com/ambrosus/community-wiki/wiki/Rewards#rewards-structure-apollo).
