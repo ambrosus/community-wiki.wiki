@@ -15,7 +15,9 @@
 
 [[Whitepaper|https://ambrosus.com/assets/en/-White-Paper-V8-1.pdf]]
 
-[[Blog|https://blog.ambrosus.com/]]
+[[Blog|https://blog.ambrosus.io/]]
+
+[[Old Blog|https://blog.ambrosus.com/]]
 
 
 ### Nodes types and tiers
