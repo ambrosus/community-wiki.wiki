@@ -2,7 +2,7 @@
 
 There are several providers around that can host your masternode. Here a selection of community guides that help you to go through the process.
 
-* [DigitalOcean] (https://jerome5.medium.com/the-nontechnical-guide-to-onboarding-an-ambrosus-masternode-digitalocean-edition-98d24595be97) 
+* [DigitalOcean](https://jerome5.medium.com/the-nontechnical-guide-to-onboarding-an-ambrosus-masternode-digitalocean-edition-98d24595be97) 
 
 * [Hetzner](https://medium.com/@jerome5/the-nontechnical-guide-to-onboarding-an-ambrosus-masternode-hetzner-edition-60b13ccf4131)
 
