@@ -11,7 +11,7 @@ If you still want to upgrade manually use:
 ### Current latest version
 * Ambrosus Node 1.1.13 (Atlas and Hermes)
 * MongoDB 4.2.9 (Atlas and Hermes)
-* Parity 2.7.2 (Altas, Hermes and Apollo)
+* Parity 2.7.2 (Atlas, Hermes and Apollo)
 
 You can verify this by running the following command on your node:
 `docker container ls` 
