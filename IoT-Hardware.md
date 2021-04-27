@@ -1,6 +1,6 @@
 ## Factsheet smart pallet
 
-https://www.docdroid.net/qhMBWsz/ambrosus-smart-pallet-pdf#page=3
+https://www.docdroid.net/qhMBWsz/ambrosus-smart-pallet-pdf
 
 ## Factsheet smart container
 
