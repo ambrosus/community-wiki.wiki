@@ -1,6 +1,6 @@
 ## Factsheet smart pallet
 
-https://blog.ambrosus.com/ambrosus-internet-of-things-product-reveal-smart-pallet-163b964c0213
+https://www.docdroid.net/qhMBWsz/ambrosus-smart-pallet-pdf#page=3
 
 ## Factsheet smart container
 
