@@ -15,7 +15,7 @@ Additionally on the second bridge transaction Metamask may miscalculate for an e
 
 ![](https://cdn-images-1.medium.com/max/1000/1*Iy_slTViJ-i35RXBwJB84A.png)
 
-### Transfer status
+### Transfer status (outdated)
 You can check your bridge swap status by using the bridge [Status check](https://bridge.ambrosus.io/StatusChecker) function.
 
 
