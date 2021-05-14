@@ -24,7 +24,4 @@ Once you have done this, you simply copy paste the network URL into the area ent
 ![Amb](https://img.imageupload.net/2020/07/14/imagec042badb8e8b8910.png)
 
 ### MetaMask update 9.5 issue
-Since MetaMask 9.5 an issue surfaced with transferring AMB. MM Team has been notified.
-As workaround you can remove the currency symbol to be able to transfer again. 
-
-![](https://i.ibb.co/ncKQ2ST/image.png)
+Since MetaMask 9.5 an issue surfaced with transferring AMB. MM Team has provided a fix and you should use version 9.5.2 or higher.
