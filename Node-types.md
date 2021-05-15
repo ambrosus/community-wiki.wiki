@@ -27,7 +27,7 @@ Events - events that happen to Assets, like temperature readings, location infor
 
 Challenge - Atlas "request" to store a bundle, if smart-contract confirms this request, challenge turns into "resolved".
 
-
+![technicallinks](https://github.com/ambrosus/community-wiki/blob/master/technical.jpeg)
 
 
 
