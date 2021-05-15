@@ -8,8 +8,8 @@ Enter following data:
 * Token contract address: 0x4dc3643dbc642b72c158e7f3d2ff232df61cb6ce
 * Token symbol: AMB
 * Decimals of precision: 18
-Click “Add” and you will be able to see your Amber.
-![Token](https://img.imageupload.net/2020/07/14/image.png)
+Click “Add” and you will be able to see your ERC-20 Amber.
+![ERC20 Token](https://github.com/ambrosus/community-wiki/blob/master/network.png)
 
 ### Native AMB in MetaMask
 To connect to the Ambrosus Network, you will need to enter the Ambrosus RPC URL for the different networks that can be accessed:
