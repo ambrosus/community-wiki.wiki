@@ -4,7 +4,7 @@ First off you can use the [[Network Statistics|Network statistics]] to see if yo
 ### Node statistics 
 You can enter your node address onto [https://amb.money/](https://amb.money/) under 'my nodes' to monitor the number of block mined (Apollo) or the number of bundles sheltered last 24 hours (Atlas).
 
-![Statistics](https://img.imageupload.net/2020/07/24/image1d49e88a9f770ff8.png)
+![Statistics](https://github.com/ambrosus/community-wiki/blob/master/ambmoney.png)
 
 ### Nodeinfo  
 Current status of the Node can be viewed at /nodeinfo URL (if you hold an Atlas or Hermes), for example http://my-cool-amb-node.com/nodeinfo or http://91.52.225.135/nodeinfo if you used an IP based setup. This is the primary source of information. If the page fails to open or returns some error - the node is not operating properly, it could be either firewall related issues or the service is not running. If the site only appears using your IP but not using your domain name (http://replacewithyournodedomainname/nodeinfo , a [DNS issue](https://www.digitalocean.com/community/tutorials/how-to-point-to-digitalocean-nameservers-from-common-domain-registrars) is likely the cause.
