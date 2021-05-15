@@ -44,8 +44,7 @@ if you are getting 1 bundle a day.
 * Let's say you successful sheltered 20 bundles for a year, that have reached the full storage cycle that month. The payout of every successfully completion of a sheltered bundle will nail you a total extra of: 20*0.275=$5,75
 
 
-![Cumulative rewards explained]
-![](https://github.com/ambrosus/community-wiki/blob/master/Atlas%20rewards%20-%20Example_A2-1.jpg)
+![Cumulative rewards explained](https://github.com/ambrosus/community-wiki/blob/master/Atlas%20rewards%20-%20Example_A2-1.jpg)
 _Graphic Credits to Captain Crypto._
 
 Running VPS for a node will cost approximately:
