@@ -45,9 +45,9 @@ if you are getting 1 bundle a day.
 
 
 ![Cumulative rewards explained]()
-_Graphic Credits to Captain Crypto._
 
-<img align="right" src="https://github.com/ambrosus/community-wiki/blob/master/Atlas%20rewards%20-%20Example_A2-1.jpg">
+![](https://github.com/ambrosus/community-wiki/blob/master/Atlas%20rewards%20-%20Example_A2-1.jpg) 
+_Graphic Credits to Captain Crypto._
 
 Running VPS for a node will cost approximately:
 * $7 a month when using [Hetzner](https://github.com/ambrosus/community-wiki/wiki/Installation-guides), including 21% VAT. 7/0.075=94, which is the total amount of bundles you need to cover your monthly costs for the entire year if you are running a server Hetzner.
