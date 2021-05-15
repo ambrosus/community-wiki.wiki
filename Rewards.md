@@ -12,10 +12,10 @@ A bundle is stored in 7 Atlas Nodes, and each of those Nodes will get 1/7th ($1.
  
 For every bundle of data stored for one year, the Atlas operator is compensated 78% of that bundle, paid out in regular intervals of 28 days over 12 months. The remaining 22% (known as the bonus unlock) is compensated in the final 28 day period as a completion bonus for successfully sheltering the bundle for the 1 year storage period.
 
-![Reward structure](https://img.imageupload.net/2020/10/20/Atlas---reward-system.png)
+![Reward structure](https://github.com/ambrosus/community-wiki/blob/master/Atlas%20-%20reward%20system-1.jpg)
 _Graphic Credits to Captain Crypto._
 
-<img align="left" src="https://img.imageupload.net/2020/08/12/imagecabf999e26c0961d.png">
+<img align="left" src="https://github.com/ambrosus/community-wiki/blob/master/Atlas%20cumulative%20rewards%20_A2.jpg">
 Bundle rewards distribution is every 28 days, which translates to 13 months.
 You get $1.25 for each bundle in a year. 78% of that $ 1.25 will be divided by 12 , and the 13th payout is for the remaining 22% after successfully sheltering the bundle in storage for a year. 
 
