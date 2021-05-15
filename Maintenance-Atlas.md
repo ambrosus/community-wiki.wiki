@@ -108,7 +108,7 @@ MongoDB server version: 4.0.10
 To see a list of bundles use:
 `docker exec -it mongod mongo ambrosus --eval "db.bundle_metadata.find({'repository.status': 'SHELTERED'}).sort( {holdUntil: 1 } ) "`
 
-### Node cache cleanup
+### Old docker images cleanup
 The following can be used cleanup unused docker resources.
 
 `cd ambrosus-nop/output/`
