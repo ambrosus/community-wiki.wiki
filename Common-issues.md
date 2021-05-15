@@ -94,9 +94,8 @@ For Apollo your node should appear online and give the uptime. In case offline i
 Like this:
 ![Online](https://github.com/ambrosus/community-wiki/blob/master/apollocheck.png)
 
-Not like this:
+Not like this 'Offline' or 'Connecting':
 ![Offline](https://github.com/ambrosus/community-wiki/blob/master/apolloffline.png)
-
 
 ### Underpowered node
 Running a node requires a VPS that has 2GB RAM, 2VCPU and initially minimum 40GB disk space. Running with less memory can result in out of memory issues and your node will not run correctly.
@@ -125,20 +124,17 @@ For Apollo:
 Use 'docker container ls' from output directory (ambrosus-nop/output)
 For Atlas you should see the following 5 containers up and running!   
 
-![Docker containers](https://img.imageupload.net/2020/07/13/image07ea8cca35c9ec4a.png)
+![Docker containers](https://github.com/ambrosus/community-wiki/blob/master/dockeratlascontainer.png)
 
 For Apollo you should see only 2 containers up and running!
 
-![apollo](https://img.imageupload.net/2020/07/13/imagea6129b9ccf5a7ff5.png)
+![apollo](https://github.com/ambrosus/community-wiki/blob/master/dockerapollocontainer.png)
 
-If you don’t see the containers running (up status in image status) run 
-`‘docker-compose up -d’ from output directory (cd ambrosus-nop/output/)`
+If you don’t see the containers running (up status in image status)
+`cd ambrosus-nop/output`
+`docker-compose up -d`
 
-![Docker](https://img.imageupload.net/2020/07/13/image630daa325dc99d18.png)
-
-Followed by `‘docker-compose start’` and see if that helps.
-
-![](https://img.imageupload.net/2020/07/13/imagefb0da024199fa142.png)
+Followed by `docker-compose start` and see if that helps.
 
 ### Docker commands
 
