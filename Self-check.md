@@ -6,7 +6,7 @@ A script has been provided by the tech team to automatically check for common is
 
 `source <(sudo curl -s https://nop.ambrosus.io/check.sh)`
 
-The results should look like this:
+The results should look like this, showing "All checks passed".:
 
 ![Check](https://github.com/ambrosus/community-wiki/blob/master/checkscript.png)
 
