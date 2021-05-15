@@ -1,6 +1,6 @@
 ## Statistics Page 
 Shows network performance. Requires nodes to be updated to appear (version from march 2020 or later).
-![Statistics](https://img.imageupload.net/2020/07/13/imagec569a9c018ef27df.png)
+![Statistics](https://github.com/ambrosus/community-wiki/blob/master/statspage.png)
 
 https://stats.ambrosus.io
 
