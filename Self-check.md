@@ -8,7 +8,7 @@ A script has been provided by the tech team to automatically check for common is
 
 The results should look like this:
 
-![Check](https://img.imageupload.net/2020/07/13/image9f2b36f73766df24.png)
+![Check](https://github.com/ambrosus/community-wiki/blob/master/checkscript.png)
 
 ### Common issues and course of action 
 
