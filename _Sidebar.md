@@ -13,7 +13,7 @@
 
 [[Roadmap|Roadmap]]
 
-[[Whitepaper|https://github.com/dbarobin/blockchain-whitepaper/blob/822905ac1fa6963f6112b276e1a292a93c0a3434/Ambrosus-White-Paper-V8-1.pdf]]
+[[Whitepaper|https://github.com/ambrosus/community-wiki/blob/master/Ambrosus-White-Paper-V8-1.pdf]]
 
 [[Blog|https://blog.ambrosus.io/]]
 
