@@ -57,14 +57,12 @@ Step 4: Start the setup again:
 
 `confirm`
 
-### Node cache cleanup
+### Old docker image cleanup
 The following can be used cleanup unused docker resources.
 
 `cd ambrosus-nop/output/`
 
 `docker system prune -a`
-
-![cleanup](https://img.imageupload.net/2020/07/13/image2d5273fe8b66b415.png)
 
 ### Inactive Apollo elimination
 Take care of your node and make sure its running consistently. If yours goes offline for 30 consecutive days the node will be automatically eliminated.
