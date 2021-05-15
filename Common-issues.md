@@ -6,11 +6,10 @@ You receive an error when running update.sh as in the screenshot below.
 Error: Your local changes to the following files would be overwritten by merge: yarn.lock
 You can mitigate this by running the [self-check](https://github.com/ambrosus/community-wiki/wiki/Self-check#self-check-script) script and update again.
 The script should output the following when it has fixed the issue:
-![yarnlock](https://img.imageupload.net/2020/09/23/yarnlock.jpg)
+'yarn.lock was modified, restore it' -> the english is a bit confusing but it actually repairs it automatically.
 Afterwards you can run the update manually again (or wait until the automatic update kicks in again).
 
 ### Docker is required but not found, please verify your installation
-![](https://img.imageupload.net/2020/09/03/image.png)
 You get this error when running `yarn start` to do maintenance on your node, or for example payouts. 
 This usually is solved by restarting the docker containers.
 
@@ -23,7 +22,7 @@ and then run the `yarn start` again
 
 ### Parity not in sync
 A very common issue is the parity getting stuck while syncing the chain, it’s stuck syncing on particular blocks.  You can check if your node is out of sync by checking the [[stats page|Network statistics]] if your node block turns red it means its outdated and not working correctly. 
-![State](https://img.imageupload.net/2020/07/13/imagef7b12c22ce8f8ce6.png)
+![State](https://github.com/ambrosus/community-wiki/blob/master/notinsyncstats.png)
 
 * Reboot
 If you encounter this sometimes a simple reboot of the VPS resolves the issue, try that first.
