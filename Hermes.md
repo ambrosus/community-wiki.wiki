@@ -21,7 +21,7 @@ https://tech.ambrosus.com/wp-content/uploads/2019/05/Factsheet_AMB-DASH_Client_V
 https://ambrosus.docs.apiary.io/
 
 ### Public test Hermes
-https://test.ambrosus.io/
+https://test.ambrosus.io/dashboard/
 
 *  Go to Dashboard https://test.ambrosus.io/dashboard/
 *   Click ‘Register and account’
