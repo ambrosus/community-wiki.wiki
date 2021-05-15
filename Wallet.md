@@ -3,6 +3,7 @@ Currently there is only MetaMask supported as wallet for native AMB. There is no
 
 ### ERC-20 in MetaMask
 To see your ERC-20 Amber in MetaMask follow the steps. Open MetaMask, click on tokens tab and then click on “Add token”.
+Please note that the network swapped to Native AMB and ERC-20 coins should be swapped in order to use them on nodes for example.
 Enter following data:
 * Token contract address: 0x4dc3643dbc642b72c158e7f3d2ff232df61cb6ce
 * Token symbol: AMB
