@@ -88,11 +88,15 @@ https://explorer.ambrosus.io/apollo/replacewithyournodeaddress  (for Apollo)
 
 For Atlas your node should return onboarded.
 
-![Atlas onboarded](https://img.imageupload.net/2020/07/13/image523d4c1dfd7ed534.png)
+![Atlas onboarded](https://github.com/ambrosus/community-wiki/blob/master/atlasonboarded.png)
 
 For Apollo your node should appear online and give the uptime. In case offline is shown there is likely something wrong with your node.
+Like this:
+![Online](https://github.com/ambrosus/community-wiki/blob/master/apollocheck.png)
 
-![Offline](https://img.imageupload.net/2020/07/13/image3b62fd8ade529435.png)
+Not like this:
+![Offline](https://github.com/ambrosus/community-wiki/blob/master/apolloffline.png)
+
 
 ### Underpowered node
 Running a node requires a VPS that has 2GB RAM, 2VCPU and initially minimum 40GB disk space. Running with less memory can result in out of memory issues and your node will not run correctly.
