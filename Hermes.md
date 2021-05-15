@@ -14,28 +14,9 @@ More about entrepeneurial information about running a Hermes node here:
 [Entrepeneur program](https://github.com/ambrosus/community-wiki/wiki/Entrepeneur)
 
 ## Factsheet AMB-Dashboard
-
 https://tech.ambrosus.com/wp-content/uploads/2019/05/Factsheet_AMB-DASH_Client_V1.0.pdf
 
 ### API Hermes
 https://ambrosus.docs.apiary.io/
 
-### Public test Hermes
-https://test.ambrosus.io/dashboard/
-
-*  Go to Dashboard https://test.ambrosus.io/dashboard/
-*   Click ‘Register and account’
-*  Choose either ‘Register my own key’ or ‘Generate keys for me’
-*   Fill in the form.
-*   Click ‘Register’
-*   Note: you can register new organization once a day
-* Step 2: Log in as organization manager
-*   Go to dashboard URL
-*   Log in with your private key
-* Step 3: Create an asset
-* Step 4: Invite users to your organization
-*   Click ‘Organization’
-*   Click ‘Accounts’
-*   Fill in user email and click ‘Invite’
-*    Note: you can invite new user to your organization once an hour.
-
+![hermes](https://github.com/ambrosus/community-wiki/blob/master/hermes.jpeg)
