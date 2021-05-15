@@ -44,9 +44,9 @@ Here's the installation guide: https://github.com/inlak16/AMB-NET-TouchBar-Dashb
 
 
 ### Generic monitoring
-Providers like DO provide agents that allow you to monitor node performance KPI.
+Providers like DO and Hetzner provide agents or cloud tools that allow you to monitor node performance KPI from the cloud control page.
 
-![Monitoring](https://img.imageupload.net/2020/07/13/image0896dc9a230a1089.png)
+![Monitoring](https://docs.digitalocean.com/images/droplets/pages/graphs.346f1e89087b95013bbd1a3f395b11ef3729573f3526eda1ade3ad764c1c2b38.png)
  
 See here for more info
 [DO monitoring](https://www.digitalocean.com/docs/droplets/how-to/graphs/ )
@@ -56,12 +56,12 @@ There are plenty of cloud providers who offer basic uptime checking, like https:
 ### CPU, MEM, Processes
 Another free to use tool is HTOP which also gives you some good indication of your nodes health
 
-![htop](https://img.imageupload.net/2020/07/13/image1ad84cd8ac9fe97a.png)
+![htop](https://i.ytimg.com/vi/Qw2ZUf0hTF8/maxresdefault.jpg)
 
 ### Disk space
 Use ‘df -h’ to check available diskspace
 
-![Diskspace](https://img.imageupload.net/2020/07/13/image86b0ffd918801a35.png)
+![Diskspace](https://lcom.static.linuxfound.org/sites/lcom/files/diskspace_1.jpg)
 
 ### AMB-NET-TouchBar-Dashboard for Mac
 
