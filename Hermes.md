@@ -1,16 +1,21 @@
-Hermes Masternodes upload data onto the network. They are the original producers and owners of data that determine its expiration date prior to upload. They can also pay other AMB-NET users a Storage Fee to host the data.
+Hermes Nodes are an integral part of AMB-NET, responsible for producing and uploading the data on the network. More specifically, these nodes are responsible for:
+* The collection of data transmitted by sensors or other hardware devices,
+* The documentation of private data in the form of a hash of the ‘Asset’ or ‘Event’ recorded. This hash contains within it all relevant meta-data (i.e. author, timestamp, Amber ID, etc.).
 
-Hermes Masternodes participate in the system because it satisfies their need to store data with specific guaranties, conditions and rules. Because they are data producers, they must provide an amount of AMB proportional to the amount of data they are uploading on to the system.
+The compacting of the hash and meta-data up into a ‘Bundle’ that is then incorporated into a block on the Ambrosus blockchain.
+As such, Hermes Masternodes are the connectors of the network: they provide a uniform REST API that allows mobile devices, sensors, and desktop applications (including those of clients using the network) to easily connect to the Ambrosus blockchain and the meta-data stored within.  
+
+Hermes Masternodes, are the primary data producers of the network. As such, most Hermes Nodes will be operated by companies wishing to upload their supply chain data to AMB-NET and more generally by any developer interested in building any custom Blockchain powered application (this is particularly relevant for our partners that provide custom solutions).
 
 More about the Hermes technical details can be found here:
-[Hermes Technical Documenation (PDF)](https://www.scribd.com/document/475727388/Hermes-Documentation-Ambrosus-Masternode-pdf)
+[Hermes Technical Documenation (PDF)](https://github.com/ambrosus/community-wiki/blob/master/Hermes-Documentation-Ambrosus-Masternode.pdf)
+
+More about entrepeneurial information about running a Hermes node here:
+[Entrepeneur program](https://github.com/ambrosus/community-wiki/wiki/Entrepeneur)
 
 ## Factsheet AMB-Dashboard
 
 https://tech.ambrosus.com/wp-content/uploads/2019/05/Factsheet_AMB-DASH_Client_V1.0.pdf
-
-### Public test Hermes
-[Hermes Technical Documenation (PDF)](https://www.docdroid.net/file/download/HoLtwFj/hermes-documentation-ambrosus-masternode-pdf.pdf )
 
 ### API Hermes
 https://ambrosus.docs.apiary.io/
@@ -34,6 +39,3 @@ https://test.ambrosus.io/
 *   Fill in user email and click ‘Invite’
 *    Note: you can invite new user to your organization once an hour.
 
-### Hermes dashboard
-
-![Dashboard](https://img.imageupload.net/2020/07/13/imaged4f96f2bdd297a0b.png)
