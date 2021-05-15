@@ -1,7 +1,7 @@
 ### Node payouts Atlas
 Your node will gather rewards for sheltering, once a month these figures are updated, the next payout date indicates when exactly. On the explorer you can also view the available payout balance, the forecast and your current balance. 
 
-![Available payout](https://img.imageupload.net/2020/07/13/image776c6abe1b186a50.png)
+![Available payout](https://github.com/ambrosus/community-wiki/blob/master/payoutavailable.png)
 
 To add the available payout to your node balance you need to launch the payout process. To withdraw your rewards run:
 
