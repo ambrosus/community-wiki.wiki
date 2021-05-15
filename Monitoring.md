@@ -38,7 +38,7 @@ There is a community created script for periodic execution on one node that noti
 Node(s) going offline, coming back online, Atlas node(s) having less than 10 AMB of balance left for challenge transactions, Daily-Bundles raise to any "barrier" that you set as notification, a daily overview of all your nodes in combination with network stats. Optionally you can run a seperate little script on each node to get warnings, when disk-space is getting low.
 Here's the installation guide: https://github.com/inlak16/AMB-NET-TouchBar-Dashboard/wiki/Getting-updates-from-your-node(s)-through-telegram
 
-<img src="https://github.com/inlak16/AMB-NET-TouchBar-Dashboard/blob/master/tutorial-images/telegram_notification_daily_overview2.jpg" width="500">
+<img src="https://github.com/inlak16/AMB-NET-TouchBar-Dashboard/blob/master/tutorial-images/telegram_notification_daily_overview3.jpg" width="500">
 <img src="https://github.com/inlak16/AMB-NET-TouchBar-Dashboard/blob/master/tutorial-images/telegram_notification_bundle_rise.jpg" width="500">
 <img src="https://github.com/inlak16/AMB-NET-TouchBar-Dashboard/blob/master/tutorial-images/telegram_notification_low_disk_space_.jpg" width="500">
 
