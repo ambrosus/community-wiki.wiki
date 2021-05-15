@@ -26,7 +26,6 @@ Payouts will include all bundles sheltered.
 
 0.975/13 = 0.075 (Reward per bundle every 28 days.)
 
-
 Let's say you get 1 bundle per day. The first month rewards will be $ 0.075 per bundle each day. If you continue to store 1 bundle everyday for the entire year, then every month you will generate more and more.
  
 Each added month will add $ 0.075 to the daily bundle rewards, so it will look like this:
@@ -45,10 +44,10 @@ if you are getting 1 bundle a day.
 * Let's say you successful sheltered 20 bundles for a year, that have reached the full storage cycle that month. The payout of every successfully completion of a sheltered bundle will nail you a total extra of: 20*0.275=$5,75
 
 
-![Cumulative rewards explained](https://img.imageupload.net/2020/07/13/imagef9f6b59c4af1687c.png)
+![Cumulative rewards explained]()
 _Graphic Credits to Captain Crypto._
 
-<img align="right" src="https://img.imageupload.net/2020/08/29/image0b118f2d4dcd5d01.png">
+<img align="right" src="https://github.com/ambrosus/community-wiki/blob/master/Atlas%20rewards%20-%20Example_A2-1.jpg">
 
 Running VPS for a node will cost approximately:
 * $7 a month when using [Hetzner](https://github.com/ambrosus/community-wiki/wiki/Installation-guides), including 21% VAT. 7/0.075=94, which is the total amount of bundles you need to cover your monthly costs for the entire year if you are running a server Hetzner.
