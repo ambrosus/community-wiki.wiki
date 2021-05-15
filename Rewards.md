@@ -45,8 +45,7 @@ if you are getting 1 bundle a day.
 
 
 ![Cumulative rewards explained]()
-
-![](https://github.com/ambrosus/community-wiki/blob/master/Atlas%20rewards%20-%20Example_A2-1.jpg) 
+![](https://github.com/ambrosus/community-wiki/blob/master/Atlas%20rewards%20-%20Example_A2-1.jpg)
 _Graphic Credits to Captain Crypto._
 
 Running VPS for a node will cost approximately:
