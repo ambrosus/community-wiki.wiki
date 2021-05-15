@@ -44,4 +44,4 @@ A normal working Apollo node should display every few seconds the new block shou
 
 `docker logs parity --tail 100`
 
-![Working apollo](https://img.imageupload.net/2020/07/13/imagee83f956dd4d09639.png)
+![Working apollo](https://github.com/ambrosus/community-wiki/blob/master/dockerapollologs.png)
