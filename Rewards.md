@@ -61,12 +61,12 @@ Please not the shown reward image is for illustration purposes only. Your result
 
 ### Rewards Structure Apollo
 The following image shows how the reward structure for an Apollo node works including an example.
-![apollo](https://img.imageupload.net/2020/11/23/APOLLO---Distribution-of-rewards.jpg)
+![apollo](https://github.com/ambrosus/community-wiki/blob/master/APOLLO%20-%20Distribution%20of%20rewards.jpg)
 _Graphic Credits to Captain Crypto._
 
 ### Node rewards ROI calculator
 [The following website](https://amb.money/) allows you to calculate your rewards. Be mindful of the fact that the figures below for Atlas nodes represent the earnings after 1 year of storing bundles, meaning rewards will be significant lower the first months and will ramp up over time.
- ![ROI](https://img.imageupload.net/2020/07/29/image.png)
+ ![ROI](https://github.com/ambrosus/community-wiki/blob/master/ambmoney.png)
 
 ### Apollo Reward tracking on a node into a csv file 
 There is a community tool for automatic daily reward tracking on Apollo's with a Python script. Check out the installation guide and script here:
