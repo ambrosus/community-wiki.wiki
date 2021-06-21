@@ -8,4 +8,4 @@ You can have node1.domain.com and node2.domain.com and point to different VPS IP
 3. start node software installation, use node1.domain.com in the URL
 4. repeat for any additional node like node2.domain.com
 
-Note, if you already installed the node with an IP initially, you can go to the node, run 'yarn start' and 'change URL'. Example if 123.123.123.123 was previously configured, enter node1.domain.com.  
+Note, if you already installed the node with an IP initially, you can go to the node, run 'yarn start' and 'change URL'. Example if 123.123.123.123 was previously configured, enter http://node1.domain.com.  
