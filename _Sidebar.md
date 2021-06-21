@@ -85,6 +85,8 @@
 
 [[IoT|IoT Hardware ]]
 
-[[EC Whitepaper|https://emeraldcircuit.io/static/EmeraldCircuitWP-7fd178a18827596a0076ef0300284156.pdf]]
+[[EC Whitepaper|https://emeraldcircuit.io/static/EmeraldCircuitWP-bc706afbefce2064bfeded8457ff27c0.pdf]]
 
-[[EC Tokenomics|https://emeraldcircuit.io/static/EC%20Tokenomics2-010979a4f6acea391183c79d946bb983.pdf]]
+[[EC Tokenomics|https://emeraldcircuit.io/static/EC%20Tokenomics2-f7ff82cbb7d1ee13af0014c69e0295d1.pdf]]
+
+[[EC Cryptonomics|https://emeraldcircuit.io/static/EC_Cryptonomics-551486af5642ee77480a4fb836b9ff08.pdf]]
