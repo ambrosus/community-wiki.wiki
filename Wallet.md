@@ -1,5 +1,7 @@
 ### MetaMask 
-Currently there is only MetaMask supported as wallet for native AMB. There is no support for a hardware wallet yet.
+Currently there are two supported wallets for native AMB being MetaMask and [Trustee Wallet](https://blog.ambrosus.io/trustee-wallet-to-integrate-with-ambrosus-ecosystem-6d78d723cac0).
+
+There is no support for a hardware wallet yet, but Ledger integration is being worked on.
 
 ### ERC-20 in MetaMask
 To see your ERC-20 Amber in MetaMask follow the steps. Open MetaMask, click on tokens tab and then click on “Add token”.
