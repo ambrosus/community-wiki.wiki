@@ -1,6 +1,7 @@
-### MetaMask 
+### Software Wallets
 Currently there are two supported wallets for native AMB being MetaMask and [Trustee Wallet](https://blog.ambrosus.io/trustee-wallet-to-integrate-with-ambrosus-ecosystem-6d78d723cac0).
 
+### Hardware Wallets
 There is no support for a hardware wallet yet, but Ledger integration is being worked on.
 
 ### ERC-20 in MetaMask
