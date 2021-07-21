@@ -5,7 +5,7 @@ Currently there are two supported wallets for native AMB being MetaMask and [Tru
 There is no support for a hardware wallet yet, but Ledger integration is being worked on.
 
 ### Native AMB in Trustee Wallet
-![Adding](https://pbs.twimg.com/media/E61PtysXIAI8eI9?format=jpg&name=small)
+![Adding](https://pbs.twimg.com/media/E61PYnbXEAA_gBM?format=jpg&name=small)
 
 ![Sending](https://pbs.twimg.com/media/E61PtysXIAI8eI9?format=jpg&name=small)
 
