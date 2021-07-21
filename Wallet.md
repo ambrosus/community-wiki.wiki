@@ -4,6 +4,13 @@ Currently there are two supported wallets for native AMB being MetaMask and [Tru
 ### Hardware Wallets
 There is no support for a hardware wallet yet, but Ledger integration is being worked on.
 
+### Native AMB in Trustee Wallet
+![Adding](https://pbs.twimg.com/media/E61PtysXIAI8eI9?format=jpg&name=small)
+
+![Sending](https://pbs.twimg.com/media/E61PtysXIAI8eI9?format=jpg&name=small)
+
+![Receiving](https://pbs.twimg.com/media/E61PkagWUAAPT3f?format=jpg&name=small)
+
 ### ERC-20 in MetaMask
 To see your ERC-20 Amber in MetaMask follow the steps. Open MetaMask, click on tokens tab and then click on “Add token”.
 Please note that the network swapped to Native AMB and ERC-20 coins should be swapped in order to use them on nodes for example.
