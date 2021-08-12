@@ -1,10 +1,9 @@
-### Software Wallets
-Currently there are two supported software wallets for native AMB being MetaMask and [Trustee Wallet](https://ambrosus.io/wallet).
-See more information below.
-
 ### Hardware Wallets
 With MetaMask you can connect a hardware wallet such as a Ledger device. Instructions can be found [here](https://blog.ambrosus.io/setting-up-ledger-hardware-wallet-to-store-amb-a-step-by-step-guide-20731d8273fe) for Mac and Windows.
 
+### Software Wallets
+Currently there are two supported software wallets for native AMB being MetaMask and [Trustee Wallet](https://ambrosus.io/wallet).
+See more information below.
 
 ### Native AMB in Trustee Wallet
 ![Adding](https://pbs.twimg.com/media/E61PYnbXEAA_gBM?format=jpg&name=small)
