@@ -22,15 +22,17 @@ Enter following data:
 Click “Add” and you will be able to see your ERC-20 Amber.
 ![ERC20 Token](https://github.com/ambrosus/community-wiki/blob/master/network.png)
 
-### Native AMB in MetaMask
-To connect to the Ambrosus Network, you will need to enter the Ambrosus RPC URL for the different networks that can be accessed:
-Main-Net: https://network.ambrosus.io (← the one you’ll likely use)
-Test-Net: https://network.ambrosus-test.io
+### Native AMB in MetaMask Main-Net
+To connect to the Ambrosus Main Network, you will need to enter the Ambrosus RPC URL for the different networks that can be accessed:
+Main-Net: https://network.ambrosus.io
 
 More concretely, you do this by selecting the ‘Networks’ tab in the top right corner and then clicking on “Custom RPC” the last option available.
-Once you have done this, you simply copy paste the network URL into the area entitled “New RPC URL”, pick a name, set the token name to AMB, and set the chainID to “0x414e” — then press save. This connects your MetaMask wallet with the Ambrosus Network.
+Once you have done this, you simply copy paste the network URL into the area entitled “New RPC URL”, pick a name, set the token name to AMB, and set the chainID to “0x414e” then press save. This connects your MetaMask wallet with the Ambrosus Main-Network.
 
 ![](https://github.com/ambrosus/community-wiki/blob/master/network.png)
+
+### Native AMB in MetaMask Test-Net
+Same as the Main-Net instructions above instead use this URL https://network.ambrosus-test.io and this ChainID 0x5612.
 
 ### MetaMask update 9.5 issue
 Since MetaMask 9.5 an issue surfaced with transferring AMB. MM Team has provided a fix and you should use version 9.5.2 or higher.
