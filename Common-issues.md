@@ -9,6 +9,12 @@ The script should output the following when it has fixed the issue:
 'yarn.lock was modified, restore it' -> the english is a bit confusing but it actually repairs it automatically.
 Afterwards you can run the update manually again (or wait until the automatic update kicks in again).
 
+### Node update error 
+The engine "node" is incompatible with this module. Expected version ">=14". Got "9.11.2". You can run:
+`nvm alias default 14`
+`nvm use 14`
+to mitigate the issue.
+
 ### Docker is required but not found, please verify your installation
 You get this error when running `yarn start` to do maintenance on your node, or for example payouts. 
 This usually is solved by restarting the docker containers.
