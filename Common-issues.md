@@ -1,4 +1,4 @@
-### Node update error 
+### Node update error - Yarn.lock modified
 You receive an error when running update.sh as in the screenshot below.
 
 ![](https://user-images.githubusercontent.com/52384527/92321412-0025ee80-f02a-11ea-8663-7f7998f478b7.png)
@@ -9,7 +9,7 @@ The script should output the following when it has fixed the issue:
 'yarn.lock was modified, restore it' -> the english is a bit confusing but it actually repairs it automatically.
 Afterwards you can run the update manually again (or wait until the automatic update kicks in again).
 
-### Node update error 
+### Node update error - The engine node is incompatible
 The engine "node" is incompatible with this module. Expected version ">=14". Got "9.11.2". You can run:
 
 `nvm alias default 14`
