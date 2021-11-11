@@ -12,7 +12,9 @@ Afterwards you can run the update manually again (or wait until the automatic up
 ### Node update error 
 The engine "node" is incompatible with this module. Expected version ">=14". Got "9.11.2". You can run:
 `nvm alias default 14`
+
 `nvm use 14`
+
 to mitigate the issue.
 
 ### Docker is required but not found, please verify your installation
