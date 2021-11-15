@@ -69,11 +69,11 @@
 
 [[Code repository|https://github.com/ambrosus]] 
 
-[[SDK|https://sdk.ambrosus.com/]]
+[[SDK|https://sdk.ambrosus.io/]]
 
-[[SDK Documentation|https://sdk.ambrosus.com/documentation]]
+[[SDK Documentation|https://sdk.ambrosus.io/documentation]]
 
-[[API docs|https://dev.ambrosus.com/]]
+[[API docs|https://dev.ambrosus.io/]]
 
 ### Entrepeneurial
 
