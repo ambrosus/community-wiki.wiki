@@ -1,4 +1,4 @@
-![](https://imgur.com/a/aAyhg2C)
+![Arcadia Staking](https://i.imgur.com/cc42n2Z.png)
 
 Recently staking became available for AMB:
 
