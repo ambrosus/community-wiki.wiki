@@ -64,27 +64,10 @@ The following can be used cleanup unused docker resources.
 
 `docker system prune -a`
 
-### Inactive Apollo elimination
-Take care of your node and make sure its running consistently. If yours goes offline for 30 consecutive days the node will be automatically eliminated.
-You have 30 days after retirement to onboard again with your stake, else you will loose that spot. So to summarize you have 30 days to retirement then 30 days until whitelisting is removed. This is especially important for those who have 250k Apollo spots which you will not get back as the stake is nowadays 1 million AMB!
+### Old docker logs cleanup
+The following can be used cleanup unused docker resources.
 
-Q: What is the timeframe for elemination (days/weeks/months?) 
-
-A: The timeframe for elimination is 30 days of being offline.
-
-Q: What is the course of action, automatic retire by Ambrosus ? 
-
-A: The course of action is automatic retirement by script.
-
-Q: Return stake to node holder in that case automatically too?  
-
-A: Returning the stake to holder's wallet
-
-Q: Is there a advance warning to the node holder prior to elimination etc.
-
-A: No warning. It is a node operators duty to actively keep his node running and updated, and to observe the 30 days of inactivity. Ambrosus-Network requires active workers—thats the ambrosus tokenomics
-
-
+`truncate -s 0 /var/lib/docker/containers/*/*-json.log`
 
 
 
