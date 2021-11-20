@@ -13,6 +13,8 @@
 
 [[Roadmap|Roadmap]]
 
+[[Staking]]
+
 [[Whitepaper|https://github.com/ambrosus/community-wiki/blob/master/Ambrosus-White-Paper-V8-1.pdf]]
 
 [[Blog|https://blog.ambrosus.io/]]
@@ -30,6 +32,7 @@
 [[Hermes|Hermes]]
 
 [[Rewards & ROI|Rewards]]
+
 
 ### Installation
 [[Installation|Installation guides]]
