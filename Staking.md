@@ -1,4 +1,6 @@
-Recently staking is available for AMB:
+![](https://imgur.com/a/aAyhg2C)
+
+Recently staking became available for AMB:
 
 [Production Staking](https://staking.ambrosus.io/)
 
