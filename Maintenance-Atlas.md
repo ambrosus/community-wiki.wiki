@@ -116,5 +116,7 @@ The following can be used cleanup unused docker resources.
 `docker system prune -a`
 
 ### Old docker logs cleanup
+The following can be used cleanup unused docker resources.
+
 `truncate -s 0 /var/lib/docker/containers/*/*-json.log`
 
