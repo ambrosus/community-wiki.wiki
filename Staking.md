@@ -1,4 +1,4 @@
-The following site can be used to stake AMB:
+Recently staking is available for AMB:
 
 [Production Staking](https://staking.ambrosus.io/)
 
