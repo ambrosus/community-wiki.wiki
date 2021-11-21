@@ -10,6 +10,7 @@ The script should output the following when it has fixed the issue:
 Afterwards you can run the update manually again (or wait until the automatic update kicks in again).
 
 ### Node update error - The engine node is incompatible
+![](https://i.imgur.com/Jrrb8xK.png)
 The engine "node" is incompatible with this module. Expected version ">=14". Got "9.11.2". You can run:
 
 `curl -sL https://deb.nodesource.com/setup_14.x | sudo -E bash -`
