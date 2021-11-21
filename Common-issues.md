@@ -12,6 +12,10 @@ Afterwards you can run the update manually again (or wait until the automatic up
 ### Node update error - The engine node is incompatible
 The engine "node" is incompatible with this module. Expected version ">=14". Got "9.11.2". You can run:
 
+`curl -sL https://deb.nodesource.com/setup_14.x | sudo -E bash -`
+
+`apt-get install -y nodejs`
+
 `nvm alias default 14`
 
 `nvm use 14`
