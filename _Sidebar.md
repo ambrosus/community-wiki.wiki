@@ -34,14 +34,14 @@
 [[Rewards & ROI|Rewards]]
 
 
-### Installation
+### Node Installation
 [[Installation|Installation guides]]
 
 [[Domains|Domains]]
 
 [[Security|Security]]
 
-### Maintenance
+### Node Maintenance
 
 [[General|General]]
 
@@ -57,7 +57,7 @@
 
 [[Quick reference|Quick reference]]
 
-### Troubleshooting
+### Node Troubleshooting
 [[Self check|self check]]
 
 [[Common issues|common issues]]
