@@ -78,7 +78,7 @@ Step 1. Backup your state.json file from ambrosus-nop folder. For example copy i
 
 Step 2. Retire your node, see chapter Node Retiring for more info. 
 
-Step 3. Inform techsupport (tech@ambrosus.io) in order to remove your node from whitelist. Do not continue with the next step until node is fully retired and you have received confirmation your node has been delisted.
+Step 3. Inform techsupport (support@ambrosus.io) in order to remove your node from whitelist. Do not continue with the next step until node is fully retired and you have received confirmation your node has been delisted.
 
 Step 5. Top up or lower additional balance in native AMB required for your node tier to your wallet address (using MetaMask wallet, or send from an Exchange, but make sure to send native AMB). 
 
