@@ -76,7 +76,7 @@
 
 [[SDK Documentation|https://sdk.ambrosus.io/documentation]]
 
-[[API docs|https://dev.ambrosus.io/]]
+[[API docs|https://ambrosus.docs.apiary.io/]]
 
 ### Entrepeneurial
 
