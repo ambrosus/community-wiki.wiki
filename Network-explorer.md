@@ -16,7 +16,7 @@ Test-Net https://explorer.ambrosus-test.io/
 
 * https://explorer-api.ambrosus.io/hermeses
 
-* https://explorer-api.ambrosus.io/apollo
+* https://explorer-api.ambrosus.io/apollos
 
 * https://explorer-api.ambrosus.io/atlas
 
