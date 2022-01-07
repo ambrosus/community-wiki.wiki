@@ -1,3 +1,13 @@
+### Atlas nodeinfo "Pool destroyed"
+Unclear what causes this issue. Are you having enough diskspace?
+To resolve you can clear the node data and the node will restore itself.
+
+`cd ambrosus-nop/output`
+`docker-compose stop`
+`rm -rf ./data`
+`docker-compose start`
+
+
 ### Node update error - Yarn.lock modified
 You receive an error when running update.sh as in the screenshot below.
 
