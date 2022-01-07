@@ -9,7 +9,7 @@ If you still want to upgrade manually use:
 `sudo ./update.sh `
 
 ### Current latest version
-* Ambrosus Node 1.1.17 (Atlas and Hermes)
+* Ambrosus Node 1.1.19 (Atlas and Hermes)
 * MongoDB 4.2.9 (Atlas and Hermes)
 * Parity 2.7.2 (Atlas, Hermes and Apollo)
 
