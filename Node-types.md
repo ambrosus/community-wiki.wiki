@@ -6,7 +6,6 @@ They perform the following functions:
 * [[Atlas|Atlas]]— Storage tier. Stores public data (bundles) and promotes information resilience throughout the network
 * Perseus — operated by everyday users and both centralized and decentralized applications (dApps)
 
-_Note there is currently no way to passively stake AMB._
 
 ![Tier overview](https://miro.medium.com/max/875/1*8IrVYQ_QQ2c63ob7TG8vrw.jpeg)
 
