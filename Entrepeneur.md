@@ -3,9 +3,6 @@ Recently the AMBassador and Entrepreneurial programme have been announced. More 
 * [Announcement blogpost](https://blog.ambrosus.com/lets-start-building-introducing-the-ambassador-program-1ff3b03a02f5)
 * [PDF](https://tech.ambrosus.com/wp-content/uploads/The-Ambrosus-AMBassador-Program.pdf)
 
-In addition to the Ambassador Program, Ambrosus has published a list of bounty opportunities where you can help out for a reward in AMB.
-* [Bounties](https://blog.ambrosus.com/ambrosus-bounties-2020-29f91d437e62)
-
 ### Entrepreneur Program
 * [Announcement blogpost](https://blog.ambrosus.com/welcome-to-the-ambrosus-for-entrepreneurs-program-a84f5d00b561) 
 * [PDF](https://tech.ambrosus.com/wp-content/uploads/2020/07/AMBforEntrepreneursFINAL.pdf)
