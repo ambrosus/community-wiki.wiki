@@ -12,16 +12,6 @@ See more information below.
 
 ![Receiving](https://pbs.twimg.com/media/E61PkagWUAAPT3f?format=jpg&name=small)
 
-### ERC-20 in MetaMask
-To see your ERC-20 Amber in MetaMask follow the steps. Open MetaMask, click on tokens tab and then click on “Add token”.
-Please note that the network swapped to Native AMB and ERC-20 coins should be swapped in order to use them on nodes for example.
-Enter following data:
-* Token contract address: 0x4dc3643dbc642b72c158e7f3d2ff232df61cb6ce
-* Token symbol: AMB
-* Decimals of precision: 18
-Click “Add” and you will be able to see your ERC-20 Amber.
-![ERC20 Token](https://github.com/ambrosus/community-wiki/blob/master/network.png)
-
 ### Native AMB in MetaMask Main-Net
 To connect to the Ambrosus Main Network, you will need to enter the Ambrosus RPC URL for the different networks that can be accessed:
 Main-Net: https://network.ambrosus.io
@@ -34,5 +24,13 @@ Once you have done this, you simply copy paste the network URL into the area ent
 ### Native AMB in MetaMask Test-Net
 Same as the Main-Net instructions above instead use this URL https://network.ambrosus-test.io and this ChainID 0x5614.
 
-### MetaMask update 9.5 issue
-Since MetaMask 9.5 an issue surfaced with transferring AMB. MM Team has provided a fix and you should use version 9.5.2 or higher.
+### ERC-20 in MetaMask
+To see your ERC-20 Amber in MetaMask follow the steps. Open MetaMask, click on tokens tab and then click on “Add token”.
+Please note that the network swapped to Native AMB and ERC-20 coins should be swapped in order to use them on nodes for example.
+Enter following data:
+* Token contract address: 0x4dc3643dbc642b72c158e7f3d2ff232df61cb6ce
+* Token symbol: AMB
+* Decimals of precision: 18
+Click “Add” and you will be able to see your ERC-20 Amber.
+![ERC20 Token](https://github.com/ambrosus/community-wiki/blob/master/network.png)
+ 
