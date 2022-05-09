@@ -22,7 +22,7 @@ Once you have done this, you simply copy paste the network URL into the area ent
 ![](https://github.com/ambrosus/community-wiki/blob/master/network.png)
 
 ### Native AMB in MetaMask Test-Net
-Same as the Main-Net instructions above instead use this URL https://network.ambrosus-test.io and this ChainID 0x5614.
+Same as the Main-Net instructions above instead use this URL https://network.ambrosus-test.io and this ChainID 0x5617.
 
 ### ERC-20 in MetaMask
 To see your ERC-20 Amber in MetaMask follow the steps. Open MetaMask, click on tokens tab and then click on “Add token”.
