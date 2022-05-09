@@ -32,7 +32,7 @@ Once you have done this, you simply copy paste the network URL into the area ent
 ![](https://github.com/ambrosus/community-wiki/blob/master/network.png)
 
 ### Native AMB in MetaMask Test-Net
-Same as the Main-Net instructions above instead use this URL https://network.ambrosus-test.io and this ChainID 0x5612.
+Same as the Main-Net instructions above instead use this URL https://network.ambrosus-test.io and this ChainID 0x5614.
 
 ### MetaMask update 9.5 issue
 Since MetaMask 9.5 an issue surfaced with transferring AMB. MM Team has provided a fix and you should use version 9.5.2 or higher.
