@@ -13,7 +13,7 @@ See more information below.
 ![Receiving](https://pbs.twimg.com/media/E61PkagWUAAPT3f?format=jpg&name=small)
 
 ### Native AMB in MetaMask Main-Net
-The easiest way is to navigate to the Ambrosus website, click on 'Use AMB' in the top right corner and add the network automatically to MetaMask.
+The easiest way is to navigate to the [Ambrosus website](https://ambrosus.io), click on 'Use AMB' in the top right corner and add the network automatically to MetaMask.
  
 ### Native AMB in MetaMask Test-Net
 Same as the Main-Net instructions above instead use this URL https://network.ambrosus-test.io and this ChainID 0x5617.
