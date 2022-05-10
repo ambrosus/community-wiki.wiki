@@ -13,14 +13,8 @@ See more information below.
 ![Receiving](https://pbs.twimg.com/media/E61PkagWUAAPT3f?format=jpg&name=small)
 
 ### Native AMB in MetaMask Main-Net
-To connect to the Ambrosus Main Network, you will need to enter the Ambrosus RPC URL for the different networks that can be accessed:
-Main-Net: https://network.ambrosus.io
-
-More concretely, you do this by selecting the ‘Networks’ tab in the top right corner and then clicking on “Custom RPC” the last option available.
-Once you have done this, you simply copy paste the network URL into the area entitled “New RPC URL”, pick a name, set the token name to AMB, and set the chainID to “0x414e” then press save. This connects your MetaMask wallet with the Ambrosus Main-Network. Note, after saving the ChainID may show 16718 this is normal.
-
-![](https://github.com/ambrosus/community-wiki/blob/master/network.png)
-
+The easiest way is to navigate to the Ambrosus website, click on 'Use AMB' in the top right corner and add the network automatically to MetaMask.
+ 
 ### Native AMB in MetaMask Test-Net
 Same as the Main-Net instructions above instead use this URL https://network.ambrosus-test.io and this ChainID 0x5617.
 
