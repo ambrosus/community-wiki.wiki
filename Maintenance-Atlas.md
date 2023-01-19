@@ -42,7 +42,7 @@ This chapter explains the node retirement process. Use only if you want to stop 
 
 1a.	Verify your node is running on at least version using [the check script](https://github.com/ambrosus/community-wiki/wiki/Self-check).
 
-1b.     Verify if you have at lease 300 AMB on the node balance to cover for bundle transfer fees before starting the retirement procedure.
+1b.     Verify if you have at lease 5 AMB on the node balance to cover for bundle transfer fees before starting the retirement procedure.
 
 2.	After the node is updated to the latest version, you can retire and start transfer procedure by running from ambrosus-nop directory:
 
